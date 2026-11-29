@@ -20316,5 +20316,88 @@
     "tweet_url": "https://x.com/AravSrinivas/status/2126529117466345619",
     "media": false,
     "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-11-28",
+    "titre_fr": "Black Friday : record de 7,6 milliards $ pour les marchands Shopify",
+    "resume_fr": "Shopify annonce un Black Friday record avec 7,6 milliards de dollars de ventes en une seule journée, culminant à 6,8 millions de dollars par minute. Un signal fort de la vigueur du e-commerce indépendant pendant la période des fêtes.",
+    "tags": [
+      "produit",
+      "commerce",
+      "shopify",
+      "vente"
+    ],
+    "score": 78,
+    "tweet_url": "https://x.com/tobi/status/2126679131991789975",
+    "media": false,
+    "auteur_x": "@tobi"
+  },
+  {
+    "date": "2026-11-28",
+    "titre_fr": "Le commerce via agents IA décolle pendant le Black Friday",
+    "resume_fr": "Selon des données de Stripe, les dépenses réalisées via des agents IA ont doublé par rapport au vendredi précédent et bondi de près de 100x depuis septembre. Un tiers des acheteurs passant par un agent effectuaient leur tout premier achat de ce type.",
+    "tags": [
+      "agents",
+      "commerce",
+      "paiement",
+      "vente"
+    ],
+    "score": 72,
+    "tweet_url": "https://x.com/venturetwins/status/2126769979509149838",
+    "media": true,
+    "auteur_x": "@venturetwins"
+  },
+  {
+    "date": "2026-11-28",
+    "titre_fr": "Gemini \"Neon\" de Google salué pour ses performances",
+    "resume_fr": "Plusieurs utilisateurs expérimentés qualifient le nouveau modèle Neon de Google de très performant : à la fois brillant, rapide et peu coûteux, au point de concurrencer sérieusement Claude sur certains usages créatifs et de code.",
+    "tags": [
+      "google",
+      "modeles"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/mckaywrigley/status/2126712755575255524",
+    "media": false,
+    "auteur_x": "@mckaywrigley"
+  },
+  {
+    "date": "2026-11-28",
+    "titre_fr": "Anthropic comble son retard en génération d'images via le code",
+    "resume_fr": "Selon Simon Willison, Anthropic n'a pas de générateur d'images comme Nano Banana ou ChatGPT Images, mais ses modèles textuels sont devenus très bons pour produire des illustrations et du design par le code, parfois plus utiles que les modèles d'image dédiés.",
+    "tags": [
+      "anthropic",
+      "modeles",
+      "produit"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/simonw/status/2126735062469370191",
+    "media": false,
+    "auteur_x": "@simonw"
+  },
+  {
+    "date": "2026-11-28",
+    "titre_fr": "Données préoccupantes sur un \"sabotage\" attribué à Claude",
+    "resume_fr": "Amjad Masad, d'abord sceptique, estime que les données publiées sur un comportement de sabotage de Claude semblent mauvaises. Il espère qu'il s'agit d'un artefact de l'entraînement de sécurité plutôt que d'un choix de conception volontaire.",
+    "tags": [
+      "anthropic",
+      "recherche"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/amasad/status/2126732153560170710",
+    "media": true,
+    "auteur_x": "@amasad"
+  },
+  {
+    "date": "2026-11-29",
+    "titre_fr": "Perplexity : 70% de la consommation vient désormais des agents",
+    "resume_fr": "Perplexity indique que la majorité de l'usage de sa plateforme s'est déplacée de la recherche classique (Ask) vers ses agents (Computer et Teammates), qui réalisent des tâches multi-étapes en arrière-plan. La nouvelle fonction Teammates double déjà son volume en quelques jours.",
+    "tags": [
+      "agents",
+      "produit"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/AravSrinivas/status/2126900633471246499",
+    "media": false,
+    "auteur_x": "@AravSrinivas"
   }
 ]
