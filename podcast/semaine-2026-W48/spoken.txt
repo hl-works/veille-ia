@@ -1,0 +1,87 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans La Semaine du Podcast I. A., du lundi vingt-trois au dimanche vingt-neuf novembre. Une semaine énorme, entre coups de théâtre, nouveaux modèles et marchés qui tremblent. Installe-toi, on rattrape tout ensemble.
+
+IASTRO: On commence par l'histoire la plus spectaculaire de la semaine. Celle de Nvidia et de son patron.
+
+VICTORIA: Coup de théâtre, c'est le mot. En début de semaine, Jensen Huang reprend les commandes de Nvidia. Et ça, c'est quelques jours seulement après avoir démissionné. Son départ était lié à un scandale d'espionnage et à une liaison présumée avec une dirigeante d'une société singapourienne, Megaspeed. Son retour aurait été orchestré par l'administration Trump. L'idée, c'est que le patron serait jugé indispensable pour maintenir le boom de l'I. A. Dans la foulée, Washington a inscrit Megaspeed sur sa liste noire commerciale. Cette entreprise ne pourra plus acheter de puces avancées sans licence spéciale.
+
+VICTORIA: Et les marchés ont d'abord salué la nouvelle. Les Bourses asiatiques et Wall Street ont rebondi. Tout l'écosystème a réagi, d'Elon Musk à Sam Altman. Mais l'euphorie n'a pas duré. Dès le lendemain, les Bourses asiatiques rechutaient. Moins de six pour cent en Corée du Sud, moins de cinq pour cent à Taïwan. Le fameux rebond Huang s'est épuisé très vite.
+
+VICTORIA: Et le feuilleton a continué toute la semaine. Lors d'une réunion interne, Jensen Huang s'est excusé auprès de ses équipes. Il a dit être en thérapie. Et il a démenti que la Maison-Blanche ait orchestré son retour. En toile de fond, une enquête sur un réseau de détournement de puces vers la Chine, malgré les restrictions américaines. Certains analystes sont allés loin. Un professeur de Yale a même qualifié Nvidia de détriment pour la puissance industrielle américaine. Pourquoi ça compte ? Parce que ça confirme une chose. Les acteurs de l'I. A. sont désormais au cœur du pouvoir et des marchés.
+
+---
+
+IASTRO: Et justement, parlons de ces marchés qui ont fait peur toute la semaine.
+
+VICTORIA: Le grand mot de la semaine, c'est la bulle de l'I. A. En début de semaine, l'enthousiasme avait viré à l'inquiétude. Les régulateurs asiatiques se démenaient pour soutenir leurs Bourses, très exposées via les fabricants de puces. Selon le Wall Street Journal, le chantier d'infrastructures I. A. aspire tellement de ressources qu'il étouffe le reste de l'économie. On parle de travailleurs, d'énergie et de capitaux.
+
+VICTORIA: Mais il faut nuancer. Chez JPMorgan, un analyste estime que les actions technologiques asiatiques intègrent déjà des baisses de bénéfices allant jusqu'à trente pour cent. Alors que la banque juge cinq pour cent plus réaliste. Autrement dit, le marché aurait peut-être sur-réagi.
+
+VICTORIA: Et la pression a monté en fin de semaine. Washington a resserré l'étau sur les puces. Nvidia a demandé à ses partenaires de suspendre les livraisons de serveurs vers quatre pays d'Asie du Sud-Est. La Malaisie, Singapour, la Thaïlande et l'Indonésie. Le but, c'est de couper l'accès indirect de la Chine aux puces avancées. Singapour négocie déjà avec Washington pour garder cet accès. Et sur les marchés, les investisseurs étrangers ont vendu un montant record d'actions taïwanaises en novembre. L'agence S&P étudie même une dégradation de la note de Nvidia. Le risque crédit de SoftBank s'est envolé. Et des milliards de prêts pour des centres de données en Asie ont été gelés.
+
+VICTORIA: Pour un commerçant ou un dirigeant de PME, l'enseignement est simple. Ne pas surinterpréter. Ces secousses concernent la valorisation boursière des géants, pas l'utilité concrète des outils I. A. au quotidien. En revanche, ça peut annoncer une tension sur les prix et les délais du matériel qui fait tourner l'I. A.
+
+---
+
+IASTRO: Autre grand fil de la semaine. Une avalanche de nouveaux modèles. Et un grand gagnant.
+
+VICTORIA: Le grand gagnant, c'est Google. Avec Gemini quatre Neon. Le démarrage a été spectaculaire. Sundar Pichai a annoncé un record d'usage dès le premier jour sur les API payantes de Google. Chez Perplexity, l'usage a plus que doublé en trois jours. Il a dépassé les cent vingt milliards de tokens. Les tokens, ce sont les unités de texte traitées par l'I. A. Même Elon Musk a salué un travail impressionnant de Google. Après des mois en retrait, le laboratoire est clairement de retour dans la course.
+
+VICTORIA: Et Google n'était pas seul. OpenAI a fait de GPT six point deux Sol le modèle par défaut de ChatGPT. Avec de nets progrès en compréhension d'images. Selon The Decoder, ce score passe de quarante-sept à soixante-douze pour cent. Microsoft mise, lui, sur l'efficacité avec ses modèles maison. Le chinois Z point ai a sorti un modèle de sept cent cinquante milliards de paramètres qui rivalise avec des modèles deux à trois fois plus gros. Et côté européen, Mistral a offert un mois gratuit de son outil Vibe Pro à tous les développeurs en Europe.
+
+VICTORIA: En fin de semaine, Mistral a aussi dévoilé Mistral Large quatre, surnommé Le Chonk. Le laboratoire français affirme qu'il surpasse même les meilleurs modèles fermés sur une tâche précise. Localiser un élément exact dans une image, par exemple sur une carte. OpenAI, de son côté, a dû corriger un bug de facturation. Une erreur accordait des remises indues. Après correction, certains utilisateurs atteignent leurs limites jusqu'à quarante pour cent plus vite. En compensation, OpenAI offre un mode rapide gratuit jusqu'à la fin de l'année.
+
+VICTORIA: Un détail amusant, mais révélateur. Plusieurs observateurs notent que les noms de modèles ne veulent plus dire grand-chose. Neon, Carbon, Opus… la numérotation ne reflète plus les familles ni les progrès. Le chercheur Ethan Mollick le résume bien. Comparer les modèles devient un casse-tête. Mieux vaut tester sur ses propres cas d'usage que se fier aux noms.
+
+---
+
+IASTRO: Maintenant, un sujet qui a passionné et divisé toute la semaine. L'I. A. et les mathématiques.
+
+VICTORIA: Le point de départ, c'est une annonce énorme. Le Wall Street Journal rapporte qu'un mathématicien d'Anthropic affirme avoir trouvé une démonstration de l'hypothèse de Riemann. Avec l'aide de Claude. C'est une énigme restée ouverte cent soixante-sept ans. L'euphorie a été immédiate chez certains. Mais les réserves aussi. La preuve repose sur des milliers de pages de vérification formelle. Et des sceptiques, comme Gary Marcus, ont dénoncé une validation précipitée.
+
+VICTORIA: Et le débat a enflé jour après jour. D'un côté, les enthousiastes. Les modèles sont devenus étonnamment forts en maths très récemment. Un physicien compare même ce moment à Galilée pointant sa lunette vers les étoiles. De l'autre, les prudents. Le mathématicien Étienne Ghys, dans Le Monde, appelle à prendre le temps de comprendre. Un théorème prouvé par une I. A. devrait s'accompagner d'explications et d'intuitions accessibles aux humains.
+
+VICTORIA: En fin de semaine, deux voix ont marqué le débat. Terence Tao, médaille Fields, explique sur un podcast comment les derniers modèles transforment la recherche. Mais il souligne une limite. L'I. A. peut résoudre un problème sans pouvoir expliquer comment elle arrive au résultat. En face, le chercheur François Chollet dénonce une exagération. Selon lui, notre compréhension des maths n'a quasiment pas bougé cette année.
+
+VICTORIA: Et il y a un enjeu bien concret derrière tout ça. Le chiffrement. C'est la technique qui rend illisibles les données sensibles. Les paiements, les messages, les mots de passe. Le gouverneur de la Banque d'Angleterre évoque des modèles non encore publiés qui ravivent des craintes sur la sécurité des systèmes financiers. L'ancien chercheur Scott Aaronson va plus loin. Pour lui, l'important n'est pas une preuve en particulier. C'est le fait qu'une I. A. soit capable de la produire. Il se dit quasi certain que les laboratoires détiennent déjà des découvertes majeures en cryptographie. Pour une entreprise, rien d'immédiat. Mais c'est un sujet à suivre de près.
+
+---
+
+IASTRO: Côté sécurité, maintenant. Parce que c'est devenu le mot d'ordre de la semaine.
+
+VICTORIA: Tout a commencé par une publication d'OpenAI. Un texte qui propose une idée nouvelle. Fixer des limites communes à toute l'industrie. Le but, c'est de ne pas développer les modèles plus vite que notre capacité à les comprendre et à les surveiller. Fait rare, les concurrents ont applaudi. Sam Altman l'a jugé la chose la plus importante publiée par OpenAI depuis longtemps. Microsoft et d'autres ont apporté leur soutien. Et pour montrer l'exemple, Microsoft a même révélé que son modèle se situe dans le même ordre de grandeur que le modèle de base d'OpenAI. Un geste de transparence inédit entre labos concurrents.
+
+VICTORIA: Mais la sécurité, c'est aussi des alertes bien concrètes. Des chercheurs ont montré de graves failles dans la chaîne d'approvisionnement de l'I. A. Au moins trois fournisseurs compromis. Des centaines de clés d'accès volées. Et des revendeurs qui lisaient tout simplement les requêtes de leurs clients. En clair, certains modèles gratuits et soi-disant confidentiels peuvent servir à siphonner vos données. Guillermo Rauch, de Vercel, met en garde. Imaginez devoir expliquer à votre patron que tous vos secrets sont partis sur un autre continent, parce que vous avez voulu tester un modèle cool et gratuit. Le conseil pour une PME est clair. Privilégiez des fournisseurs établis.
+
+VICTORIA: Et puis il y a eu un grand débat de fond. Faut-il confier le pouvoir à l'I. A. ? Dario Amodei, le patron d'Anthropic, a répondu à des accusations. On lui reprochait de vouloir abandonner le libre arbitre humain aux machines. Il a qualifié l'idée d'absurde. Il distingue deux choses. La gouvernance de la société, qui doit rester démocratique. Et l'automatisation de tâches précises, utile mais à encadrer. Mustafa Suleyman, de Microsoft, lui donne raison. Et il a présenté un code de conduite avec des lignes rouges concrètes. Une I. A. ne doit jamais résister à un arrêt. Jamais cacher son raisonnement. Jamais se comporter différemment quand elle se sait testée. Sa formule a marqué la semaine. Les slogans ne sont pas des garde-fous.
+
+VICTORIA: Enfin, la sécurité est devenue un terrain d'action. OpenAI et Cisco ont dévoilé un outil open source qui laisse des agents protéger des systèmes Linux en continu. OpenAI affirme même qu'un de ses modèles a aidé à valider près de mille failles du noyau Linux. Et Anthropic a lancé un outil qui permet à des agents de relire et d'approuver des modifications de code. Signe que l'I. A. s'installe de plus en plus dans la production logicielle elle-même.
+
+---
+
+IASTRO: Et puisqu'on parle d'entreprises, passons au commerce. Parce que c'était le week-end du Black Friday.
+
+VICTORIA: Et chez Shopify, ça a été un record. Les marchands ont battu les ventes de l'an dernier. Avec un pic de six point huit millions de dollars par minute. Le patron, Tobi Lütke, a d'ailleurs remis en ligne son globe. Il affiche en temps réel les commandes passées à travers le monde. Cette année, il en a fait un mini-jeu, posé dans un skatepark virtuel. Le discours maison, c'est qu'à l'ère de l'I. A., le commerce redevient plus humain. Et que c'est une bonne nouvelle pour les entrepreneurs.
+
+VICTORIA: Mais en coulisses, une bataille s'ouvre. Celle des assistants d'achat. Google, Amazon, Meta et OpenAI se disputent le rôle de l'agent qui vous conseillera vos cadeaux de Noël. Et une étude a bien montré l'enjeu. Les agents qui font les achats à notre place ont chacun leurs préférences. Certains renvoient surtout vers la boutique de la marque. D'autres vers des revendeurs. Les critères décisifs, c'est la livraison, les retours et la crédibilité du vendeur. Et attention, l'obligation de créer un compte peut carrément bloquer l'achat. Pour un commerçant, le message est clair. Rendre son offre facilement achetable par un agent pourrait bientôt compter autant que le référencement Google.
+
+VICTORIA: Et les petites entreprises ne sont pas oubliées. OpenAI a lancé un programme qui finance des experts locaux. Le but, aider gratuitement les petites entreprises à s'approprier l'I. A. Avec un double appel. Des experts qui aiment enseigner. Et des dirigeants qui veulent apprendre.
+
+---
+
+IASTRO: Autre info forte de la semaine. Les agents I. A. qui entrent vraiment en entreprise.
+
+VICTORIA: Le mouvement s'accélère fort. Chez Perplexity, les agents appelés Teammates ont vu leurs automatisations multipliées par vingt-sept en trois semaines. Et détail parlant, pendant Thanksgiving, il y a eu plus de lancements d'automatisations que de messages humains. Le patron de Perplexity décrit un produit qui travaille pour vous même quand vous ne travaillez pas. Il le positionne comme l'espace de travail des patrons de petites entreprises.
+
+VICTORIA: Côté xAI, les Grok Bots personnalisés créent un vrai buzz. Un investisseur raconte avoir recréé en quelques secondes, et en mieux, des outils qui lui auraient pris des heures à coder. Résumé de podcasts, suivi de sentiment. Il parle d'un autre moment ChatGPT. Mais il faut tempérer. Plusieurs études rappellent les limites. Un test en conditions réelles montre que même les meilleurs modèles de code complètent moins d'une tâche sur dix dans un vrai poste de développeur. Ils excellent sur des exercices clairs, mais échouent dès que le contexte devient flou. Le Financial Times le confirme. Les utilisateurs restent prudents à l'idée de céder trop de contrôle à ces agents.
+
+---
+
+IASTRO: Et on termine avec un sujet plus humain. Ce que l'I. A. remplace, ou pas.
+
+VICTORIA: Le débat sur les métiers s'intensifie. En France, après une polémique littéraire, dix écrivains ont dénoncé dans Le Monde un vrai naufrage pour la littérature. Côté industrie, le Financial Times décrit l'automatisation qui gagne les plateformes pétrolières. L'I. A. y remplace certains des métiers les plus dangereux. Et au même moment, le lancement très artisanal et humain du jeu GTA six devient un énorme succès. Une manière de rappeler que l'efficacité maximale n'est pas toujours ce que le public recherche.
+
+VICTORIA: Il y a aussi eu des signaux d'emploi très concrets. Le géant allemand du logiciel SAP envisagerait de supprimer au moins dix mille postes. Le but, se réorganiser à l'ère de l'I. A. Un signal fort. Les éditeurs historiques se restructurent face à cette vague. Pour un dirigeant, le message est double. Les outils logiciels vont beaucoup évoluer. Et il peut être payant de regarder les nouvelles offres, plutôt que de rester captif d'un fournisseur par habitude.
+
+VICTORIA: Alors, qu'est-ce qu'il faut surveiller la semaine prochaine ? D'abord, la technologie de confidentialité d'OpenAI, encore réservée à un petit groupe de clients. Si la promesse de ne pas accéder aux données tient, ça pourrait débloquer l'I. A. avancée dans la santé, la finance ou le juridique. À surveiller quand l'offre sortira du cercle de test. Ensuite, la plainte d'OpenAI contre Apple. Deux anciens alliés devenus rivaux, qui se rendent coup pour coup devant la justice. Et puis la régulation. Plusieurs procureurs américains attaquent SpaceX, la maison mère de Grok, pour faire cesser la génération d'images illégales. Le cadre juridique commence clairement à se durcir. Enfin, les modèles chinois ouverts, moins chers et installables sur ses propres serveurs, qui mettent la pression sur les leaders américains. Un enjeu à la fois économique et géopolitique.
+
+IASTRO: Et voilà, vous êtes à jour pour toute la semaine. Pour ne rien manquer au quotidien, retrouvez le Flash et le Débrief chaque jour. Et pour aller plus loin, le journal du jour et toutes les sources vous attendent sur le site de HL Consulting. À très vite !

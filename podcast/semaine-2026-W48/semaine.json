@@ -1,0 +1,15 @@
+{
+  "id": "semaine-2026-W48",
+  "date": "2026-11-29",
+  "period": "du 23 au 29 novembre",
+  "days": 6,
+  "seconds": 853,
+  "public": false,
+  "telegram_sent": true,
+  "telegram_receipt": {
+    "message_id": 14,
+    "thumbnail_width": 320,
+    "thumbnail_height": 320,
+    "podcast_links_confirmed": false
+  }
+}
