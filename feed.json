@@ -20399,5 +20399,61 @@
     "tweet_url": "https://x.com/AravSrinivas/status/2126900633471246499",
     "media": false,
     "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-11-29",
+    "titre_fr": "Mistral lance ses Managed Agents en préversion publique",
+    "resume_fr": "Mistral ouvre en préversion publique ses « Managed Agents », conçus pour faire tourner des agents en production de façon plus fiable. La démonstration s'appuie sur un agent basé sur Mistral Large 4 confronté à une faille de sécurité.",
+    "tags": [
+      "mistral",
+      "agents",
+      "produit",
+      "automatisation"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/MistralAI/status/2126964391413252367",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-11-29",
+    "titre_fr": "Perplexity ajoute un « Code Quality Auditor » à ses Teammates",
+    "resume_fr": "Perplexity propose un nouvel agent capable d'auditer du code généré par IA pour repérer bugs, failles et gaspillage de tokens. Dans l'exemple cité, il aurait identifié des fuites de configuration et réduit fortement une facture d'API. Disponible sur le web pour les utilisateurs de Perplexity Computer.",
+    "tags": [
+      "agents",
+      "produit",
+      "automatisation"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/AskPerplexity/status/2127163475206218217",
+    "media": true,
+    "auteur_x": "@AskPerplexity"
+  },
+  {
+    "date": "2026-11-29",
+    "titre_fr": "Shopify annonce un Black Friday record",
+    "resume_fr": "Shopify revendique un Black Friday record pour ses marchands et se prépare au Cyber Monday. L'info illustre le poids croissant du e-commerce et des outils associés pendant le pic d'achats de fin d'année.",
+    "tags": [
+      "shopify",
+      "commerce",
+      "vente"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/harleyf/status/2127113043540902070",
+    "media": true,
+    "auteur_x": "@harleyf"
+  },
+  {
+    "date": "2026-11-29",
+    "titre_fr": "Perplexity prépare des explications techniques en vidéo",
+    "resume_fr": "Perplexity annonce une prochaine fonctionnalité permettant de générer des vidéos pédagogiques expliquant des concepts d'ingénierie, bientôt accessible à tous les utilisateurs via Computer.",
+    "tags": [
+      "produit",
+      "recherche"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/AravSrinivas/status/2127105289426202915",
+    "media": false,
+    "auteur_x": "@AravSrinivas"
   }
 ]
