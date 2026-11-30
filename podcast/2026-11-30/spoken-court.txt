@@ -1,0 +1,23 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du trente novembre, reste avec nous, ça vaut le détour. On commence fort, avec la cryptographie.
+VICTORIA: Plusieurs laboratoires d'I. A., dont Anthropic, auraient réalisé une avancée théorique pour casser les codes. Un comité de vingt et un experts prépare une déclaration officielle. Rassurant à ce stade, cela ne menace pas tout de suite nos communications ni nos paiements.
+
+---
+
+IASTRO: Côté Google, maintenant.
+VICTORIA: Des utilisateurs ont vu leur compte temporairement verrouillé, et ils accusaient l'I. A. Gemini. Sundar Pichai est intervenu lui-même. Selon lui, c'étaient des signaux de sécurité automatiques, et le problème est réglé. Dès demain, Google renforce la vérification par SMS pour se débloquer en quelques secondes. Pour une PME qui vit sur son compte Google, mieux vaut avoir une solution de secours.
+
+---
+
+IASTRO: On parle aussi de bourse et de régulation.
+VICTORIA: Jensen Huang, le patron de Nvidia, doit témoigner cette semaine devant le Congrès américain. En parallèle, les valeurs tech restent nerveuses, portées par un fonds de soutien de quinze milliards de dollars préparé par la Corée du Sud.
+
+---
+
+IASTRO: Et pendant ce temps, le Black Friday.
+VICTORIA: Ce fut le jour le plus actif jamais enregistré pour les agents I. A. d'achat, selon Stripe. Les transactions ont bondi de trente-six pour cent par rapport au record précédent. Un tiers des clients ont utilisé un agent pour la première fois, et Shopify annonce un Black Friday record.
+
+---
+
+IASTRO: On termine avec les outils pour les entreprises.
+VICTORIA: Le français Mistral a lancé en préversion ses Managed Agents, pensés pour tenir dans la durée. Et Perplexity déploie un outil qui audite le code produit par d'autres I. A., pour chasser bugs et gaspillage.
+IASTRO: C'est tout pour aujourd'hui. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long. À bientôt.
