@@ -20455,5 +20455,134 @@
     "tweet_url": "https://x.com/AravSrinivas/status/2127105289426202915",
     "media": false,
     "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "Mistral publie Clipstral, un modèle multimodal open-weight",
+    "resume_fr": "Mistral lance Clipstral (Mistral Multimodal Embed), un modèle ouvert de 1,2 milliard de paramètres qui place images, vidéos et textes multilingues dans un même espace de représentation. Il revendique les meilleures performances de recherche image/vidéo parmi les modèles ouverts jusqu'à 4B et tourne sur un seul GPU H100/H200, y compris en interne.",
+    "tags": [
+      "mistral",
+      "modeles",
+      "open-source",
+      "recherche"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/MistralAI/status/2127405079850271079",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "Qwen lance un modèle vocal temps réel en duplex intégral",
+    "resume_fr": "Alibaba présente Qwen-Audio-3.1-Live, un modèle de parole temps réel conçu pour les conversations en duplex intégral et la collaboration sur des tâches. Il gère mieux les interruptions et les tours de parole, et vise des usages comme le service client, l'éducation et les assistants embarqués.",
+    "tags": [
+      "modeles",
+      "produit",
+      "service-client"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+    "media": true,
+    "auteur_x": "@Alibaba_Qwen"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "Anthropic publie des travaux sur la cryptographie post-quantique",
+    "resume_fr": "Anthropic dévoile quatre articles théoriques sur la cryptographie à base de réseaux euclidiens, obtenus à l'aide de modèles Claude non publiés. Un algorithme résout plus vite certains problèmes derrière des standards post-quantiques, mais uniquement pour des tailles de clés irréalistes : aucune conséquence pratique immédiate sur la sécurité actuelle.",
+    "tags": [
+      "anthropic",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/AnthropicAI/status/2127538548119339339",
+    "media": false,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "Claude déploie Projects en bêta pour les offres Team et Enterprise",
+    "resume_fr": "Anthropic ouvre en bêta la fonction Projects sur ses plans Team et Enterprise. L'idée : confier une tâche volumineuse à Claude (réponse à un appel d'offres, migration de code) qu'il découpe en plusieurs fils exécutés en parallèle.",
+    "tags": [
+      "anthropic",
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/claudeai/status/2127510153205608636",
+    "media": false,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "OpenAI propose des limites à la superintelligence",
+    "resume_fr": "OpenAI publie deux principes affirmant que les humains doivent rester aux commandes et qu'il faut encadrer jusqu'où une IA peut dépasser l'intelligence humaine. Sam Altman détaille l'idée de limites évolutives sur la puissance de la superintelligence, liées aux progrès de la sûreté.",
+    "tags": [
+      "openai",
+      "politique-ia"
+    ],
+    "score": 57,
+    "tweet_url": "https://x.com/OpenAI/status/2127474840118702200",
+    "media": false,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "Dario Amodei détaille cinq principes pour légiférer sur l'IA",
+    "resume_fr": "Le patron d'Anthropic publie la suite de son essai « We Must Pace the Frontier » et propose cinq principes de régulation, dont un « frein » à l'auto-amélioration récursive pour garder l'humain dans la boucle. Il indique aussi qu'Anthropic a retardé d'au moins six semaines le pré-entraînement de son prochain modèle pour renforcer sécurité et alignement.",
+    "tags": [
+      "anthropic",
+      "politique-ia",
+      "modeles"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/DarioAmodei/status/2127395811915145423",
+    "media": false,
+    "auteur_x": "@DarioAmodei"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "Perplexity lance un agent qui transforme un site web en application mobile",
+    "resume_fr": "Perplexity introduit « Mobile Developer », un agent qui convertit l'URL d'un site en application iOS et Android. Il reconstruit chaque page avec le contenu réel, teste dans des émulateurs et fournit un aperçu live via QR code. Disponible pour les utilisateurs de Perplexity Computer.",
+    "tags": [
+      "produit",
+      "agents",
+      "no-code",
+      "commerce"
+    ],
+    "score": 56,
+    "tweet_url": "https://x.com/AskPerplexity/status/2127499317976207617",
+    "media": true,
+    "auteur_x": "@AskPerplexity"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "Domu lève 15 M$ pour ses agents IA dans la finance",
+    "resume_fr": "La startup Domu (YC S24) développe des agents IA pour les conversations liées à l'argent (recouvrement, vente, rétention client) et annonce une série A de 15 M$. Elle travaille avec quatre des cinq plus gros acteurs du paiement fractionné aux États-Unis, dont Affirm.",
+    "tags": [
+      "agents",
+      "talents",
+      "service-client",
+      "paiement"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/ycombinator/status/2127466102313914368",
+    "media": true,
+    "auteur_x": "@ycombinator"
+  },
+  {
+    "date": "2026-11-30",
+    "titre_fr": "Nat Lambert relativise l'avance d'Anthropic sur les modèles",
+    "resume_fr": "Le chercheur Nathan Lambert estime que l'arrivée rapide de Gemini Neon chez DeepMind, au niveau de Claude Opus 5.5, montre qu'aucun acteur ne détient d'avance imprenable. Selon lui, construire un modèle de pointe demande surtout capital, talent et une culture d'excellence durable.",
+    "tags": [
+      "modeles",
+      "anthropic",
+      "google",
+      "recherche"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/natolambert/status/2127377335082955196",
+    "media": false,
+    "auteur_x": "@natolambert"
   }
 ]
