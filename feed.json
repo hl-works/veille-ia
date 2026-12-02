@@ -20584,5 +20584,144 @@
     "tweet_url": "https://x.com/natolambert/status/2127377335082955196",
     "media": false,
     "auteur_x": "@natolambert"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Google DeepMind publie CellGemma, un modèle ouvert pour la recherche sur le cancer",
+    "resume_fr": "Google dévoile CellGemma, un modèle open-weights (licence Apache 2.0) qui prédit la réaction des cellules humaines aux médicaments pour accélérer le criblage de traitements avant les tests en laboratoire. Léger, il tourne sur un seul GPU et a déjà aidé à identifier des pistes contre des cellules cancéreuses résistantes.",
+    "tags": [
+      "google",
+      "modeles",
+      "open-source",
+      "recherche"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/sundarpichai/status/2127810568619012413",
+    "media": true,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Amazon revient dans la course avec Ergo, un modèle de code open-weights",
+    "resume_fr": "Amazon lance Ergo, un modèle de génération de code à poids ouverts qu'il présente comme surpassant les autres modèles ouverts américains sur plusieurs tests de programmation. Un retour remarqué d'Amazon dans la compétition des modèles.",
+    "tags": [
+      "modeles",
+      "open-source"
+    ],
+    "score": 66,
+    "tweet_url": "https://x.com/emollick/status/2127866255113703520",
+    "media": true,
+    "auteur_x": "@emollick"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Meta ouvre les commandes du Muse Charm à 299 dollars",
+    "resume_fr": "Meta commence à commercialiser le Muse Charm, un petit appareil de la taille d'une paume qui fait tourner son agent Muse sans smartphone. Vendu 299 dollars, il arrive pour les fêtes, bien avant l'appareil d'OpenAI et Jony Ive attendu en 2027.",
+    "tags": [
+      "meta",
+      "produit",
+      "hardware"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/alexandr_wang/status/2127829582284026170",
+    "media": true,
+    "auteur_x": "@alexandr_wang"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Black Friday–Cyber Monday : 18,1 milliards de dollars pour les marchands Shopify",
+    "resume_fr": "Shopify annonce 18,1 milliards de dollars de ventes sur le week-end BFCM, en hausse de 24 % sur un an. 94 millions d'acheteurs, 25 500 premières ventes de nouveaux commerçants et des commandes issues des canaux IA multipliées par 6,6 par rapport à l'an dernier.",
+    "tags": [
+      "produit",
+      "commerce",
+      "shopify",
+      "vente"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/tobi/status/2127751738358939773",
+    "media": false,
+    "auteur_x": "@tobi"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Gemini grignote la part de dépenses d'OpenAI et Anthropic",
+    "resume_fr": "Selon les données de plusieurs plateformes (Vercel AI Gateway, OpenRouter), les modèles Google Gemini, notamment la version Neon, gagnent du terrain auprès des développeurs et captent pour la première fois en 2026 davantage de dépenses que ceux d'Anthropic sur un week-end.",
+    "tags": [
+      "google",
+      "openai",
+      "anthropic",
+      "modeles"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/rauchg/status/2127790057893601331",
+    "media": false,
+    "auteur_x": "@rauchg"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Mistral : Voxtral Small 24B en tête des modèles vocaux open-source",
+    "resume_fr": "Mistral annonce que son modèle Voxtral Small 24B se classe premier parmi les modèles open-source sur le benchmark Entity de Voice Arena, en particulier pour la reconnaissance des noms, e-mails et chiffres.",
+    "tags": [
+      "mistral",
+      "modeles",
+      "open-source"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/MistralAI/status/2127701393465311549",
+    "media": false,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Kernel lève 60 millions de dollars pour l'infrastructure des agents web",
+    "resume_fr": "La startup Kernel (Y Combinator S25) annonce une série B de 60 millions de dollars. Elle fournit aux agents IA de quoi charger des sites, prouver leur identité et payer au nom d'un utilisateur, et dit avoir déjà alimenté 200 millions de navigateurs pour 4 000 entreprises.",
+    "tags": [
+      "agents",
+      "produit",
+      "automatisation"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/ycombinator/status/2127843094242705766",
+    "media": true,
+    "auteur_x": "@ycombinator"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Apple intègre les contenus de plus de 20 médias dans les réponses de Siri",
+    "resume_fr": "Apple a signé des accords avec plus de vingt rédactions (dont AP, CNN et le Washington Post) pour alimenter les réponses de Siri avec leurs articles, avec des liens renvoyant vers chaque source.",
+    "tags": [
+      "produit"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/rowancheung/status/2127892142786015439",
+    "media": false,
+    "auteur_x": "@rowancheung"
+  },
+  {
+    "date": "2026-12-01",
+    "titre_fr": "Perplexity : les apps web deviennent des applications de bureau",
+    "resume_fr": "Perplexity permet désormais de transformer n'importe quelle application web créée dans Perplexity Computer en application de bureau autonome, lancée dans sa propre fenêtre. Disponible sur Chrome et Edge pour les utilisateurs de Computer.",
+    "tags": [
+      "produit",
+      "no-code"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/AskPerplexity/status/2127797225585775103",
+    "media": true,
+    "auteur_x": "@AskPerplexity"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "OpenAI lance GPT-6.2 Cyber et étend son partenariat avec AWS",
+    "resume_fr": "OpenAI présente GPT-6.2 Cyber, un modèle orienté cybersécurité plus économe en tokens, et débloque jusqu'à 25 millions de dollars de crédits AWS pour des usages de sécurité dans les secteurs essentiels. Le modèle sera accessible en avant-première via l'API OpenAI, Codex et Amazon Bedrock.",
+    "tags": [
+      "openai",
+      "modeles",
+      "hardware"
+    ],
+    "score": 74,
+    "tweet_url": "https://x.com/OpenAI/status/2127923202923860274",
+    "media": false,
+    "auteur_x": "@OpenAI"
   }
 ]
