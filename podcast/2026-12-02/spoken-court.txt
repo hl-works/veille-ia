@@ -1,0 +1,25 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du deux décembre. Restez avec nous, ça va vite et ça vaut le détour.
+
+IASTRO: On commence avec Amazon, qui frappe fort.
+
+VICTORIA: Amazon a lancé Ergo, son tout premier modèle à poids ouverts, qu'il présente comme le meilleur modèle américain de ce type pour le code. C'est un modèle de mille cent milliards de paramètres, qui reste tout juste derrière les meilleurs modèles chinois. Pour une PME, ça veut dire plus de choix et des coûts potentiellement plus bas, puisqu'on peut l'héberger en interne.
+
+---
+
+IASTRO: Côté Google, maintenant, place à la santé.
+
+VICTORIA: Google DeepMind a dévoilé CellGemma, un modèle ouvert et gratuit qui prédit comment nos cellules réagissent à un médicament, avant tout test en labo. Il a déjà aidé à rendre des cellules tumorales de nouveau sensibles à une immunothérapie. Et il est assez léger pour tourner sur une seule carte graphique.
+
+---
+
+IASTRO: Autre info du jour, OpenAI muscle la cybersécurité.
+
+VICTORIA: OpenAI a annoncé GPT six point deux Cyber, un modèle aux capacités de cybersécurité qualifiées d'inédites, avec Amazon. OpenAI va financer jusqu'à vingt-cinq millions de dollars de crédits cloud pour les secteurs essentiels. Mais attention, ces mêmes capacités pourraient aussi servir à des attaques.
+
+---
+
+IASTRO: Et on termine côté commerce, avec un Black Friday record.
+
+VICTORIA: Les marchands Shopify ont généré dix-huit milliards de dollars de ventes, en hausse de près d'un quart sur un an. Les commandes venues des canaux I. A. ont été multipliées par près de sept, une bonne nouvelle pour les petites boutiques. En revanche, les agents qui font les courses à votre place pèsent encore presque rien.
+
+IASTRO: C'est tout pour ce flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
