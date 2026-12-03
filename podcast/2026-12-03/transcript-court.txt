@@ -1,0 +1,15 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast IA du trois décembre. Installez-vous, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence par une alerte qui concerne tout le monde.
+VICTORIA: Huit géants de la tech, dont Amazon, Apple, Google, Microsoft, OpenAI et Anthropic, appellent ensemble à passer d'urgence à la cryptographie post-quantique. Ce sont des avancées menées par les labos d'IA qui ont déclenché cette alarme sur nos systèmes de chiffrement. Concrètement, pour une PME, rien à faire tout de suite, mais vos banques et hébergeurs vont mettre à jour leurs systèmes dans les mois qui viennent.
+
+IASTRO: Côté Google, maintenant.
+VICTORIA: Google dévoile Gemini quatre Live, une IA vocale qui répond en zéro virgule trois neuf seconde, soit plus de trois fois plus vite qu'avant. Une version traduit la parole dans plus de soixante-dix langues, avec un délai presque divisé par deux. Autrement dit, des assistants vocaux et de la traduction instantanée enfin fluides.
+
+IASTRO: Autre info du jour, chez OpenAI.
+VICTORIA: OpenAI ouvre ses Dots, des agents qui surveillent vos services et vous préviennent quand il faut agir, à l'abonnement Plus à vingt dollars par mois. Et surtout, ils arrivent enfin dans l'Union européenne, au Royaume-Uni et en Suisse. En gros, c'est un aperçu de l'IA qui agit toute seule en arrière-plan, à un prix d'entrée.
+
+IASTRO: Et on termine avec un signe de la folie des financements.
+VICTORIA: Jeff Dean, figure historique de l'IA chez Google, a levé un milliard deux cents millions de dollars pour sa nouvelle start-up, fondée en août seulement. Son but affiché, c'est d'accélérer la science et l'ingénierie. Et pourquoi c'est marquant ? Parce que les capitaux continuent d'affluer massivement vers l'IA.
+
+IASTRO: C'est tout pour aujourd'hui ! Toutes les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
