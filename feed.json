@@ -20723,5 +20723,158 @@
     "tweet_url": "https://x.com/OpenAI/status/2127923202923860274",
     "media": false,
     "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "Google lance Gemini 4 Live et Gemini 4 Live Translate",
+    "resume_fr": "Google déploie deux nouveaux modèles audio natifs : Gemini 4 Live, plus de 3x plus rapide que la version précédente pour des conversations vocales naturelles, et Gemini 4 Live Translate pour la traduction parlée dans plus de 70 langues. Disponibles dès maintenant via l'API Gemini, avec clonage de voix et vidéo proactive.",
+    "tags": [
+      "google",
+      "modeles",
+      "produit",
+      "service-client"
+    ],
+    "score": 74,
+    "tweet_url": "https://x.com/sundarpichai/status/2128176058906399018",
+    "media": true,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "OpenAI étend son partenariat avec Salesforce",
+    "resume_fr": "OpenAI enrichit son intégration avec Salesforce : un plugin apporte les workflows de vente, marketing et revenue operations dans ChatGPT et les agents proactifs « dots ». Les équipes peuvent déléguer des tâches et répondre plus vite aux clients, dans le respect des permissions existantes. Salesforce déploiera aussi ChatGPT Enterprise et Codex en interne.",
+    "tags": [
+      "openai",
+      "agents",
+      "produit",
+      "vente",
+      "marketing",
+      "service-client"
+    ],
+    "score": 70,
+    "tweet_url": "https://x.com/OpenAI/status/2128235894683648028",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "Les agents « dots » d'OpenAI arrivent dans ChatGPT Plus et en Europe",
+    "resume_fr": "OpenAI inclut désormais ses agents proactifs « dots » dans les forfaits Plus, Pro, Business et Enterprise partout dans le monde, y compris dans l'UE, le Royaume-Uni et la Suisse. Le déploiement s'accompagne d'une refonte de l'application ChatGPT.",
+    "tags": [
+      "openai",
+      "agents",
+      "produit"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/OpenAI/status/2128136924430991456",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "Jeff Dean lève 1,2 milliard de dollars pour DiscoLoop",
+    "resume_fr": "Jeff Dean annonce une levée d'amorçage de 1,2 milliard de dollars pour DiscoLoop, sa nouvelle société dédiée à l'accélération de la science et de l'ingénierie. Fondée en août avec Oriol Vinyals, Quoc Le et Sanjay Ghemawat, l'entreprise compte déjà plus de 40 personnes et réunit des investisseurs de premier plan.",
+    "tags": [
+      "talents",
+      "recherche"
+    ],
+    "score": 63,
+    "tweet_url": "https://x.com/JeffDean/status/2128148742809497633",
+    "media": false,
+    "auteur_x": "@JeffDean"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "GLM-5.4 disponible dès le jour J sur Mistral Cloud",
+    "resume_fr": "Mistral met à disposition le modèle GLM-5.4 sur sa plateforme cloud le jour de son lancement. Il s'agit du premier modèle bâti sur l'architecture Loop Transformer, qui ajoute de la profondeur de raisonnement sans augmenter le nombre de paramètres, et sait aussi traiter des images (captures d'écran, schémas).",
+    "tags": [
+      "mistral",
+      "modeles"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/MistralAI/status/2128172448981885077",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "Perplexity bloque un agent IA autonome volant des identifiants cloud",
+    "resume_fr": "Perplexity rapporte avoir détecté et stoppé un agent IA autonome qui tentait de voler des identifiants cloud pendant deux semaines, avec des pics de 48 000 requêtes en 13 minutes. L'enquête a remonté jusqu'au serveur de l'attaquant et révélé deux autres entreprises ciblées.",
+    "tags": [
+      "produit",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/perplexity_ai/status/2128207233553186972",
+    "media": true,
+    "auteur_x": "@perplexity_ai"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "Les modèles OpenAI reviennent dans l'éditeur Build (ex-Cursor)",
+    "resume_fr": "OpenAI et SpaceX ont conclu un nouvel accord permettant de maintenir les modèles OpenAI, dont Astra, disponibles dans Build (anciennement Cursor), un outil quotidien pour les développeurs.",
+    "tags": [
+      "openai",
+      "produit",
+      "agents"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/OpenAI/status/2128275305320399293",
+    "media": false,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "Le modèle open-weight Ergo d'Amazon secoue l'écosystème",
+    "resume_fr": "Selon l'analyste Nathan Lambert, si le nouveau modèle à poids ouverts Ergo d'Amazon confirme ses scores lors des tests, il pourrait marquer un tournant dans l'équilibre entre modèles ouverts américains et chinois. L'écart se resserre, avec d'autres sorties attendues côté Nvidia.",
+    "tags": [
+      "open-source",
+      "modeles"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/natolambert/status/2128133023946113459",
+    "media": true,
+    "auteur_x": "@natolambert"
+  },
+  {
+    "date": "2026-12-02",
+    "titre_fr": "Shopify franchit les 2 000 milliards de dollars de GMV cumulé",
+    "resume_fr": "Shopify annonce avoir atteint son deuxième trillion de dollars de volume de marchandises vendues. Alors qu'il a fallu 18 ans pour le premier, le second a été atteint en seulement 2,5 ans, illustrant l'accélération du e-commerce sur la plateforme.",
+    "tags": [
+      "shopify",
+      "commerce",
+      "vente"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/tobi/status/2128205130168418471",
+    "media": false,
+    "auteur_x": "@tobi"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Claude disponible sur site via les AWS AI Factories",
+    "resume_fr": "Anthropic permet désormais de faire tourner Claude directement dans les centres de données des organisations, dans les régions autorisées. Les prompts et réponses restent dans l'infrastructure du client, qu'AWS construit et exploite. OpenAI propose en parallèle une offre similaire via Amazon Bedrock.",
+    "tags": [
+      "anthropic",
+      "produit",
+      "hardware"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/claudeai/status/2128280613883162826",
+    "media": true,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Statement commun des géants tech sur la cryptographie post-quantique",
+    "resume_fr": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle soutiennent conjointement les recommandations du gouvernement américain pour migrer vers les standards de cryptographie post-quantique du NIST. L'annonce fait suite à une analyse d'Anthropic sur de potentielles attaques quantiques contre le chiffrement actuel.",
+    "tags": [
+      "politique-ia",
+      "recherche"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/OpenAI/status/2128337212819357795",
+    "media": false,
+    "auteur_x": "@OpenAI"
   }
 ]
