@@ -20876,5 +20876,168 @@
     "tweet_url": "https://x.com/OpenAI/status/2128337212819357795",
     "media": false,
     "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Microsoft met à jour son modèle de transcription MAI Transcribe 2.5",
+    "resume_fr": "Microsoft présente MAI Transcribe 2.5, qu'il revendique comme leader sur plusieurs classements multilingues et dans l'audio bruité ou accentué. Le modèle serait nettement plus rapide que ses concurrents, toujours à 0,10 $ par heure d'audio, disponible via Foundry, OpenRouter et Vercel.",
+    "tags": [
+      "modeles",
+      "produit",
+      "automatisation"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/mustafasuleyman/status/2128534512808456242",
+    "media": true,
+    "auteur_x": "@mustafasuleyman"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Mistral présente Crashtral, un modèle de physique des crashs",
+    "resume_fr": "Mistral lance Crashtral, son premier modèle de fondation en physique, qui prédit la trajectoire complète d'un crash automobile en quelques secondes au lieu de 24 heures de simulation. Le modèle de 1,5 milliard de paramètres sera publié en open-weight sur Hugging Face en janvier.",
+    "tags": [
+      "mistral",
+      "modeles",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/MistralAI/status/2128490064321679480",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Google publie MedGemma 2 pour la santé",
+    "resume_fr": "Google DeepMind sort MedGemma 2, son modèle ouvert multimodal le plus avancé pour la santé, bâti sur Gemma 4. Il vise des applications cliniques permettant d'exploiter des dossiers patients autorisés et de citer des recommandations vérifiables.",
+    "tags": [
+      "google",
+      "modeles",
+      "open-source",
+      "recherche"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+    "media": true,
+    "auteur_x": "@GoogleDeepMind"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "MiniMax met en ligne son modèle M4",
+    "resume_fr": "Le laboratoire chinois MiniMax a publié son nouveau modèle M4, déjà accessible dans plusieurs plateformes. Certains observateurs invitent toutefois à vérifier si ses scores de benchmark reflètent réellement ses performances en usage.",
+    "tags": [
+      "modeles",
+      "open-source"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/openclaw/status/2128509024182382852",
+    "media": true,
+    "auteur_x": "@openclaw"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Claude déploie ses fonctions de finances personnelles aux États-Unis",
+    "resume_fr": "Anthropic ouvre à 100 % des abonnés Pro, Max et Ultra américains la fonctionnalité de finances personnelles de Claude, en version bêta.",
+    "tags": [
+      "anthropic",
+      "produit"
+    ],
+    "score": 44,
+    "tweet_url": "https://x.com/claudeai/status/2128554320027066723",
+    "media": false,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Claude arrive sur l'Apple Watch",
+    "resume_fr": "Anthropic ajoute Claude sur Apple Watch : il devient possible de lancer une conversation vocale depuis le poignet ou de reprendre un échange récent. Disponible pour tous les abonnements via la mise à jour de l'app iPhone.",
+    "tags": [
+      "anthropic",
+      "produit"
+    ],
+    "score": 38,
+    "tweet_url": "https://x.com/claudeai/status/2128507514912407674",
+    "media": true,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Mistral active le marquage et la détection de contenus IA",
+    "resume_fr": "Mistral rend disponible le watermarking et la détection de textes ou fichiers générés par IA dans ses produits. Le marquage est activé par défaut dans Vibe et configurable dans Studio et l'API.",
+    "tags": [
+      "mistral",
+      "produit"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/MistralAI/status/2128416994567348586",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "OpenAI engage 100 M$ pour aider les associations à adopter l'IA",
+    "resume_fr": "La fondation OpenAI consacre 100 millions de dollars au programme « Frontier for All » destiné à aider les organisations à but non lucratif à implémenter l'IA. Les associations pourront choisir les outils de leur choix, avec l'accompagnement d'ingénieurs OpenAI.",
+    "tags": [
+      "openai",
+      "politique-ia"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/OpenAI/status/2128580034936087028",
+    "media": false,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-03",
+    "titre_fr": "Course au chiffrement post-quantique sur le web",
+    "resume_fr": "Après des annonces des labos IA touchant certaines méthodes de chiffrement, Apple, Google, Microsoft et OpenAI appellent à passer à des standards résistants au quantique. Des fournisseurs comme Vercel déploient déjà des certificats et un chiffrement renforcés.",
+    "tags": [
+      "politique-ia",
+      "produit"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/rauchg/status/2128619417483592118",
+    "media": true,
+    "auteur_x": "@rauchg"
+  },
+  {
+    "date": "2026-12-04",
+    "titre_fr": "Alibaba lance Qwen4-35B-A3B en open-weight",
+    "resume_fr": "Alibaba publie Qwen4-35B-A3B, un modèle multimodal MoE (35B de paramètres, 3B activés) sous licence Apache 2.0, avec contexte natif d'un million de tokens. Il tourne sur un seul GPU en version quantifiée et vise les tâches agentiques et le déploiement local en entreprise.",
+    "tags": [
+      "open-source",
+      "modeles",
+      "agents",
+      "automatisation"
+    ],
+    "score": 72,
+    "tweet_url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+    "media": true,
+    "auteur_x": "@Alibaba_Qwen"
+  },
+  {
+    "date": "2026-12-04",
+    "titre_fr": "Google sort Gemini 4 Live et sa traduction vocale temps réel",
+    "resume_fr": "Google dévoile Gemini 4 Live et Gemini 4 Live Translate, des modèles vocaux qui démarrent la réponse en 0,39 seconde et traduisent plus de 70 langues via n'importe quel casque. Les fonctions arrivent sur les lunettes connectées de Google le 10 décembre.",
+    "tags": [
+      "google",
+      "modeles",
+      "produit"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/amasad/status/2128710373033619560",
+    "media": false,
+    "auteur_x": "@amasad"
+  },
+  {
+    "date": "2026-12-04",
+    "titre_fr": "OpenAI à environ 50 Md$ de revenus annualisés, sous ses prévisions",
+    "resume_fr": "Selon le WSJ, OpenAI a terminé novembre autour de 50 milliards de dollars de revenus annualisés, stable sur deux mois et près de 20 % en dessous de ses prévisions internes. La publicité dans ChatGPT atteindrait 3 milliards de dollars de revenus annualisés.",
+    "tags": [
+      "openai",
+      "produit"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/rowancheung/status/2128705377315307724",
+    "media": false,
+    "auteur_x": "@rowancheung"
   }
 ]
