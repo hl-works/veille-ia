@@ -21039,5 +21039,128 @@
     "tweet_url": "https://x.com/rowancheung/status/2128705377315307724",
     "media": false,
     "auteur_x": "@rowancheung"
+  },
+  {
+    "date": "2026-12-04",
+    "titre_fr": "Google élargit sa gamme de modèles ouverts et audio",
+    "resume_fr": "Google présente plusieurs nouveautés : CellGemma et MedGemma 2 (modèles ouverts pour la santé basés sur Gemma 4), les modèles audio natifs Gemini 4 Live et Live Translate, et le déploiement mondial de Gemini 4 Neon dans la recherche pour les abonnés Pro et Ultra.",
+    "tags": [
+      "google",
+      "modeles",
+      "open-source",
+      "recherche"
+    ],
+    "score": 65,
+    "tweet_url": "https://x.com/GoogleAI/status/2128874428620505359",
+    "media": false,
+    "auteur_x": "@GoogleAI"
+  },
+  {
+    "date": "2026-12-04",
+    "titre_fr": "Microsoft : Copilot Fusion en tête des agents de code",
+    "resume_fr": "Satya Nadella annonce que Copilot Fusion se classe premier de l'index des agents d'Artificial Analysis, revendiquant la meilleure qualité parmi les agents de codage testés avec un coût par tâche jusqu'à 67 % inférieur.",
+    "tags": [
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 64,
+    "tweet_url": "https://x.com/satyanadella/status/2128913324612219128",
+    "media": false,
+    "auteur_x": "@satyanadella"
+  },
+  {
+    "date": "2026-12-04",
+    "titre_fr": "Mistral lance Clipstral, modèle de recherche visuelle",
+    "resume_fr": "Mistral présente Mistral Multimodal Embed (Clipstral), un modèle d'embedding multimodal pour la recherche visuelle. Via Mistral Forge, les équipes peuvent l'ajuster à leur domaine, par exemple pour détecter la déforestation en comparant des photos aériennes prises à plusieurs années d'intervalle.",
+    "tags": [
+      "mistral",
+      "modeles",
+      "produit"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/MistralAI/status/2128882023507128820",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-04",
+    "titre_fr": "Hugging Face introduit les conteneurs",
+    "resume_fr": "Hugging Face lance le support des images OCI et Docker aux côtés des modèles, jeux de données et Spaces, sans registre séparé. Grâce à Xet, seules les modifications sont poussées, avec compatibilité Docker, Kubernetes et GitHub Actions.",
+    "tags": [
+      "open-source",
+      "produit"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/huggingface/status/2128879369602867696",
+    "media": true,
+    "auteur_x": "@huggingface"
+  },
+  {
+    "date": "2026-12-04",
+    "titre_fr": "Vercel accélère le passage à la cryptographie post-quantique",
+    "resume_fr": "Vercel accélère le déploiement du chiffrement P-384 sur son CDN selon le calendrier de Google. Dans 100 jours, les sites sans certificat post-quantique afficheront un écran rouge d'avertissement dans Chrome. La moitié des nouveaux certificats sont déjà en P-384.",
+    "tags": [
+      "google",
+      "produit",
+      "politique-ia"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/rauchg/status/2128958956806803699",
+    "media": true,
+    "auteur_x": "@rauchg"
+  },
+  {
+    "date": "2026-12-05",
+    "titre_fr": "Gemini 4 Neon : forte dynamique chez Google",
+    "resume_fr": "Google indique que son modèle Gemini 4 Neon, lancé il y a deux semaines, a franchi 100 000 milliards de tokens cumulés sur ses API. Sundar Pichai évoque aussi un doublement des abonnements payants Google AI Ultra et un usage record de l'application Gemini.",
+    "tags": [
+      "google",
+      "modeles",
+      "produit"
+    ],
+    "score": 72,
+    "tweet_url": "https://x.com/sundarpichai/status/2129009868380279120",
+    "media": false,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-05",
+    "titre_fr": "Nvidia rate l'échéance de son rapport trimestriel",
+    "resume_fr": "Selon Gary Marcus, Nvidia n'a pas publié son rapport financier trimestriel à temps, évoquant des « faiblesses matérielles » dans son reporting financier. Des remarques critiques émanant d'une commission de la Chambre sur le rôle de Jensen Huang en matière de sécurité nationale sont également citées.",
+    "tags": [
+      "hardware",
+      "politique-ia"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/GaryMarcus/status/2129004432155431372",
+    "media": true,
+    "auteur_x": "@GaryMarcus"
+  },
+  {
+    "date": "2026-12-05",
+    "titre_fr": "Des découvertes IA fragilisent certaines cryptographies",
+    "resume_fr": "Des agences américaines ont indiqué le 2 décembre que des découvertes récentes dopées à l'IA affectent certains systèmes de chiffrement actuels, sans menace immédiate généralisée. Le risque « stocker maintenant, déchiffrer plus tard » préoccupe pour les données sensibles à long terme, et pousse à la transition post-quantique.",
+    "tags": [
+      "recherche",
+      "politique-ia"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/RamaswmySridhar/status/2129055000647385354",
+    "media": false,
+    "auteur_x": "@RamaswmySridhar"
+  },
+  {
+    "date": "2026-12-05",
+    "titre_fr": "Un boîtier à 3 499 $ pour une IA locale personnelle",
+    "resume_fr": "Greg Isenberg présente un petit ordinateur à 3 499 $, conçu par un jeune de 19 ans, qui utilise une IA locale pour apprendre les habitudes de son utilisateur (clés oubliées, jours de stress, etc.). Il y voit l'émergence d'une nouvelle catégorie d'appareils IA personnels.",
+    "tags": [
+      "hardware",
+      "produit"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/gregisenberg/status/2129017904712814718",
+    "media": true,
+    "auteur_x": "@gregisenberg"
   }
 ]
