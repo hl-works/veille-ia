@@ -1,0 +1,23 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast IA du cinq décembre. Restez avec nous, ça bouge beaucoup aujourd'hui.
+
+IASTRO: On commence avec Nvidia, dans la tourmente.
+
+VICTORIA: Nvidia a justifié le retard de son rapport trimestriel par un problème de gouvernance au sommet, admettant des faiblesses importantes dans ses contrôles internes. Son patron Jensen Huang a été longuement auditionné par le Congrès, avec une nouvelle audition prévue le dix décembre. Quand le premier fournisseur mondial de puces vacille, c'est tout l'écosystème qui tremble.
+
+IASTRO: Autre info du jour, l'IA fragiliserait la cryptographie.
+
+VICTORIA: Des agences américaines ont averti le deux décembre que des découvertes dopées à l'IA menacent une partie du chiffrement actuel, sans danger immédiat. Conséquence, le Bitcoin a plongé d'environ vingt pour cent. Attendez-vous à des mises à jour de sécurité imposées à vos sites dans les prochains mois.
+
+IASTRO: Côté OpenAI, maintenant.
+
+VICTORIA: Le chiffre d'affaires annualisé d'OpenAI stagnerait autour de cinquante milliards de dollars, avec un trimestre sans croissance. Cette crainte a secoué les valeurs tech. La vraie question n'est plus quel modèle est le plus intelligent, mais lequel est le plus simple à adopter.
+
+IASTRO: Et pendant ce temps, Google accélère.
+
+VICTORIA: Sundar Pichai se félicite d'un élan incroyable pour Gemini quatre Neon, avec les abonnements payants plus que doublés. En face, Microsoft place son agent Copilot Fusion en tête d'un classement d'agents de code. La concurrence tire les prix vers le bas et la qualité vers le haut.
+
+IASTRO: On termine avec les mathématiques.
+
+VICTORIA: La probable résolution par une IA de l'hypothèse de Riemann provoque un vif débat. Cédric Villani parle d'un irréversible changement d'ère. Le vrai défi reste de continuer à penser, bien au-delà des maths.
+
+IASTRO: C'est tout pour ce flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans l'édition longue. À bientôt !
