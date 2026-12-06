@@ -1,0 +1,87 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans La Semaine du Podcast IA, du lundi trente novembre au dimanche six décembre. Une semaine énorme, entre chiffrement qui tremble, puces sous surveillance et une pluie de nouveaux outils. Installez-vous, on rattrape tout ensemble.
+
+IASTRO: Et on commence par l'histoire qui a dominé toute la semaine. Le chiffrement qui protège internet.
+
+VICTORIA: C'est vraiment le fil rouge des sept derniers jours. Tout part d'un signal faible, lundi. Plusieurs laboratoires d'IA, dont Anthropic, auraient réalisé une avancée théorique en cryptanalyse. L'art de casser les codes, en gros. Un comité d'experts préparait une déclaration. À ce stade, rien d'alarmant. On parlait d'une prouesse purement théorique.
+
+VICTORIA: Mardi, les choses se précisent. Anthropic publie quatre articles de recherche. En utilisant des versions non diffusées de Claude, l'entreprise dit avoir trouvé un algorithme qui casse plus vite certaines bases mathématiques du chiffrement post-quantique. Le chiffrement post-quantique, c'est celui censé résister aux futurs ordinateurs quantiques. Mais point crucial. Ça ne marche que pour des clés bien plus grandes que celles utilisées en vrai. Donc aucune conséquence concrète ce jour-là.
+
+VICTORIA: Mercredi, le ton change complètement. Huit géants de la tech, dont Amazon, Apple, Google, Microsoft et OpenAI, publient une déclaration commune. Ils appellent à migrer d'urgence vers la cryptographie post-quantique. L'agence de sécurité américaine évoque une menace significative. Elon Musk conseille de mettre à jour sa cryptographie. Le patron de Cloudflare parle d'un sujet urgent.
+
+VICTORIA: Et puis vient la panique sur les marchés. Le bitcoin plonge de plus de quatorze pour cent, jusqu'à son plus bas niveau en deux ans. Pourquoi lui ? Parce qu'il n'a pas d'autorité centrale pour réagir vite. Vendredi, la chute s'accentue encore. Environ vingt pour cent. Et le sujet le plus discuté se demandait même si une IA avait redécouvert une faille connue de la NSA depuis deux mille quinze.
+
+VICTORIA: Enfin, ce week-end, le point d'orgue. OpenAI et Anthropic publient un communiqué commun exceptionnel. Leurs modèles non diffusés ont repéré des faiblesses dans une partie du chiffrement d'internet. Ils insistent. Ce n'est pas une menace immédiate pour le grand public. Ils veulent basculer leurs propres systèmes vers des standards post-quantiques dès le premier semestre deux mille vingt-sept. Le chercheur François Chollet estime quand même qu'un certain type de chiffrement devrait désormais être considéré comme cassable avec des moyens raisonnables.
+
+VICTORIA: Alors qu'est-ce que ça change pour vous ? Rien d'urgent côté paiements en ligne. Mais c'est un signal clair. La sécurité numérique entre dans une nouvelle ère. Attendez-vous à voir vos banques, vos hébergeurs et vos logiciels pousser des mises à jour de sécurité dans les deux ans qui viennent.
+
+IASTRO: Autre feuilleton de la semaine. Nvidia et son patron au cœur d'un scandale à Washington.
+
+VICTORIA: Là aussi, ça monte crescendo. En début de semaine, Jensen Huang, le patron de Nvidia, numéro un mondial des puces pour l'IA, est attendu devant le Congrès américain. Sous surveillance accrue, avec des menaces de régulation plus stricte.
+
+VICTORIA: Et très vite, le dossier explose. Huang reconnaît sous serment que les puces de son entreprise ont été détournées vers la Chine. Un revirement complet, après un an et demi à affirmer n'avoir vu aucune preuve de contrebande. S'ajoute un volet personnel. Des parlementaires enquêtent sur une relation qu'il aurait eue avec une femme soupçonnée d'espionnage chinois, Alice Huang.
+
+VICTORIA: Au fil des jours, la pression s'intensifie. Au Sénat, l'audition est houleuse. Un élu le juge très naïf face à l'espionnage. La sénatrice Elizabeth Warren évoque même un possible signalement à la justice pour parjure. Le sénateur Bernie Sanders, lui, qualifie l'IA d'urgence nationale.
+
+VICTORIA: Et ce n'est pas tout. Nvidia a justifié le retard de son rapport trimestriel par un problème de gouvernance au sommet. L'entreprise reconnaît des faiblesses importantes dans ses contrôles internes. L'action a chuté. Donald Trump, après avoir hésité, maintient son soutien, parlant de rien de criminel.
+
+VICTORIA: Le dénouement de la semaine est spectaculaire. Le directeur de la CIA confirme largement les liens présumés d'Alice Huang avec le renseignement chinois. Et lors d'une audition à huis clos, Jensen Huang aurait répondu je ne me souviens pas cent trente-huit fois, et je ne sais pas cent vingt-deux fois. Une nouvelle audition est prévue le dix décembre. À ce stade, ce sont des accusations et des débats politiques. Aucune condamnation établie. Mais quand le premier fournisseur mondial de puces vacille, c'est tout l'écosystème qui tremble.
+
+IASTRO: Et justement, parlons argent. Parce que les marchés ont beaucoup tangué cette semaine.
+
+VICTORIA: Le sujet qui a fait trembler, c'est OpenAI. Selon le Wall Street Journal, l'entreprise a terminé novembre avec environ cinquante milliards de dollars de revenus annualisés. Le problème, c'est que ce chiffre est quasi stable depuis deux mois. Et près de vingt pour cent en dessous de ses propres objectifs internes. Un trimestre sans croissance, en clair.
+
+VICTORIA: L'information a déclenché une vague de ventes mondiale sur les valeurs liées à l'IA. OpenAI évoque un problème de facturation sur ses deux nouveaux modèles de pointe, et une publicité qui s'améliorerait, avec trois milliards de dollars de revenus annualisés. L'entreprise gardait quand même plus de cent trente milliards en trésorerie.
+
+VICTORIA: En parallèle, les signaux de refroidissement se multiplient. Les investisseurs d'OpenAI s'inquiètent de sa valorisation. L'entreprise peinerait à boucler un tour de table. Les grands groupes miniers ont perdu cinq cents milliards de dollars de valeur. Et le chercheur Nathan Lambert apporte une nuance intéressante. Les modèles d'OpenAI sont brillants, dit-il, mais plus difficiles à utiliser que ceux d'Anthropic ou de Google. Et ça, ça pénalise la conquête de nouveaux utilisateurs.
+
+VICTORIA: Mais attention, l'argent continue d'affluer ailleurs. Jeff Dean, figure historique de l'IA chez Google, a levé un milliard deux cents millions de dollars pour sa nouvelle start-up, fondée seulement en août. Et Anthropic s'apprête à intégrer le Nasdaq cent, ce qui ouvre la voie à des milliards d'achats de fonds indiciels. Le message de fond pour un dirigeant ? Le marché commence à exiger des preuves de rentabilité. Plus seulement des promesses.
+
+IASTRO: Côté commerce, maintenant. Le Black Friday a livré des chiffres passionnants.
+
+VICTORIA: Et une nuance très importante, d'ailleurs. D'un côté, les agents IA qui achètent à votre place ont connu leur jour le plus actif jamais enregistré. Selon Stripe, le volume de transactions a bondi de trente-six pour cent par rapport au précédent record. Un tiers des acheteurs utilisaient un agent IA pour la première fois. Certains ont même laissé leur IA dépenser plus de dix mille dollars.
+
+VICTORIA: Mais de l'autre côté, il faut relativiser. Le New York Times tempère. Ces agents autonomes n'ont dépensé qu'environ vingt millions de dollars sur toute la semaine. Autrement dit, l'usage grand public reste encore embryonnaire.
+
+VICTORIA: Là où le vrai raz-de-marée a eu lieu, c'est chez les marchands. Les boutiques Shopify ont généré dix-huit milliards de dollars de ventes. Vingt-quatre pour cent de plus sur un an. Avec quatre-vingt-quatorze millions d'acheteurs. Et vingt-cinq mille cinq cents entrepreneurs ont réalisé leur toute première vente.
+
+VICTORIA: Le plus frappant, ce sont les commandes venues des canaux IA. En hausse de six virgule six fois sur un an. Et bonne nouvelle pour les petites boutiques. Une responsable de Shopify l'explique. Ces canaux amènent de nouveaux acheteurs à près du double du rythme des autres. L'IA oriente vers la meilleure réponse, pas vers la plus grosse marque. Une aubaine pour la boutique à deux personnes. Concrètement, si vos clients passent par un assistant IA, vos fiches produits claires et votre visibilité deviennent stratégiques.
+
+IASTRO: Et il y a eu une avalanche d'outils cette semaine. On fait le tri.
+
+VICTORIA: Oui, la cadence était impressionnante. Commençons par les modèles ouverts, qui ont vraiment marqué la semaine. Amazon a lancé Ergo. C'est son tout premier modèle à poids ouverts, pensé pour la programmation. Un vrai tournant. Le géant du cloud, longtemps discret, se pose soudain en rival sérieux face aux modèles ouverts chinois. Plusieurs figures du secteur ont salué une bonne nouvelle pour l'IA ouverte.
+
+VICTORIA: Google, de son côté, a mis l'IA au service de la santé. Avec CellGemma, un modèle ouvert et gratuit qui prédit comment des cellules réagissent à un médicament, avant toute expérience. Il a déjà aidé à rendre des cellules tumorales de nouveau sensibles à une immunothérapie. Même logique qu'AlphaFold. Simuler sur ordinateur pour ne tester en labo que les pistes les plus prometteuses. Google a aussi sorti MedGemma deux, une IA médicale qui fonctionne hors ligne, jusque sur un smartphone.
+
+VICTORIA: Côté français, Mistral a été très actif. L'entreprise a lancé ses Managed Agents, des agents conçus pour tenir dans la durée en production. Et deux modèles spécialisés qui ont fait parler. Crashtral, un modèle de physique qui prédit en quelques secondes comment un véhicule se déforme lors d'un crash. Contre vingt-quatre heures auparavant. Et Clipstral, pour la recherche visuelle. En fin de semaine, Mistral a dévoilé Vibe, un agent de programmation taillé pour les très grosses bases de code.
+
+VICTORIA: Et puis il y a eu la bataille des assistants voix et temps réel. Google a lancé Gemini quatre Live, qui répond en moins de quatre dixièmes de seconde. Plus de trois fois plus vite que la version précédente. Avec une version traduction qui gère plus de soixante-dix langues. Alibaba a répondu avec une IA vocale temps réel. Ça ouvre la voie à des traducteurs de réunion ou des assistants téléphoniques beaucoup plus fluides.
+
+VICTORIA: Enfin, les assistants se glissent partout dans le quotidien. OpenAI a rendu ses Dots, des agents proactifs qui vous préviennent quand une action est nécessaire, accessibles sur son offre à vingt dollars par mois. Et en Europe, désormais. Claude, lui, débarque sur l'Apple Watch et dans la finance personnelle aux États-Unis. Pour une PME, retenez surtout une chose. L'IA sert de plus en plus à surveiller et corriger d'autres IA, et à maîtriser les coûts d'usage.
+
+IASTRO: Il y a eu aussi un grand débat de fond toute la semaine. Faut-il ralentir la course ?
+
+VICTORIA: Oui, et le moment fort, c'est mardi. Une journée exceptionnelle. Les patrons des principaux laboratoires ont tous appelé, le même jour, à garder l'humain aux commandes. Dario Amodei, chez Anthropic, a publié cinq principes pour une future loi. Dont une limite de vitesse sur l'auto-amélioration des IA. Son entreprise a même retardé d'au moins six semaines l'entraînement de son prochain modèle. Et réaffecté plus de cent salariés à la sécurité.
+
+VICTORIA: Quelques heures plus tard, OpenAI a réclamé des limites sur la superintelligence. Mais sans prévoir de rôle pour l'État, note TechCrunch. Sam Altman dit avancer avec plus de réserves qu'avant. Tous ne sont pas convaincus. Un responsable américain juge la loi proposée par Amodei si large qu'elle frapperait aussi les petites start-up.
+
+VICTORIA: Et côté régulation concrète, il y a eu un changement important pour vous. Depuis mercredi, l'AI Act européen impose de marquer d'un filigrane invisible les contenus générés par IA, destinés aux clients de l'Union. Photos, vidéos, textes. Pour un commerçant qui publie des visuels générés par IA, c'est une obligation très concrète à surveiller.
+
+IASTRO: Et puis il y a eu un vrai vertige. L'IA qui bouscule les mathématiques.
+
+VICTORIA: C'est l'un des sujets qui a le plus fait réagir. La probable résolution par une IA de l'hypothèse de Riemann, l'un des grands problèmes ouverts des mathématiques, a provoqué un débat intense. Le mathématicien Cédric Villani, médaille Fields, parle d'un irréversible changement d'ère. Il estime qu'il faut retaper le grand édifice mathématique de la cave au grenier.
+
+VICTORIA: Mais attention, un camp appelle fortement à la prudence. Le chercheur François Chollet a démonté une infographie virale, selon lui trompeuse, qui gonflait les chiffres pour flatter le récit d'une IA toute-puissante. Il met en garde contre les chiffres non sourcés. Et Isabelle Gallagher, présidente de la Société mathématique de France, alerte sur un point. Une partie de l'activité mathématique est désormais captée par des entreprises privées.
+
+VICTORIA: La vraie question de fond, c'est celle de la dette intellectuelle. L'idée de réponses justes qu'on ne sait plus expliquer. Déléguer le comment à la machine sans perdre le pourquoi. Comme le résume joliment une phrase de la semaine. Le télescope n'a pas tué l'astronome. Le vrai défi reste de continuer à penser.
+
+IASTRO: On termine avec un sujet qui concerne tout le monde. La cybersécurité.
+
+VICTORIA: Et le constat de la semaine est clair. L'IA n'est plus seulement un outil de productivité. Elle devient une arme offensive accessible. Plusieurs incidents l'ont montré. Le gouvernement canadien a été visé pendant plusieurs semaines par des pirates utilisant des outils assistés par l'IA. Une faille a touché le portail de contrôle des licences d'exportation d'armes.
+
+VICTORIA: Les alertes se sont multipliées ensuite. Le FBI avertit que des pirates utilisent de plus en plus l'IA pour automatiser leurs attaques. Ça leur permet de sonder des systèmes et de voler des données à une vitesse hors de portée humaine. La plateforme DoorDash a confirmé une fuite de données clients dans quatre pays, via des outils d'IA. Et Perplexity a révélé avoir bloqué un agent autonome qui tentait de voler des identifiants. Jusqu'à quarante-huit mille requêtes en treize minutes au pic.
+
+VICTORIA: Pour une PME, la leçon est très concrète. Renforcer les bases. Mots de passe robustes, double authentification, mises à jour, vigilance face aux e-mails piégés. Car des attaques jusque-là coûteuses deviennent automatisables à grande échelle.
+
+VICTORIA: Et pour finir, ce qu'il faut surveiller la semaine prochaine. D'abord, Jensen Huang doit être réentendu au Congrès le dix décembre. Son sort reste en suspens, et avec lui, la confiance des marchés. Ensuite, la transition post-quantique. OpenAI et Anthropic visent le premier semestre deux mille vingt-sept, et Vercel a prévenu. D'ici cent jours, les sites sans certificat post-quantique afficheront un écran rouge dans Chrome. Enfin, gardez un œil sur les agents en entreprise. Mistral avec Vibe, Perplexity avec ses Teammates. Pour une PME, c'est le bon moment pour identifier une tâche répétitive à confier à un agent en test.
+
+IASTRO: Et voilà pour cette semaine chargée. Pour creuser un sujet au jour le jour, retrouvez le Flash et le Débrief quotidiens. Et toutes les sources sont dans le journal du jour sur le site de HL Consulting. À très vite !
