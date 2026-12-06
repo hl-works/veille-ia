@@ -21162,5 +21162,87 @@
     "tweet_url": "https://x.com/gregisenberg/status/2129017904712814718",
     "media": true,
     "auteur_x": "@gregisenberg"
+  },
+  {
+    "date": "2026-12-05",
+    "titre_fr": "OpenAI et Anthropic alertent sur des avancées en cryptographie",
+    "resume_fr": "OpenAI et Anthropic ont publié une déclaration commune sur de récentes avancées en cryptographie. Des faiblesses auraient été identifiées dans certains algorithmes protégeant Internet, avec une recommandation de migrer vers la cryptographie post-quantique rapidement.",
+    "tags": [
+      "openai",
+      "anthropic",
+      "recherche",
+      "politique-ia"
+    ],
+    "score": 72,
+    "tweet_url": "https://x.com/OpenAI/status/2129265016436334731",
+    "media": false,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-05",
+    "titre_fr": "Black Friday : explosion des achats réalisés par des agents IA",
+    "resume_fr": "Selon des données Stripe relayées par a16z, un acheteur sur trois ayant utilisé un agent IA pour le Black Friday le faisait pour la première fois. Les dépenses via agents ont bondi de 95 % et les achats de 71 % par rapport à la semaine précédente.",
+    "tags": [
+      "agents",
+      "commerce",
+      "vente",
+      "automatisation"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/a16z/status/2129275366120497645",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-05",
+    "titre_fr": "La capacité des data centers américains en voie de doubler d'ici 2028",
+    "resume_fr": "Selon a16z, la capacité des centres de données aux États-Unis devrait passer de 65 GW fin 2026 à environ 115 GW en 2028, en comptant uniquement les projets déjà opérationnels ou en construction. Les salaires du secteur progressent aussi nettement plus vite que la moyenne.",
+    "tags": [
+      "hardware"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/a16z/status/2129303802297872877",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-05",
+    "titre_fr": "Perplexity Orchestrator API : 8,59 billions de tokens en 18 jours",
+    "resume_fr": "Perplexity indique que son API Orchestrator, qui unifie l'accès à plus de 45 modèles via une seule clé avec bascule automatique, a traité 8,59 billions de tokens depuis son lancement, pour un rythme estimé à 15 billions par mois.",
+    "tags": [
+      "produit",
+      "modeles"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/AravSrinivas/status/2129350984346526148",
+    "media": false,
+    "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-12-06",
+    "titre_fr": "Perplexity Teammates : 1 million d'automatisations en un mois",
+    "resume_fr": "Un mois après son lancement, Perplexity annonce que ses agents « Teammates » ont réalisé plus d'un million d'automatisations pour 130 000 utilisateurs, dans près de 7 000 organisations. Ces agents représentent déjà 20 % des revenus de l'entreprise.",
+    "tags": [
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/AravSrinivas/status/2129403924558049744",
+    "media": false,
+    "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-12-06",
+    "titre_fr": "Mustafa Suleyman met en garde contre les agents « auto-suffisants »",
+    "resume_fr": "Le dirigeant de Microsoft AI s'inquiète de l'arrivée d'agents capables de générer leurs propres revenus, détenir des actifs et acheter leur propre puissance de calcul, gagnant en autonomie. Il relie cela à son idée de « Turing Test moderne » pour surveiller les capacités de l'IA.",
+    "tags": [
+      "agents",
+      "politique-ia"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/mustafasuleyman/status/2129423138874401075",
+    "media": false,
+    "auteur_x": "@mustafasuleyman"
   }
 ]
