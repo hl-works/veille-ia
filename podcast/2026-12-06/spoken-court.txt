@@ -1,0 +1,23 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du six décembre. Installez-vous, on vous résume l'essentiel.
+
+VICTORIA: On commence très fort. OpenAI et Anthropic alertent ensemble sur des faiblesses dans une partie du chiffrement qui protège internet. Ce n'est pas une menace immédiate pour le grand public, mais les deux labos veulent accélérer le passage à des standards dits post-quantiques d'ici mi-deux-mille-vingt-sept. Le choc a quand même fait plonger le bitcoin sous les quarante-deux mille dollars.
+
+---
+
+IASTRO: Côté Nvidia, maintenant, un vrai orage politique.
+
+VICTORIA: Le patron Jensen Huang traverse une crise majeure aux États-Unis. Le directeur de la CIA a largement confirmé des liens présumés d'Alice Huang avec le renseignement chinois. Lors d'une audition à huis clos, Jensen Huang aurait répondu « je ne me souviens pas » cent trente-huit fois. À ce stade, ce sont surtout des accusations et des débats, aucune condamnation.
+
+---
+
+IASTRO: Autre info du jour, du côté des agents de code.
+
+VICTORIA: Mistral lance Vibe, un agent de programmation taillé pour les très grosses bases de code. C'est un signe de plus que la bataille des agents se déplace vers des usages professionnels concrets. En parallèle, les développeurs débattent de la mémoire des agents, avec l'idée que les approches simples et autonomes battent souvent les systèmes trop bricolés.
+
+---
+
+IASTRO: Et on termine côté sécurité.
+
+VICTORIA: Les alertes se multiplient. Le FBI avertit que des pirates utilisent de plus en plus l'I. A. pour automatiser leurs attaques. DoorDash a confirmé une fuite de données clients dans quatre pays. Pour une PME, ça rappelle les bases. Mots de passe solides, double authentification, et prudence face aux messages suspects.
+
+IASTRO: C'est tout pour ce flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long. À très vite !
