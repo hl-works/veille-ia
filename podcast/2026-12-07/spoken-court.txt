@@ -1,0 +1,25 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du sept décembre. Installe-toi, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence par Nvidia, pris dans une vraie tempête politique.
+
+VICTORIA: Jensen Huang, le patron de Nvidia, est sous pression à Washington après une audition tendue au Sénat. Le procureur général Todd Blanche l'a défendu ce week-end, assurant qu'aucune preuve ne montre qu'il menace la sécurité nationale. En parallèle, des élus républicains réclament le départ du secrétaire au Commerce sur le dossier des puces vendues à la Chine, et l'action aurait perdu près de la moitié de sa valeur.
+
+---
+
+IASTRO: Autre voix forte du jour, celle d'Anthropic.
+
+VICTORIA: Dario Amodei a publié une longue mise au point sur la régulation de l'I. A. Il défend le bilan d'Anthropic sur les lois californiennes et reconnaît quelques erreurs d'exécution. Il annonce qu'il sera personnellement très impliqué dans les débats législatifs des prochains mois.
+
+---
+
+IASTRO: Côté sécurité, maintenant, un sujet qui agite la finance.
+
+VICTORIA: L'idée que l'I. A. menace un jour le chiffrement inquiète la tech et la Bourse. Le monde du bitcoin renforce ses protections, et la NSA envisagerait d'encadrer la cryptographie assistée par I. A. Mais rien n'indique que le chiffrement ait vraiment été cassé.
+
+---
+
+IASTRO: Et on termine avec une décision de YouTube.
+
+VICTORIA: La plateforme va cesser de rémunérer la musique entièrement générée par I. A. et lance un outil pour détecter les imitations de voix d'artistes. Mustafa Suleyman y voit un moyen de protéger les revenus humains. YouTube suit ainsi Tidal et Deezer.
+
+IASTRO: C'est tout pour ce flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans l'édition complète pour aller plus loin.
