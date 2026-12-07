@@ -21244,5 +21244,101 @@
     "tweet_url": "https://x.com/mustafasuleyman/status/2129423138874401075",
     "media": false,
     "auteur_x": "@mustafasuleyman"
+  },
+  {
+    "date": "2026-12-06",
+    "titre_fr": "Premier long-métrage réalisé avec l'IA présenté en avant-première",
+    "resume_fr": "Mustafa Suleyman (Microsoft AI) a assisté à la première de « Gods Don't Give Gifts », présenté comme le premier long-métrage produit avec l'IA. Réalisé en 11 mois par une trentaine de personnes avec un budget réduit comparé aux productions VFX traditionnelles.",
+    "tags": [
+      "produit",
+      "meta"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/mustafasuleyman/status/2129695507836793307",
+    "media": false,
+    "auteur_x": "@mustafasuleyman"
+  },
+  {
+    "date": "2026-12-06",
+    "titre_fr": "ChatGPT « dot » veut faire économiser de l'argent aux abonnés",
+    "resume_fr": "Sam Altman affirme qu'un agent ChatGPT (« dot ») peut rechercher des économies pour les abonnés Plus : résilier des abonnements inutilisés, trouver des remboursements éligibles ou négocier des tarifs. Il estime que les gains pourraient dépasser le coût de l'abonnement.",
+    "tags": [
+      "openai",
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/sama/status/2129644484980085159",
+    "media": false,
+    "auteur_x": "@sama"
+  },
+  {
+    "date": "2026-12-06",
+    "titre_fr": "YouTube cessera de rémunérer les contenus 100 % générés par IA",
+    "resume_fr": "Selon Mustafa Suleyman, YouTube ne versera plus de royalties pour les œuvres entièrement générées par IA, une mesure visant à protéger les revenus des créateurs humains. Une décision qui pourrait inspirer d'autres plateformes.",
+    "tags": [
+      "google",
+      "politique-ia",
+      "produit"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/mustafasuleyman/status/2129628585657094295",
+    "media": false,
+    "auteur_x": "@mustafasuleyman"
+  },
+  {
+    "date": "2026-12-06",
+    "titre_fr": "Sam Altman expose sa vision de la « singularité » et des essaims d'agents",
+    "resume_fr": "Dans un entretien avec a16z, Sam Altman décrit la prochaine génération de modèles comme capable de « découvertes impossibles » et évoque des flottes de milliers d'agents coordonnés mobilisant massivement du calcul sur un même problème. Il compare cette transition à une Renaissance plutôt qu'à une révolution industrielle.",
+    "tags": [
+      "openai",
+      "agents",
+      "recherche"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/a16z/status/2129610622551638385",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Dario Amodei détaille la stratégie d'Anthropic sur la régulation de l'IA",
+    "resume_fr": "Le PDG d'Anthropic répond aux critiques de la communauté de la sécurité IA en retraçant l'historique de ses positions politiques (SB 1047, SB 53, cadre AAIF). Il réaffirme son soutien à des garde-fous stricts : tests obligatoires, audits, évaluateurs intégrés et mécanismes pour ralentir l'auto-amélioration des modèles.",
+    "tags": [
+      "anthropic",
+      "politique-ia"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/DarioAmodei/status/2129813875638100084",
+    "media": false,
+    "auteur_x": "@DarioAmodei"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Replit rachète l'équipe et les utilisateurs d'Anything",
+    "resume_fr": "Replit annonce l'acquisition de l'équipe Anything et accueille sa communauté d'utilisateurs sur sa plateforme de développement assistée par IA. Un mouvement de consolidation dans le secteur des outils de création d'applications no-code.",
+    "tags": [
+      "produit",
+      "no-code",
+      "agents"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/amasad/status/2129772254515143085",
+    "media": false,
+    "auteur_x": "@amasad"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Google pourrait peser sur les marges d'Anthropic",
+    "resume_fr": "Gary Marcus avance, en s'appuyant sur une information de The Information, que Google pourrait capter une part importante du marché d'Anthropic et tirer les prix vers le bas, menaçant la valorisation de l'entreprise. À prendre comme une analyse plutôt qu'un fait établi.",
+    "tags": [
+      "anthropic",
+      "google"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/GaryMarcus/status/2129791208457466248",
+    "media": true,
+    "auteur_x": "@GaryMarcus"
   }
 ]
