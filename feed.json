@@ -21340,5 +21340,98 @@
     "tweet_url": "https://x.com/GaryMarcus/status/2129791208457466248",
     "media": true,
     "auteur_x": "@GaryMarcus"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Mistral lance Clipstral, un modèle d'embeddings multimodaux",
+    "resume_fr": "Mistral présente Clipstral, un modèle spécialisé de recherche visuelle issu de sa plateforme Forge. Dans l'exemple montré, il identifie rapidement des plants de tomates malades parmi 75 photos. Mistral affirme que ces modèles « forgés » spécialisés surpassent les modèles généralistes sur des tâches précises à moindre coût.",
+    "tags": [
+      "mistral",
+      "modeles",
+      "recherche"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/MistralAI/status/2129962768455389488",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Shopify relance son catalogue produits unifié",
+    "resume_fr": "Shopify réintroduit Shopify Catalog, présenté comme un index regroupant les produits du monde entier en un seul endroit. L'objectif est de faciliter la découverte et l'indexation des produits à l'échelle de la plateforme.",
+    "tags": [
+      "produit",
+      "commerce",
+      "shopify"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/ShopifyDevs/status/2129955026143715501",
+    "media": true,
+    "auteur_x": "@ShopifyDevs"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Deux nouveaux modèles de synthèse vocale en open weights",
+    "resume_fr": "Simon Willison a testé deux nouveaux modèles text-to-speech à poids ouverts tournant en local sur Mac, avec une interface incluant la transcription en direct générée via Claude. Un signe de la maturité croissante des outils vocaux open source.",
+    "tags": [
+      "open-source",
+      "modeles"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/simonw/status/2130056958887780487",
+    "media": false,
+    "auteur_x": "@simonw"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Perplexity confie l'essentiel de sa sécurité à des agents IA",
+    "resume_fr": "Perplexity détaille comment des agents IA assurent désormais la quasi-totalité de ses opérations de sécurité : tri des alertes, revue de code, validation de bug bounty, tests d'intrusion et préparation de correctifs. Une validation humaine reste exigée pour les actions sensibles comme la mise en quarantaine d'un appareil.",
+    "tags": [
+      "agents",
+      "produit"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/perplexity_ai/status/2130054234397896732",
+    "media": false,
+    "auteur_x": "@perplexity_ai"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Muse étend sa disponibilité (CarPlay, Europe, Suisse)",
+    "resume_fr": "Alexandr Wang annonce plusieurs déploiements de l'assistant Muse : intégration dans CarPlay pour parler à l'IA en voiture, ainsi qu'un lancement dans l'Union européenne et en Suisse.",
+    "tags": [
+      "produit"
+    ],
+    "score": 40,
+    "tweet_url": "https://x.com/alexandr_wang/status/2129997830320509378",
+    "media": true,
+    "auteur_x": "@alexandr_wang"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "HubSpot mise sur le protocole MCP pour ses outils",
+    "resume_fr": "HubSpot lance ses « 12 jours du headless » et confirme son pari sur le protocole MCP, qui permet d'utiliser Claude ou ChatGPT comme interface tout en gardant HubSpot comme infrastructure commerciale sous-jacente.",
+    "tags": [
+      "produit",
+      "automatisation",
+      "marketing"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/dharmesh/status/2129961924742062339",
+    "media": false,
+    "auteur_x": "@dharmesh"
+  },
+  {
+    "date": "2026-12-07",
+    "titre_fr": "Andrew Ng publie un cours sur la conception de harnais d'agents",
+    "resume_fr": "Andrew Ng lance une courte formation « Agent Harness Engineering » sur les bases de construction d'un harnais d'agent. Elle inclut un environnement pratique où l'on demande à un agent de coder un harnais, pendant qu'une seconde IA observe et conseille en temps réel.",
+    "tags": [
+      "agents",
+      "recherche"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/AndrewYNg/status/2130005290460541181",
+    "media": true,
+    "auteur_x": "@AndrewYNg"
   }
 ]
