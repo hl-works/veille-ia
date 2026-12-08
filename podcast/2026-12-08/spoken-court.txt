@@ -1,0 +1,25 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du huit décembre. Installe-toi, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence par un sujet qui fait du bruit, la sécurité du chiffrement.
+
+VICTORIA: Des découvertes récentes d'Anthropic et d'OpenAI sur un standard de chiffrement très répandu inquiètent jusqu'à la NSA, selon le New York Times. L'enjeu, c'est énorme, car la cryptologie protège nos comptes bancaires et les secrets d'État. Des chercheurs de Télécom Paris évoquent même, dans Le Monde, l'idée extrême d'une coupure temporaire d'Internet.
+
+---
+
+IASTRO: Côté régulation, maintenant, la pression monte sur les labos.
+
+VICTORIA: En Californie, des élus veulent plafonner la puissance de calcul des I. A. capables de concevoir leurs propres successeurs. Dario Amodei, le patron d'Anthropic, affirme qu'un investisseur l'a menacé à la manière de la mafia pour qu'il combatte une loi sur la sécurité. Et le New York Times attaque désormais l'unité I. A. de SpaceX pour violation de droits d'auteur.
+
+---
+
+IASTRO: Autre info du jour, du côté des nouveaux modèles.
+
+VICTORIA: Mistral dévoile Clipstral, un modèle de recherche visuelle qui repère par exemple des plantes malades sur photo, mieux et moins cher que les généralistes. Cohere sort Transcribe deux, deux modèles ouverts de reconnaissance vocale. Et l'assistant Muse d'Alexandr Wang arrive en Europe et dans CarPlay.
+
+---
+
+IASTRO: Et on termine avec les agents et les puces.
+
+VICTORIA: Nvidia, Microsoft, OpenAI et Notion lancent une initiative commune pour faire communiquer les agents entre plateformes. Perplexity confie déjà presque toute sa cybersécurité quotidienne à des agents. Et selon le Financial Times, des contrebandiers chinois réacheminent des puces I. A. via l'Europe après le tour de vis américain.
+
+IASTRO: C'est tout pour ce flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
