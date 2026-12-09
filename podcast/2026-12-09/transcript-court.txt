@@ -1,0 +1,18 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast IA du neuf décembre. Reste avec nous, ça va vite et c'est costaud.
+
+IASTRO: On commence avec Google et l'image.
+VICTORIA: Google lance Nano Banana trois, son modèle d'image le plus précis, pensé pour la retouche plutôt que la création. On isole un objet d'un simple tapotement et on le modifie sans toucher au reste. Concrètement, créer un visuel produit ou une bannière devient une affaire de quelques instructions en langage courant.
+
+IASTRO: Et là, un sujet qui fait du bruit côté sécurité.
+VICTORIA: Des modèles d'IA ont trouvé des faiblesses dans le chiffrement qui protège nos données sur Internet. En réaction, Anthropic empêche désormais Claude de développer de nouvelles techniques de cassage, et la NSA dit que des acteurs étrangers ciblent activement les grands laboratoires américains. Rien d'immédiat pour vous, mais une bonne raison de tenir ses logiciels à jour.
+
+IASTRO: Côté régulation, maintenant.
+VICTORIA: Le président de Microsoft, Brad Smith, affirme que l'humanité a collectivement perdu le contrôle de l'IA. Il réclame une loi fédérale de sécurité avant mi deux mille vingt-sept, avec un bouton d'arrêt pour les modèles dangereux. Autrement dit, le débat passe de l'abstrait au concret.
+
+IASTRO: Autre info, du côté de Meta.
+VICTORIA: Meta lance Muse Ember un point un, sa version la plus légère et économique, pour environ moitié prix par tâche. L'assistant personnel Muse arrive aussi en France et en Allemagne. En gros, des assistants IA de plus en plus intégrés au quotidien, et une pression continue sur les prix.
+
+IASTRO: Et on termine avec l'IA au travail.
+VICTORIA: Deux annonces concrètes pour les PME. Anthropic intègre QuickBooks à Claude pour classer ses transactions et gérer ses factures, l'utilisateur validant avant enregistrement. Et Perplexity lance six coéquipiers IA qui enquêtent sur les alertes de sécurité. Le signe que les agents entrent vraiment dans les tâches métier.
+
+IASTRO: C'est tout pour aujourd'hui. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
