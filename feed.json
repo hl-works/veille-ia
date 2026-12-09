@@ -21433,5 +21433,157 @@
     "tweet_url": "https://x.com/AndrewYNg/status/2130005290460541181",
     "media": true,
     "auteur_x": "@AndrewYNg"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Google lance Nano Banana 3, son modèle d'image le plus précis",
+    "resume_fr": "Google DeepMind présente Nano Banana 3, un nouveau modèle de génération et d'édition d'images. Il permet d'isoler et modifier un objet précis, de décomposer une image en calques éditables, d'obtenir des fonds transparents et de contrôler couleurs (codes hex) et polices. Déployé dans l'app Gemini, Google Search et via l'API.",
+    "tags": [
+      "google",
+      "modeles",
+      "produit",
+      "marketing",
+      "commerce"
+    ],
+    "score": 85,
+    "tweet_url": "https://x.com/demishassabis/status/2130371548532167164",
+    "media": true,
+    "auteur_x": "@demishassabis"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Meta publie Muse Ember 1.1, son petit modèle le plus efficace",
+    "resume_fr": "Meta met à jour son plus petit modèle, Muse Ember 1.1, qui gagne en performance sur les tâches d'agents, de code et multimodales pour environ moitié moins cher par tâche que la version 1.0. Gratuit jusqu'au 15 décembre, puis facturé à 0,07$/0,35$ par million de tokens en entrée/sortie.",
+    "tags": [
+      "meta",
+      "modeles",
+      "produit"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/AIatMeta/status/2130332900449001661",
+    "media": true,
+    "auteur_x": "@AIatMeta"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Claude s'intègre à QuickBooks pour la comptabilité",
+    "resume_fr": "Anthropic ajoute une intégration QuickBooks à Claude : catégorisation des transactions, rapprochement des comptes et gestion des factures, avec validation humaine avant enregistrement. Disponible sur toutes les offres Claude aux États-Unis.",
+    "tags": [
+      "anthropic",
+      "produit",
+      "automatisation",
+      "service-client"
+    ],
+    "score": 66,
+    "tweet_url": "https://x.com/claudeai/status/2130290328305565878",
+    "media": true,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Perplexity lance une offre dédiée à la cybersécurité",
+    "resume_fr": "Perplexity présente « Perplexity for Security » : six agents (« Teammates ») pré-configurés et des connecteurs natifs vers les outils des équipes sécurité. Ils enquêtent sur les alertes, tracent les fuites de données et contiennent les menaces, en demandant une validation avant toute action importante.",
+    "tags": [
+      "produit",
+      "agents"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/AravSrinivas/status/2130376618745151913",
+    "media": true,
+    "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "OpenAI aide à corriger une faille .NET grâce à Codex",
+    "resume_fr": "OpenAI indique avoir aidé à identifier une vulnérabilité sérieuse dans .NET Framework sur Windows, découverte par Searchlight Cyber à l'aide de Codex et des modèles Daybreak. L'impact a été tracé jusqu'à Exchange et SharePoint, puis signalé à Microsoft qui a publié un correctif.",
+    "tags": [
+      "openai",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/OpenAI/status/2130429982266843333",
+    "media": false,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Un candidat planète naine découvert avec l'aide de Claude",
+    "resume_fr": "Anthropic rapporte qu'un doctorant a utilisé Claude pour repérer, dans des données publiques de télescopes, un nouveau candidat au statut de planète naine au-delà de Neptune. Un exemple d'usage de l'IA pour l'analyse de grands jeux de données scientifiques.",
+    "tags": [
+      "anthropic",
+      "recherche"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/AnthropicAI/status/2130380794904317956",
+    "media": true,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Microsoft appelle à une régulation de la sécurité de l'IA",
+    "resume_fr": "Microsoft, via son président Brad Smith, réclame des actions législatives sur cinq fronts : limites légales sur les capacités les plus dangereuses, évaluations gouvernementales des modèles de pointe, vérification des clients par les fournisseurs cloud, résilience face aux incidents et coopération internationale.",
+    "tags": [
+      "politique-ia"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/satyanadella/status/2130308889682063790",
+    "media": false,
+    "auteur_x": "@satyanadella"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Projets de loi sur la sécurité de l'IA en Californie",
+    "resume_fr": "Plusieurs projets de loi ont été présentés en Californie, dont l'ASSURE Act, qui abaisseraient le seuil de calcul encadrant les modèles de pointe et permettraient de bloquer la mise en ligne de certains modèles. Dario Amodei (Anthropic) salue globalement ces initiatives tout en réservant sa position finale.",
+    "tags": [
+      "politique-ia",
+      "anthropic"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/DarioAmodei/status/2130409054237298715",
+    "media": false,
+    "auteur_x": "@DarioAmodei"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Mistral lance Mistral Apps",
+    "resume_fr": "Mistral propose « Mistral Apps », une solution qui regroupe hébergement, authentification et base de données pour déployer des applications sans gérer de clés API dispersées dans le code.",
+    "tags": [
+      "mistral",
+      "produit",
+      "no-code"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/MistralAI/status/2130349267562946579",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "Shopify réécrit son moteur de boutiques en Rust pour le Black Friday",
+    "resume_fr": "Shopify annonce avoir réécrit entièrement le moteur de rendu de ses boutiques en Rust et l'avoir déployé sur 100 % du trafic du Black Friday/Cyber Monday, quelques semaines après le lancement du projet. Les boutiques, déjà rapides, gagnent encore en performance.",
+    "tags": [
+      "produit",
+      "commerce",
+      "shopify"
+    ],
+    "score": 47,
+    "tweet_url": "https://x.com/tobi/status/2130385079163838547",
+    "media": false,
+    "auteur_x": "@tobi"
+  },
+  {
+    "date": "2026-12-08",
+    "titre_fr": "L'API Decisions de Gemini pour vérifier des fichiers à bas coût",
+    "resume_fr": "Greg Isenberg met en avant la nouvelle API Decisions de Google (gratuite à tester dans AI Studio) : on fournit des fichiers et des questions à réponse fixe (oui/non), et le modèle répond en masse à très faible coût. Il esquisse plusieurs usages concrets pour PME et commerçants (tri de retours e-commerce, pré-tri de dossiers, contrôles répétitifs).",
+    "tags": [
+      "google",
+      "produit",
+      "automatisation",
+      "commerce"
+    ],
+    "score": 46,
+    "tweet_url": "https://x.com/gregisenberg/status/2130296613776048313",
+    "media": false,
+    "auteur_x": "@gregisenberg"
   }
 ]
