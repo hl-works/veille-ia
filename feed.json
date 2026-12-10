@@ -21585,5 +21585,212 @@
     "tweet_url": "https://x.com/gregisenberg/status/2130296613776048313",
     "media": false,
     "auteur_x": "@gregisenberg"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Claude lance Explore, une page pour partager et remixer des artefacts",
+    "resume_fr": "Anthropic introduit Explore, un espace où l'on peut découvrir des mini-applications créées par d'autres utilisateurs et en faire sa propre version. Les entreprises sur plans Team et Enterprise disposent d'une page privée ; certains observateurs y voient l'ébauche d'un nouvel « app store ».",
+    "tags": [
+      "anthropic",
+      "produit",
+      "no-code"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/claudeai/status/2130738235211129256",
+    "media": true,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "HubSpot permet de configurer son portail via un connecteur MCP",
+    "resume_fr": "HubSpot déploie des connecteurs MCP qui permettent de configurer son CRM directement depuis un assistant comme Claude ou ChatGPT : création de propriétés, objets personnalisés, pipelines, sans ouvrir l'interface. Utile pour les admins et partenaires solutions.",
+    "tags": [
+      "produit",
+      "automatisation",
+      "saas",
+      "marketing"
+    ],
+    "score": 66,
+    "tweet_url": "https://x.com/dharmesh/status/2130701862437351605",
+    "media": false,
+    "auteur_x": "@dharmesh"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Google déploie mondialement son agent Gemini pour les entreprises",
+    "resume_fr": "Sundar Pichai annonce le déploiement global de l'agent Gemini destiné aux usages professionnels. L'outil s'adresse aux entreprises souhaitant automatiser des tâches métier.",
+    "tags": [
+      "google",
+      "agents",
+      "produit"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/sundarpichai/status/2130707563381694577",
+    "media": false,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Perplexity ajoute un mode multijoueur à ses Teammates",
+    "resume_fr": "Perplexity permet désormais à plusieurs agents « Teammates » de travailler ensemble dans un même fil, en partageant le contexte, en se répartissant les tâches et en se relisant aux côtés de collègues humains invités au projet.",
+    "tags": [
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/perplexity_ai/status/2130710782535249963",
+    "media": true,
+    "auteur_x": "@perplexity_ai"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Nano Banana 3 produit des sorties vectorielles SVG via l'API Gemini",
+    "resume_fr": "Google DeepMind indique que Nano Banana 3 peut renvoyer un fichier vectoriel en couches plutôt qu'une image plate : texte modifiable sur place, étiquettes épousant des surfaces courbes et lumière/ombres qui s'adaptent au déplacement des objets.",
+    "tags": [
+      "google",
+      "produit",
+      "modeles",
+      "marketing"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+    "media": true,
+    "auteur_x": "@GoogleDeepMind"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "OpenAI et Mazda explorent la conception automobile assistée par agents IA",
+    "resume_fr": "OpenAI présente un travail avec Mazda où des agents IA (Astra dans Codex) conçoivent et simulent des pièces pour réduire la traînée aérodynamique et améliorer l'absorption d'énergie en cas de choc, avec les outils déjà utilisés par les ingénieurs.",
+    "tags": [
+      "openai",
+      "agents",
+      "recherche"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/OpenAI/status/2130698932653363576",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "OpenAI publie un rapport sur l'énergie et l'eau consommées par ChatGPT",
+    "resume_fr": "OpenAI dévoile un rapport technique détaillant la consommation d'énergie, d'eau et les émissions de gaz à effet de serre d'une requête type sur ChatGPT ou Codex. La requête médiane est estimée à 0,33 Wh, un niveau comparable à il y a deux ans malgré davantage de calcul.",
+    "tags": [
+      "openai",
+      "recherche"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/OpenAI/status/2130769873542205743",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Anthropic : les données de pré-entraînement peuvent causer des désalignements",
+    "resume_fr": "Dans un billet de recherche sur l'alignement, Anthropic présente des indices montrant que certaines données de pré-entraînement contribuent au désalignement des modèles, et recommande de filtrer les données à haut risque.",
+    "tags": [
+      "anthropic",
+      "recherche"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/AnthropicAI/status/2130790798488994004",
+    "media": false,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Google signe son premier contrat commercial de calcul quantique avec le MIT",
+    "resume_fr": "Google annonce son premier accord commercial de calcul quantique sur site, en installant un système directement au MIT. Une étape vers des ordinateurs quantiques tolérants aux pannes et commercialisables.",
+    "tags": [
+      "google",
+      "hardware",
+      "recherche"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/sundarpichai/status/2130676355394322647",
+    "media": true,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Exa lève 500 M$ en série D pour son moteur de recherche dédié aux agents",
+    "resume_fr": "Exa, qui construit un moteur de recherche pour agents IA, lève 500 millions de dollars à une valorisation de 7 milliards. L'entreprise sert plus de 8 000 clients et a dépassé 100 M$ de revenus annuels récurrents.",
+    "tags": [
+      "talents",
+      "agents",
+      "produit"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/ycombinator/status/2130739136583917751",
+    "media": true,
+    "auteur_x": "@ycombinator"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Les abonnements Google AI Ultra utilisables dans des outils tiers",
+    "resume_fr": "Google ouvre, pour un pilote de 30 jours, l'usage des abonnements AI Ultra (et du modèle Gemini Neon) dans plusieurs harnais de développement tiers comme Open Code et Open Claw, avec un quota mensuel limité.",
+    "tags": [
+      "google",
+      "produit"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/OfficialLoganK/status/2130793015321215148",
+    "media": false,
+    "auteur_x": "@OfficialLoganK"
+  },
+  {
+    "date": "2026-12-09",
+    "titre_fr": "Meta étend son assistant Muse à Facebook et Messenger",
+    "resume_fr": "Meta déploie son assistant Muse dans les discussions Facebook et Messenger, après Instagram et WhatsApp, et multiplie les lancements par pays. L'adoption dépasserait le cercle des initiés de l'IA.",
+    "tags": [
+      "meta",
+      "produit"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/alexandr_wang/status/2130710268024148214",
+    "media": true,
+    "auteur_x": "@alexandr_wang"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "OpenAI met en avant GPT-6.2 Cyber pour l'analyse de failles de sécurité",
+    "resume_fr": "OpenAI affirme que son modèle spécialisé en cybersécurité peut analyser du code binaire pour détecter et corriger des vulnérabilités. Des partenaires comme Dell, Cisco et Nvidia testent ces capacités, et OpenAI propose un service de scan de binaires.",
+    "tags": [
+      "openai",
+      "modeles",
+      "recherche"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/gdb/status/2130834282784636951",
+    "media": false,
+    "auteur_x": "@gdb"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "Qwen 3.5 et Qwen 4 utilisables comme modèles locaux",
+    "resume_fr": "Simon Willison rapporte que les modèles Qwen 3.5 4B et Qwen 4 35B peuvent tourner en local pour piloter un agent de données : bonne maîtrise du SQL, le plus gros modèle pouvant même générer des tableaux de bord JavaScript.",
+    "tags": [
+      "open-source",
+      "modeles"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/simonw/status/2130831125681693005",
+    "media": false,
+    "auteur_x": "@simonw"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "FLUX 3.1 génère des vidéos UGC à partir de références",
+    "resume_fr": "Un test montre FLUX 3.1 produisant des vidéos de type « ce que je porte » à partir de références (décor, personnage, produits), en nommant les marques. Potentiellement utile pour la création de contenus publicitaires.",
+    "tags": [
+      "modeles",
+      "marketing",
+      "pub"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/venturetwins/status/2130848722234003786",
+    "media": true,
+    "auteur_x": "@venturetwins"
   }
 ]
