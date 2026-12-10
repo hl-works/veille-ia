@@ -1,0 +1,25 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du dix décembre. Installe-toi, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence avec Google et son agent pour le travail.
+
+VICTORIA: Google ouvre son agent Gemini aux entreprises dans le monde entier, pour exécuter des tâches dans Workspace et des outils comme Slack. Nouveauté notable, il peut désormais appeler des modèles concurrents, comme Claude ou ceux d'OpenAI. Il propose aussi des Minis, des agents spécialisés qui agissent comme des coéquipiers, avec leur propre adresse e-mail.
+
+---
+
+IASTRO: Côté Nvidia, maintenant, ça se tend.
+
+VICTORIA: Le géant des puces a raté la date limite de son dépôt financier trimestriel, après avoir signalé des faiblesses dans ses contrôles internes. Son document officiel accumule les avertissements, sur les exportations et les ventes en Chine. De quoi nourrir les doutes sur la solidité du pari I. A.
+
+---
+
+IASTRO: Autre info du jour, l'empreinte de ChatGPT.
+
+VICTORIA: OpenAI a publié un rapport sur l'énergie et l'eau d'une requête type. Une requête consomme en moyenne deux virgule neuf wattheures, l'équivalent d'un peu plus de deux minutes de télévision. Le Monde rappelle une limite importante. Ces chiffres viennent de l'entreprise elle-même et ne mesurent pas l'impact global.
+
+---
+
+IASTRO: Et on termine avec la cybersécurité.
+
+VICTORIA: Une découverte d'Anthropic a relancé l'inquiétude sur la sécurité d'Internet et la résistance du chiffrement. Au Royaume-Uni, une ministre appelle les banques à renforcer d'urgence leurs défenses. Et pour une petite entreprise, c'est le bon moment pour vérifier ses sauvegardes et ses mises à jour.
+
+IASTRO: C'est tout pour aujourd'hui. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long. À bientôt !
