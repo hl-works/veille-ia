@@ -21792,5 +21792,214 @@
     "tweet_url": "https://x.com/venturetwins/status/2130848722234003786",
     "media": true,
     "auteur_x": "@venturetwins"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "Claude Duet quitte la preview et se généralise",
+    "resume_fr": "Anthropic rend disponible Claude Duet, un agent proactif qui surveille les outils connectés comme l'email et l'agenda et lance des tâches sans qu'on le lui demande. Il est accessible dans plus de 150 pays pour les forfaits Pro, Max, Ultra et Team, sans liste d'attente.",
+    "tags": [
+      "anthropic",
+      "agents",
+      "produit",
+      "automatisation",
+      "service-client"
+    ],
+    "score": 78,
+    "tweet_url": "https://x.com/claudeai/status/2131090969177334183",
+    "media": true,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "Google lance Gemini Transcribe 1 et Transcribe Live 1",
+    "resume_fr": "Google présente deux modèles de transcription audio : une version temps réel pour les agents vocaux (en tête du Voice Arena pour le streaming) et une version longue durée gérant jusqu'à 8 heures d'audio avec horodatage et séparation des locuteurs. Les deux acceptent jusqu'à 1000 termes personnalisés.",
+    "tags": [
+      "google",
+      "modeles",
+      "produit",
+      "service-client"
+    ],
+    "score": 70,
+    "tweet_url": "https://x.com/sundarpichai/status/2131077945620086944",
+    "media": true,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "OpenAI introduit « dot » dans ChatGPT",
+    "resume_fr": "OpenAI déploie un assistant personnel baptisé « dot » directement dans ChatGPT, présenté comme capable d'aider sur une large variété de tâches du quotidien.",
+    "tags": [
+      "openai",
+      "agents",
+      "produit"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/OpenAI/status/2131102053875544569",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "OpenAI : GPT-6.2 Astra accélère l'analyse de données cryo-EM",
+    "resume_fr": "OpenAI affirme que son modèle GPT-6.2 Astra a écrit son propre logiciel pour transformer des images de microscopie électronique en cartes 3D de protéines en quelques heures, contre des semaines habituellement. L'entreprise publie aussi un benchmark (CryoAnalysisBench) pour mesurer ces capacités.",
+    "tags": [
+      "openai",
+      "recherche"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/OpenAI/status/2131129311134650805",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "Alibaba dévoile Qwen-SVG, génération multimodale en code pur",
+    "resume_fr": "Qwen présente Qwen-SVG, un modèle qui unifie images, animations, texte et audio sous forme d'un seul fichier de code lisible et éditable directement dans un navigateur. Les sons y sont encodés en coefficients décodés côté navigateur.",
+    "tags": [
+      "modeles",
+      "open-source",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+    "media": true,
+    "auteur_x": "@Alibaba_Qwen"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "Microsoft annonce MAI Code 2.1",
+    "resume_fr": "Mustafa Suleyman présente MAI Code 2.1, un modèle de code que Microsoft positionne au niveau de GPT Astra 6.2 sur le benchmark AA Coding, mais pour un coût dix fois moindre. Il se classerait 6e au classement général.",
+    "tags": [
+      "modeles",
+      "produit",
+      "automatisation"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/mustafasuleyman/status/2131064360965660865",
+    "media": false,
+    "auteur_x": "@mustafasuleyman"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "Mistral lance Clipstral pour la recherche visuelle retail",
+    "resume_fr": "Mistral présente Mistral Multimodal Embed (Clipstral), un modèle de recherche visuelle que les détaillants peuvent ajuster à leur catalogue via Mistral Forge. Il permet par exemple de retrouver l'instant exact où un article apparaît dans un ensemble de vidéos mode, ou de chercher par description textuelle.",
+    "tags": [
+      "mistral",
+      "modeles",
+      "commerce",
+      "vente"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/MistralAI/status/2130939077767712911",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "DeepMind publie AlphaFold Kinome",
+    "resume_fr": "Google DeepMind annonce AlphaFold Kinome, qui s'appuie sur AlphaFold 3 pour prédire la façon dont les cellules traitent les signaux, un pas vers l'objectif d'une « cellule virtuelle ». Plus de 150 millions de prédictions sont mises à disposition gratuitement.",
+    "tags": [
+      "google",
+      "recherche"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/demishassabis/status/2131052223035810213",
+    "media": false,
+    "auteur_x": "@demishassabis"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "Muse Ember 1.1 grimpe au 2e rang sur OpenRouter",
+    "resume_fr": "Le modèle Muse Ember 1.1 atteint la 2e place sur OpenRouter deux jours après son lancement, tandis que son déploiement s'étend à de nombreux pays. Scale communique largement sur l'adoption rapide du modèle.",
+    "tags": [
+      "modeles",
+      "produit"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/alexandr_wang/status/2131062296722206797",
+    "media": true,
+    "auteur_x": "@alexandr_wang"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "Meta présente un décodeur de perception cérébrale",
+    "resume_fr": "L'équipe Brain & AI de Meta (MSL) annonce Brain Perception Decoder, capable de reconstituer ce qu'une personne regarde à partir de simples scans IRM. L'annonce est présentée comme une avancée majeure en neurosciences assistées par IA.",
+    "tags": [
+      "meta",
+      "recherche"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/alexandr_wang/status/2131075842063425869",
+    "media": false,
+    "auteur_x": "@alexandr_wang"
+  },
+  {
+    "date": "2026-12-10",
+    "titre_fr": "ScaleBot connecte les données Meta et Google Ads à Claude Code",
+    "resume_fr": "Un outil permet désormais à Claude Code de lire en direct les performances des comptes Meta Ads et Google Ads via une connexion MCP, sans export CSV. L'accès Google Ads reste en lecture seule, l'agent analysant campagnes et termes de recherche pour suggérer des tests.",
+    "tags": [
+      "anthropic",
+      "marketing",
+      "pub",
+      "automatisation"
+    ],
+    "score": 44,
+    "tweet_url": "https://x.com/mikefutia/status/2131102836062593218",
+    "media": true,
+    "auteur_x": "@mikefutia"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Anthropic met à jour son rapport sur les risques",
+    "resume_fr": "Anthropic publie deux mises à jour de son rapport d'août 2026, reflétant comment ses modèles internes les plus récents ont modifié son évaluation de deux risques : la recherche en IA automatisée et le désalignement des modèles.",
+    "tags": [
+      "anthropic",
+      "recherche",
+      "politique-ia"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/AnthropicAI/status/2131186019987063040",
+    "media": false,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Le projet de loi TRACE vise les modèles open source",
+    "resume_fr": "Deux élus américains ont déposé le TRACE Act, qui obligerait des plateformes comme Hugging Face et GitHub à identifier ceux qui publient ou téléchargent des modèles d'IA puissants liés à des rivaux étrangers comme la Chine. Des investisseurs alertent qu'un élargissement à tous les modèles ouverts limiterait l'IA à quelques fournisseurs.",
+    "tags": [
+      "politique-ia",
+      "open-source"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/saranormous/status/2131199364970287523",
+    "media": false,
+    "auteur_x": "@saranormous"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Dario Amodei nommé personnalité de l'année par TIME",
+    "resume_fr": "Le magazine TIME a désigné Dario Amodei, PDG d'Anthropic, comme sa personnalité de l'année 2026. Le choix fait débat, d'anciens employés d'Anthropic continuant d'exprimer des inquiétudes sur la trajectoire de l'entreprise.",
+    "tags": [
+      "anthropic",
+      "talents"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/rowancheung/status/2131187896363499563",
+    "media": false,
+    "auteur_x": "@rowancheung"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Un modèle de 32M de paramètres pour l'analyse de documents",
+    "resume_fr": "Un petit modèle de seulement 32 millions de paramètres, disponible sur Hugging Face, produit un balisage Markdown complet et une mise en page pour des documents numériques et scannés, incluant tableaux, champs de formulaire et formats complexes.",
+    "tags": [
+      "open-source",
+      "modeles",
+      "automatisation"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/jerryjliu0/status/2131193779659116867",
+    "media": true,
+    "auteur_x": "@jerryjliu0"
   }
 ]
