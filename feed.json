@@ -22001,5 +22001,141 @@
     "tweet_url": "https://x.com/jerryjliu0/status/2131193779659116867",
     "media": true,
     "auteur_x": "@jerryjliu0"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "OpenAI lance GPT-6.3 Astra",
+    "resume_fr": "OpenAI déploie GPT-6.3 Astra, présenté comme capable de réaliser des projets de bout en bout (code, design visuel, travail professionnel) et de produire des vidéos. Le modèle arrive dès maintenant avec un quota d'usage triplé pour les abonnés Plus, Pro et Business par rapport à GPT-6.2.",
+    "tags": [
+      "openai",
+      "modeles",
+      "produit"
+    ],
+    "score": 88,
+    "tweet_url": "https://x.com/OpenAI/status/2131466959531442389",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Google : tour d'horizon des annonces de la semaine",
+    "resume_fr": "Google récapitule plusieurs sorties : Nano Banana 3 (génération et édition d'images plus précises), AlphaFold Kinome, l'extension de l'agent Gemini dans Workspace avec des mini-agents spécialisés, de nouveaux modèles de transcription vocale, et l'outil marketing Pomelli qui gagne trois formats vidéo (promo multi-scènes, best-of, démos produit).",
+    "tags": [
+      "google",
+      "modeles",
+      "produit",
+      "marketing"
+    ],
+    "score": 78,
+    "tweet_url": "https://x.com/GoogleAI/status/2131399907919426034",
+    "media": false,
+    "auteur_x": "@GoogleAI"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Google déploie des lunettes connectées avec Gemini",
+    "resume_fr": "Demis Hassabis annonce l'arrivée sur le marché de lunettes intelligentes intégrant Gemini, présentées comme une façon naturelle d'utiliser l'assistant au quotidien.",
+    "tags": [
+      "google",
+      "produit",
+      "hardware"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/demishassabis/status/2131527487356285028",
+    "media": false,
+    "auteur_x": "@demishassabis"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Meta présente PSIVal, un benchmark pour agents personnels",
+    "resume_fr": "Meta dévoile PSIVal, un test destiné à évaluer les agents IA personnels sur la durée (semaines et mois simulés) plutôt que sur une tâche unique. Il mesure la mémoire, l'adaptabilité et la capacité à créer de la valeur durable dans des situations réelles.",
+    "tags": [
+      "meta",
+      "agents",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/alexandr_wang/status/2131448634575376877",
+    "media": true,
+    "auteur_x": "@alexandr_wang"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Google DeepMind : des modèles IA pour le réseau électrique",
+    "resume_fr": "Google DeepMind présente CANOS-PST et CANOS-Switch, deux modèles conçus pour réduire la congestion du réseau électrique en quelques millisecondes, en réacheminant l'électricité avec le matériel existant.",
+    "tags": [
+      "google",
+      "recherche"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+    "media": true,
+    "auteur_x": "@GoogleDeepMind"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Thinking Machines publie Inkling 2 Mini Base",
+    "resume_fr": "Thinking Machines met à disposition Inkling 2 Mini Base, un modèle ouvert destiné à la recherche sur la façon dont le caractère et l'alignement d'un modèle se forment pendant l'entraînement. Il est disponible via Tinker et Hugging Face.",
+    "tags": [
+      "modeles",
+      "open-source",
+      "recherche"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/thinkymachines/status/2131512385060155713",
+    "media": false,
+    "auteur_x": "@thinkymachines"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "Perplexity Computer affiche la mise en forme complexe des documents Word",
+    "resume_fr": "Perplexity Computer permet désormais de prévisualiser des documents Word avec leur mise en forme avancée (images multiples, légendes, références) et de les lire directement sans téléchargement ni changement d'application. Disponible pour tous les utilisateurs.",
+    "tags": [
+      "produit"
+    ],
+    "score": 40,
+    "tweet_url": "https://x.com/AskPerplexity/status/2131419020176032097",
+    "media": true,
+    "auteur_x": "@AskPerplexity"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "a16z : les PME utilisant l'IA gagnent en moyenne ~78 000 $ sur 18 mois",
+    "resume_fr": "Selon des données partagées par a16z, les petites entreprises adoptant l'IA auraient généré environ 78 000 $ de revenus supplémentaires sur 18 mois, avec des gains qui s'accélèrent dans le temps.",
+    "tags": [
+      "recherche",
+      "automatisation"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/a16z/status/2131471084214157532",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-11",
+    "titre_fr": "HubSpot : nettoyage de données confié à Claude via MCP",
+    "resume_fr": "Dans sa série « 12 jours de HubSpot Headless », HubSpot montre comment déléguer le nettoyage de données à Claude et mettre à jour automatiquement le CRM grâce à ses connecteurs MCP.",
+    "tags": [
+      "anthropic",
+      "automatisation",
+      "saas"
+    ],
+    "score": 44,
+    "tweet_url": "https://x.com/dharmesh/status/2131419512314437815",
+    "media": false,
+    "auteur_x": "@dharmesh"
+  },
+  {
+    "date": "2026-12-12",
+    "titre_fr": "Perplexity propose Decider sur NVIDIA NIM",
+    "resume_fr": "Perplexity rend son modèle Decider accessible aux développeurs et entreprises via NVIDIA NIM.",
+    "tags": [
+      "produit",
+      "hardware"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/AravSrinivas/status/2131565293550092600",
+    "media": false,
+    "auteur_x": "@AravSrinivas"
   }
 ]
