@@ -1,0 +1,19 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast IA du douze décembre. Reste avec nous, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence avec la grosse annonce du jour, chez OpenAI.
+
+VICTORIA: Pour ses onze ans, OpenAI dévoile GPT six point trois Astra, présenté comme son meilleur modèle. Il comprend directement l'audio et la vidéo, il peut travailler seul pendant plus d'une journée, et il coûte environ trois fois moins cher par tâche. Sam Altman reconnaît sans détour que la version précédente avait déçu.
+
+IASTRO: Côté modèles ouverts, maintenant.
+
+VICTORIA: Un débat agite le secteur autour d'un projet de loi américain, le TRACE Act, qui encadrerait le téléchargement des IA en libre accès. Certains accusent le patron d'Anthropic de vouloir étouffer ces modèles ouverts. L'enjeu, c'est de savoir si les PME pourront demain continuer à utiliser librement des IA gratuites et personnalisables.
+
+IASTRO: Autre acteur qui enchaîne, Google.
+
+VICTORIA: Google avance sur plusieurs fronts. Il dévoile Nano Banana trois, son modèle d'images le plus précis, étend son agent Gemini aux outils bureautiques, et lance de nouveaux modèles de transcription. Concrètement, de quoi automatiser des tâches de communication au quotidien.
+
+IASTRO: Et on termine avec la sécurité.
+
+VICTORIA: Les voix prudentes se font entendre. Jaan Tallinn, cofondateur de Skype, accuse les laboratoires de faire passer le profit avant la sécurité. Une étude d'Anthropic conclut même que l'IA pourrait dépasser les experts humains dès fin deux mille vingt-huit. Le message concret, c'est de renforcer dès maintenant la vigilance sur la cybersécurité.
+
+IASTRO: C'est tout pour aujourd'hui. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
