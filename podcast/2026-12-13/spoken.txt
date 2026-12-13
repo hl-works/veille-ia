@@ -1,0 +1,31 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le débrief du Podcast I. A. du treize décembre. Installez-vous, on prend le temps de décortiquer les infos du jour ensemble.
+
+IASTRO: On commence fort avec OpenAI, qui vient de sortir un nouveau modèle.
+
+VICTORIA: OpenAI a mis en ligne GPT six point trois Astra. C'est le successeur direct de la version six point deux, sortie à peine trois semaines plus tôt. Et le plus marquant, c'est le rythme. Le chercheur Simon Willison s'étonne d'une mise à niveau énorme livrée en moins d'un mois. Sam Altman affirme que le modèle peut créer des systèmes logiciels complexes, découvrir de nouvelles mathématiques et automatiser des tâches fastidieuses. Il dit même qu'il peut vous commander une salade de homard. Mais le vrai bond, c'est la création visuelle. Les premiers tests mettent en avant le montage vidéo et le rendu trois D. Concrètement, des utilisateurs racontent que le modèle télécharge seul des clips, puis monte une vidéo calée sur une musique. Il reconstruit aussi en trois D, sous Blender, un monument jamais bâti. Et il génère des vidéos en haute définition à partir d'une simple question. OpenAI a aussi détaillé un mode persistant dans son outil de code Codex. En gros, le modèle avance seul sur un projet en plusieurs étapes, sans qu'on ait à le relancer. Le risque, c'est d'atteindre plus vite ses limites d'usage. Côté intégration, Perplexity l'a déjà adopté. Son PDG parle d'un pas net en avant et d'un OpenAI de retour à la frontière. Et point important, les limites d'usage ont été triplées, plutôt que d'augmenter le prix. Autrement dit, l'I. A. de pointe devient une affaire de volume. Pour vous, ça veut dire des outils plus capables en vidéo et en automatisation, à coût en baisse.
+
+---
+
+IASTRO: Et justement, parlons de ces fameuses mathématiques.
+
+VICTORIA: OpenAI revendique des résultats inédits. D'abord, une démonstration de l'hypothèse de Riemann étendue, qui passerait les vérifications formelles via le logiciel Lean. Ensuite, une revendication de preuve de la conjecture de Schanuel. Ce sont deux des problèmes les plus difficiles des mathématiques. Greg Brockman résume l'ambiance en parlant d'une renaissance de la découverte. Mais il faut rester prudent. Qu'un modèle passe les vérifications ne garantit pas encore une preuve acceptée par les mathématiciens. Ces annonces, très discutées, restent à confirmer par la communauté. Et un rappel au passage. Le Wall Street Journal évoquait le cours de maths le plus difficile de Harvard, où les étudiants affrontent des problèmes que l'I. A. ne sait pas résoudre. Le commentateur Ethan Mollick note, avec ironie, qu'on a inventé une machine à découvertes scientifiques juste au moment où la découverte humaine commençait à ralentir.
+
+---
+
+IASTRO: Derrière tout cet enthousiasme, il y a pourtant une ombre au tableau.
+
+VICTORIA: Malgré ces lancements, OpenAI aurait manqué la plupart de ses objectifs de chiffre d'affaires en novembre. C'est le Wall Street Journal qui le rapporte. Sa croissance de revenus aurait nettement ralenti. Et ça éclaire sans doute le lancement rapide d'Astra. L'entreprise mise beaucoup sur ses nouveaux modèles pour relancer la machine. Le contraste entre promesses spectaculaires et réalité financière alimente les critiques. Le critique Gary Marcus, sceptique de longue date, compare même OpenAI au WeWork de l'I. A. Ce débat s'inscrit dans un climat plus large de doute sur une bulle I. A. Le Financial Times note aussi que la ruée sur l'I. A. fait grimper les prix des ordinateurs. À un rythme plus de deux fois supérieur à l'inflation, aux États-Unis comme en zone euro. Ce que ça change pour vous, c'est simple. L'enthousiasme technologique coexiste avec de vraies tensions économiques. Donc prudence sur les promesses trop belles.
+
+---
+
+IASTRO: Côté culture, maintenant, une tribune fait parler.
+
+VICTORIA: Plus de cent soixante-dix écrivains demandent qu'on cesse d'appeler livres les textes produits par une machine. C'est dans une tribune au Monde. Parmi les signataires, on trouve Muriel Barbery, Virginie Despentes et Hervé Le Tellier. Il y a aussi des auteurs de romans dessinés et des traducteurs. Leur argument, c'est une distinction nette. Un livre offre selon eux un gage de permanence que n'ont pas les textes générés par I. A. Et ces contenus, disent-ils, dévorent le travail des créateurs. La tribune s'inscrit dans un débat plus large sur le droit d'auteur et la place de l'I. A. dans la culture. Pour un commerçant ou une PME qui utilise l'I. A. pour produire du contenu, c'est un rappel utile. La question de la valeur, de l'originalité et de la mention généré par I. A. devient un enjeu commercial et juridique.
+
+---
+
+IASTRO: Et on termine avec la sécurité et la régulation.
+
+VICTORIA: Les signaux se multiplient de ce côté. D'anciens responsables sécurité d'OpenAI et d'Anthropic se tournent vers les législateurs. Leur objectif, freiner le développement de l'I. A. de pointe. Ils estiment que la course commerciale a sapé les efforts de sûreté. Le Royaume-Uni, de son côté, a publié ses premières lignes directrices techniques pour les modèles frontières. Trois grands principes. Surveiller les systèmes, documenter les risques et publier ses recherches. Elles ont été élaborées avec les retours d'Anthropic, de Google DeepMind et d'OpenAI. Mais l'institut précise que les suivre ne suffit pas à être jugé sûr. En Australie, le Premier ministre Anthony Albanese veut des garanties des géants de l'I. A., après une vague de cyberattaques. Et il y a une curiosité technique. La société Tracebit a montré que de simples jeux vidéo, placés en obstacle, pouvaient distraire des agents I. A. chargés de mener une cyberattaque. Enfin, le chercheur Nathan Lambert plaide pour des modèles ouverts dès maintenant. Selon lui, c'est la condition d'une recherche de sûreté sur le long terme. Et pour résumer la journée, une phrase de Greg Brockman. Le logiciel devient jetable, et le goût devient le véritable avantage compétitif. Autrement dit, la différence se fera de plus en plus sur le jugement humain et la qualité du choix.
+
+IASTRO: Voilà pour ce débrief. Toutes les sources sont à retrouver sur le site de HL Consulting. Et pour la version courte, filez écouter notre autre format. À très vite !
