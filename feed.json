@@ -22137,5 +22137,76 @@
     "tweet_url": "https://x.com/AravSrinivas/status/2131565293550092600",
     "media": false,
     "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-12-12",
+    "titre_fr": "OpenAI lance GPT-6.3 Astra, disponible sur Perplexity",
+    "resume_fr": "OpenAI a sorti GPT-6.3 Astra, présenté comme un net progrès par rapport à la version 6.2 : meilleur score sur le benchmark WANDR (84,6%) pour moitié moins cher par tâche. Le modèle est intégré à Perplexity et à son environnement Computer pour les abonnés Max et Enterprise, et excelle notamment en génération de code, de jeux et de vidéos.",
+    "tags": [
+      "openai",
+      "modeles",
+      "produit"
+    ],
+    "score": 85,
+    "tweet_url": "https://x.com/perplexity_ai/status/2131846009944994275",
+    "media": true,
+    "auteur_x": "@perplexity_ai"
+  },
+  {
+    "date": "2026-12-12",
+    "titre_fr": "L'IA de pointe devient un marché de volume",
+    "resume_fr": "Observation marquante du secteur : avec GPT-6.3, OpenAI a triplé les limites d'usage plutôt que d'augmenter ses prix. Signe que l'IA de frontière bascule vers une logique de volume plutôt que de tarification premium, ce qui pourrait réduire les coûts pour les entreprises utilisatrices.",
+    "tags": [
+      "openai",
+      "modeles"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/RamaswmySridhar/status/2131789222520758502",
+    "media": false,
+    "auteur_x": "@RamaswmySridhar"
+  },
+  {
+    "date": "2026-12-12",
+    "titre_fr": "a16z : l'IA fait grimper le chiffre d'affaires des petites entreprises",
+    "resume_fr": "Selon une analyse d'a16z, les petites entreprises ayant adopté l'IA en 2025 ont vu leur chiffre d'affaires croître d'environ 18% sur un an face à un groupe témoin. Le coût par token des agents a par ailleurs chuté (de 1$ à 0,12$ par million), grâce au cache et aux modèles open-weight.",
+    "tags": [
+      "agents",
+      "recherche",
+      "automatisation",
+      "saas"
+    ],
+    "score": 66,
+    "tweet_url": "https://x.com/a16z/status/2131774081783734336",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-12",
+    "titre_fr": "Perplexity ajoute un mode multi-agents",
+    "resume_fr": "Perplexity a lancé une fonction multi-agents capable de répartir une tâche entre plusieurs agents spécialisés travaillant en parallèle, pour abattre en un seul prompt le travail d'une équipe d'analystes. L'outil s'appuie sur différents modèles comme Neon et Opus.",
+    "tags": [
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/AravSrinivas/status/2131877805571092747",
+    "media": false,
+    "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-12-12",
+    "titre_fr": "Génération de publicités vidéo entièrement par IA",
+    "resume_fr": "Des outils comme ScaleBot combinés aux derniers modèles permettent de produire des publicités vidéo complètes (choix des intervenants, script, montage) sans studio ni équipe de tournage. Une évolution pertinente pour les petites structures cherchant à réduire leurs coûts de production marketing.",
+    "tags": [
+      "produit",
+      "marketing",
+      "pub",
+      "commerce"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/mikefutia/status/2131857214188998770",
+    "media": true,
+    "auteur_x": "@mikefutia"
   }
 ]
