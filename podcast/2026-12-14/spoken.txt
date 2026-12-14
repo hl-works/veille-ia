@@ -1,0 +1,43 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le débrief du Podcast I. A. du quatorze décembre. Installe-toi, on prend le temps de décortiquer l'actualité du jour.
+
+IASTRO: On commence avec OpenAI, qui repart de l'avant.
+
+VICTORIA: Quelques semaines après un lancement raté, OpenAI rebondit. L'entreprise sort un nouveau modèle, baptisé GPT six point trois Astra. Et le ton a changé. Sam Altman avait dû présenter ses excuses pour le lancement précédent. Cette fois, les premiers retours sont bons, aussi bien aux tests que chez les utilisateurs. C'est Bloomberg qui le rapporte. Là où le modèle impressionne vraiment, c'est sur la création vidéo et la modélisation en trois dimensions. Un exemple marquant. L'historien Mark Humphries raconte qu'Astra a appris tout seul à piloter un scanner à microfilms. Mise au point, zoom, nommage des fichiers. Le tout en vingt minutes d'apprentissage. Et à quelle vitesse ? Environ trois secondes et demie par page, pour à peu près cinquante centimes la bobine. Le développeur Simon Willison, lui, parle d'une bête pour l'animation et la modélisation. Chez OpenAI, Greg Brockman multiplie les messages enthousiastes, tout en demandant aux gens de signaler là où le modèle déçoit encore. Et puis il y a cette comparaison intéressante. Aravind Srinivas, de Perplexity, note qu'Astra est environ deux fois plus utilisé que Claude pour la trois dimensions, les arts visuels et le jeu vidéo.
+
+---
+
+IASTRO: Mais derrière cette euphorie, il y a des doutes. On parle d'argent, maintenant.
+
+VICTORIA: Car si la technologie avance, les interrogations financières s'accumulent. Selon Le Monde, OpenAI est fragilisé par les doutes des marchés. L'entreprise n'est pas cotée en Bourse et continue d'accumuler de lourdes pertes. Le Financial Times va dans le même sens. Il décrit un SoftBank sur la défensive, le fonds japonais de Masayoshi Son. Et des investisseurs qui se posent une question simple. Est-ce qu'on n'approche pas d'un moment dot-com pour l'I. A. ? Concrètement, le débat ne porte pas sur la demande. Elle est bien réelle. Il porte sur la capacité des entreprises à rentabiliser des dépenses colossales. Barry Norris, d'Argonaut Capital, estime même que le boom des investissements pourrait mal finir. À l'inverse, les grandes banques de Wall Street restent optimistes. Elles tablent sur des gains boursiers à deux chiffres l'année prochaine. Pour un dirigeant de PME, le message est double. L'outil progresse vite. Mais le secteur traverse une phase d'incertitude qui pourrait faire bouger les prix et les offres.
+
+---
+
+IASTRO: Côté Anthropic, maintenant. Un constat surprenant.
+
+VICTORIA: Anthropic, c'est le créateur de l'assistant Claude. Et l'entreprise enchaîne les recommandations d'achat des banques, après une entrée en Bourse record. C'est Bloomberg qui le signale. Mais voici le plus intéressant. Anthropic a interrogé près de cinq cent mille utilisateurs. Et leur première demande, ce n'est pas plus de puissance. C'est davantage de sécurité. Un fait vraiment notable ressort. Environ deux cent quinze mille personnes ont évoqué spontanément leur dépendance à l'I. A. On ne leur demandait même pas. Et parmi elles, soixante-deux pour cent reconnaissent une utilisation excessive. Elles, ou leur entourage. La peur qui domine, c'est de désapprendre à penser par soi-même. C'est un signal utile pour tout professionnel. L'I. A. fait gagner du temps. Mais garder la main sur son propre jugement reste essentiel.
+
+---
+
+IASTRO: Et puis il y a un sujet plus inquiétant. La sécurité, justement.
+
+VICTORIA: Les cyberattaques dopées à l'I. A. passent du risque théorique aux dégâts concrets. Selon le Financial Times, le plus grand distributeur australien a subi de lourdes pertes de ventes. On parle de cent dix-sept millions de dollars, après plusieurs piratages. Le FT alerte aussi sur les services publics britanniques. La plupart n'ont pas encore engagé les défenses critiques face à des I. A. capables de casser le chiffrement. Et à l'approche des fêtes, le New York Times observe la même tendance. Les escrocs utilisent l'I. A. pour industrialiser la fraude. Visa a bloqué quinze pour cent de tentatives en plus le jour du Black Friday. Côté défense, il y a quand même de l'espoir. Amjad Masad, de Replit, soutient que l'I. A. fait pencher la balance vers les défenseurs, avec l'idée d'un logiciel qui se répare tout seul. Pour un commerçant, le risque reste très concret pendant les fêtes. Hausse des arnaques, usurpations, faux messages. Donc prudence sur les paiements, les liens et les demandes inhabituelles.
+
+---
+
+IASTRO: On passe à un autre terrain. La géopolitique des puces.
+
+VICTORIA: La bataille des puces d'I. A. se durcit. Le FT rapporte qu'un partenaire chinois clé de Nvidia, H3C, réduit de moitié ses garanties de crédit pour les achats de puces. La raison ? La crainte d'un resserrement des contrôles américains. Le Monde décrit aussi une Chine paradoxale. Des dizaines de data centers, bâtis à la hâte, tournent au ralenti ou sont carrément abandonnés. Ils ont été construits avec des puces d'entrée ou de milieu de gamme. Et ils n'arrivent plus à suivre l'évolution des grands modèles. Côté américain, le Wall Street Journal détaille une idée originale. Un test à la milliseconde, pensé pour tracer les puces et les empêcher d'atteindre la Chine. Mais le patron de Nvidia, Jensen Huang, y résiste. Dans une tribune au Monde, l'économiste Daniel Gros ajoute une analyse intéressante. Selon lui, les États-Unis s'appuient surtout sur leur puissance militaire et économique, plus que sur une vraie supériorité technologique. Et il appelle l'Europe à valoriser sa maîtrise des machines de fabrication des microprocesseurs.
+
+---
+
+IASTRO: Et en entreprise, concrètement, ça donne quoi ?
+
+VICTORIA: L'adoption est bien réelle, mais la rentabilité reste à prouver. Selon le Wall Street Journal, beaucoup d'employés ont intégré l'I. A. à leur travail. Mais leurs patrons peinent à mesurer le gain. Un signal plus encourageant vient du fonds a16z. Les petites entreprises qui ont adopté l'I. A. l'an dernier auraient vu leur croissance s'accélérer. On passe d'environ cinq à dix-huit pour cent de croissance du chiffre d'affaires en quatre mois. Soit près de quatre fois plus vite que les années précédentes. Il y a aussi un paradoxe économique étonnant. Depuis avril, le prix par unité de texte traitée a chuté d'environ soixante-dix pour cent. Mais l'usage a été multiplié par dix. Résultat, la dépense totale a triplé. Et le conseil des praticiens est clair. Avant d'ajouter de l'I. A., il faut d'abord cartographier son processus. Sa fréquence, sa durée, le coût d'une erreur. Car souvent, les premières améliorations n'ont rien à voir avec l'I. A. On supprime des doublons, on regroupe des tâches. L'I. A. ne fait qu'accélérer ce qui a été nettoyé en amont.
+
+---
+
+IASTRO: Et on termine avec un contrepoint. Le public se lasse.
+
+VICTORIA: C'est un signal intéressant face à l'euphorie. Selon un rapport très commenté, les jeunes spectateurs se détournent vite des contenus entièrement générés par I. A. Le New York Times observe même un phénomène amusant. Chez les adolescents, c'est de l'I. A. est devenu une formule moqueuse. Ça qualifie tout ce qui est faux ou ringard. En parallèle, TechCrunch s'intéresse au slop. C'est ce contenu I. A. de faible qualité, produit en masse, qui circule en ligne. Pour un commerçant qui mise sur les réseaux sociaux, le signal est clair. Un contenu purement automatisé et sans âme risque de lasser. L'authenticité reste un atout. Et pour finir, la phrase du jour. Elle vient de François Chollet, chercheur en I. A. Le mythe le plus dangereux dans la tech, c'est de croire que le progrès suit une direction unique et inévitable. L'avenir, c'est ce que nous en faisons.
+
+IASTRO: Et voilà pour ce débrief. Toutes les sources sont à retrouver sur le site de HL Consulting. Et si tu veux la version plus rapide, file écouter l'autre format. À très vite !
