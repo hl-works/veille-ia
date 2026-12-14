@@ -22208,5 +22208,97 @@
     "tweet_url": "https://x.com/mikefutia/status/2131857214188998770",
     "media": true,
     "auteur_x": "@mikefutia"
+  },
+  {
+    "date": "2026-12-13",
+    "titre_fr": "Mise à jour du petit modèle Muse Ember 1.1",
+    "resume_fr": "Alexandr Wang annonce une mise à jour de Muse Ember 1.1, corrigeant des problèmes d'arrêt anticipé et de taux de cache. Ce modèle compact est présenté comme capable de tâches techniques complexes à très faible coût.",
+    "tags": [
+      "modeles"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/alexandr_wang/status/2132157242015400331",
+    "media": false,
+    "auteur_x": "@alexandr_wang"
+  },
+  {
+    "date": "2026-12-13",
+    "titre_fr": "Les petites entreprises adoptant l'IA afficheraient une croissance plus rapide",
+    "resume_fr": "Selon des données partagées par a16z, les PME ayant adopté l'IA en 2025 seraient passées d'environ 5 % à 18 % de croissance de revenus en quatre mois, soit près de quatre fois plus vite que les cohortes de 2023-2024. À prendre avec recul, mais un signal intéressant pour les dirigeants.",
+    "tags": [
+      "produit"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/a16z/status/2132154083972915507",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-13",
+    "titre_fr": "HubSpot connecte Claude à sa plateforme marketing via MCP",
+    "resume_fr": "HubSpot montre comment piloter des campagnes directement depuis Claude grâce à un connecteur MCP : définition d'objectif, création de pages, emails et posts, lancement et suivi, sans naviguer entre les outils. Une illustration concrète des agents appliqués au marketing et à la vente.",
+    "tags": [
+      "anthropic",
+      "agents",
+      "produit",
+      "marketing",
+      "service-client"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/dharmesh/status/2132153909795774800",
+    "media": false,
+    "auteur_x": "@dharmesh"
+  },
+  {
+    "date": "2026-12-13",
+    "titre_fr": "Prix des tokens en baisse mais dépenses en hausse : le paradoxe de Jevons",
+    "resume_fr": "Des données d'a16z montrent que depuis avril, le coût par token a chuté d'environ 70 %, mais l'usage a été multiplié par 10, triplant au final les dépenses. En parallèle, la location de la plupart des GPU (H100, H200, B200) est devenue plus chère.",
+    "tags": [
+      "hardware",
+      "recherche"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/a16z/status/2132135972896936425",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-13",
+    "titre_fr": "Amjad Masad défend l'ère du logiciel « auto-réparant »",
+    "resume_fr": "Le PDG de Replit explique dans Semafor que l'IA change l'économie du logiciel, rendant viable la modernisation d'infrastructures critiques vieillissantes et renforçant, selon lui, les défenseurs face aux attaques cyber.",
+    "tags": [
+      "produit"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/amasad/status/2132195021084610570",
+    "media": false,
+    "auteur_x": "@amasad"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "OpenAI lance GPT-6.3 Astra, salué pour sa compréhension visuelle",
+    "resume_fr": "OpenAI a déployé un nouveau modèle, GPT-6.3 Astra, qui suscite beaucoup de réactions. Des utilisateurs mettent en avant sa forte capacité d'analyse visuelle (par ex. annoter une vidéo de chantier et repérer des problèmes de sécurité) et son aisance sur les tâches multi-étapes et techniques.",
+    "tags": [
+      "openai",
+      "modeles",
+      "produit"
+    ],
+    "score": 78,
+    "tweet_url": "https://x.com/emollick/status/2132310765893759469",
+    "media": true,
+    "auteur_x": "@emollick"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "Tesla intègre les bots Grok dans ses véhicules",
+    "resume_fr": "Dans sa mise à jour de fin d'année, Tesla permet désormais d'accéder aux bots Grok (xAI) directement depuis la voiture. Elon Musk évoque aussi le Cybercab et les capacités robotaxi des véhicules équipés d'AI4.",
+    "tags": [
+      "xai",
+      "produit"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/elonmusk/status/2132311336210035130",
+    "media": false,
+    "auteur_x": "@elonmusk"
   }
 ]
