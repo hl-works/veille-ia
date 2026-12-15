@@ -22300,5 +22300,145 @@
     "tweet_url": "https://x.com/elonmusk/status/2132311336210035130",
     "media": false,
     "auteur_x": "@elonmusk"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "OpenAI lance Skydive, le contrôle de l'ordinateur à la voix dans ChatGPT",
+    "resume_fr": "OpenAI déploie Skydive, une nouvelle fonction de l'application ChatGPT pour macOS qui permet de piloter son ordinateur en parlant ou en écrivant, avec une exécution décrite comme très rapide. Le déploiement commence pour les utilisateurs Pro (hors EEE, UK, Suisse) et Business Premium.",
+    "tags": [
+      "openai",
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 78,
+    "tweet_url": "https://x.com/OpenAI/status/2132557293476823050",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "Gemini devient un agent qui gère vos tâches en continu",
+    "resume_fr": "Google déploie une nouvelle expérience de l'application Gemini: un agent qui réalise des tâches en arrière-plan à travers vos apps et le web dans un fil unique, avec Gemini Live capable d'agir sur ce que vous voyez. Intégration iMessage et notifications proactives incluses.",
+    "tags": [
+      "google",
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 76,
+    "tweet_url": "https://x.com/demishassabis/status/2132537798754267231",
+    "media": false,
+    "auteur_x": "@demishassabis"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "DeepSeek publie V4.1-Flash-1214",
+    "resume_fr": "DeepSeek met en ligne son modèle V4.1-Flash-1214 sur web, app et API, avec de meilleures capacités agentiques, des appels d'outils en parallèle et une réduction du temps de traitement. Il rivalise avec des modèles open-source bien plus gros tout en restant derrière les modèles propriétaires de pointe.",
+    "tags": [
+      "modeles",
+      "open-source",
+      "agents"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/deepseek_ai/status/2132452693746864478",
+    "media": true,
+    "auteur_x": "@deepseek_ai"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "Claude crée des widgets d'écran d'accueil sur mobile",
+    "resume_fr": "Anthropic lance en bêta sur iOS et Android une fonction permettant de décrire un widget (notes de réunion, tableau de score…) pour que Claude le construise. Les widgets peuvent se connecter à une app et se mettre à jour automatiquement.",
+    "tags": [
+      "anthropic",
+      "produit",
+      "no-code"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/claudeai/status/2132534213522149429",
+    "media": true,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "OpenAI publie sa réflexion sur les limites à la compréhension humaine de l'IA",
+    "resume_fr": "OpenAI partage sa position sur le maintien du contrôle humain face aux capacités croissantes des modèles: rendre le travail des modèles plus compréhensible, préserver la responsabilité humaine et garder la recherche sous direction humaine. L'entreprise reconnaît des questions ouvertes sur quand ralentir le développement.",
+    "tags": [
+      "openai",
+      "politique-ia",
+      "recherche"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/OpenAI/status/2132612939320553826",
+    "media": false,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "Perplexity: la collaboration multi-agents battrait le routage de modèles",
+    "resume_fr": "Perplexity publie une recherche montrant qu'un modèle puissant déléguant les sous-tâches simples à un modèle moins cher surpasse les systèmes de routage classiques d'environ 12 points, pour moins de la moitié du coût.",
+    "tags": [
+      "modeles",
+      "agents",
+      "recherche"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/perplexity_ai/status/2132549608811421988",
+    "media": true,
+    "auteur_x": "@perplexity_ai"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "Meta publie des outils de preuve formelle pour sécuriser le code",
+    "resume_fr": "Meta dévoile Leanified Hoare Logic, une approche pour prouver qu'une propriété de sécurité tient pour toutes les entrées d'un code, et ouvre plusieurs dépôts open-source ainsi qu'une compétence agentique de vérification de code appliquée à des correctifs CVE.",
+    "tags": [
+      "meta",
+      "recherche",
+      "open-source"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/AIatMeta/status/2132592826097807736",
+    "media": false,
+    "auteur_x": "@AIatMeta"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "Perplexity: bilan annuel, revenus multipliés par 4,5",
+    "resume_fr": "Avant 2027, Perplexity annonce un chiffre d'affaires en hausse de 4,5x sur un an, un burn en baisse de 47% et des marges brutes supérieures à 50%. La dernière levée valorisait l'entreprise à 35 milliards de dollars, avec le soutien de NVIDIA.",
+    "tags": [
+      "produit"
+    ],
+    "score": 46,
+    "tweet_url": "https://x.com/AravSrinivas/status/2132504862579716497",
+    "media": false,
+    "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "Grok Bot peut créer et déployer des applications via Vercel",
+    "resume_fr": "xAI met en avant Grok Bot, qui, désormais soutenu par l'infrastructure de déploiement de Vercel, permet à des agents de construire et d'opérer une activité en ligne de bout en bout, de un visiteur à des milliards.",
+    "tags": [
+      "xai",
+      "produit",
+      "agents",
+      "no-code"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/rauchg/status/2132615010811851148",
+    "media": false,
+    "auteur_x": "@rauchg"
+  },
+  {
+    "date": "2026-12-14",
+    "titre_fr": "Perplexity améliore la lecture des fichiers Excel",
+    "resume_fr": "Perplexity Computer propose désormais un affichage natif des classeurs Excel (mise en forme conditionnelle, cellules fusionnées, styles de tableau, graphiques) et permet de cliquer sur une cellule pour voir sa formule, sans télécharger le fichier.",
+    "tags": [
+      "produit",
+      "automatisation"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/AskPerplexity/status/2132505981766738026",
+    "media": true,
+    "auteur_x": "@AskPerplexity"
   }
 ]
