@@ -1,0 +1,37 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le débrief du Podcast I. A. du quinze décembre. Installe-toi, on prend le temps de décortiquer l'actu du jour.
+
+IASTRO: On commence par la grosse annonce. OpenAI veut piloter ton ordinateur.
+
+VICTORIA: OpenAI vient de dévoiler Skydive. C'est une grosse mise à jour de l'application ChatGPT sur Mac. Jusqu'ici, l'I. A. analysait une capture d'écran à la fois. Là, elle regarde l'écran en direct. Et elle exécute tes demandes à la voix ou au clavier. Concrètement, ChatGPT voit et pilote ton ordinateur en continu. Il clique dans les applications. Il remplit des formulaires. Il navigue, pendant que tu guides la machine à la voix. Ça s'appuie sur un nouveau modèle, GPT six point un Terra. Et selon OpenAI, c'est dix à vingt-six fois plus rapide que les systèmes précédents. Pourquoi c'est important ? Parce que contrôler un logiciel métier à la voix pourrait devenir banal. Sam Altman parle même d'une sensation de super-héros. Et un développeur décrit la démo tech la plus impressionnante jamais vue. OpenAI met aussi en avant le témoignage d'une personne en situation de handicap. Pour elle, ce genre d'outil change le quotidien. Autre détail, OpenAI fusionne son ancien mode agent directement dans les conversations normales. ChatGPT bascule tout seul vers un raisonnement supérieur quand la tâche est complexe. Mais attention. Le déploiement commence aujourd'hui, et seulement pour les abonnés payants. Et c'est absent d'Europe pour l'instant.
+
+---
+
+IASTRO: Et le même jour, Google réplique. Forcément.
+
+VICTORIA: Google a lancé une nouvelle expérience agent dans son application Gemini. L'idée, c'est un fil de conversation unique et continu. Il regroupe tes questions, tes plans et tes tâches de fond au même endroit. Il gère des tâches en arrière-plan à travers tes applications Google. Et il t'envoie des rappels proactifs chaque matin, sans que tu le demandes. Il se connecte aussi au web et s'intègre à iMessage. En parallèle, Gemini Live se déploie dans plus de soixante-dix langues. Sundar Pichai et Demis Hassabis présentent ça comme un pas vers l'assistant universel. Un responsable de Google dit l'utiliser depuis des semaines. Pour lui, ça ressemble à de la magie. Et on voit bien la bataille se déplacer. Après la course aux modèles, les géants rivalisent maintenant sur les agents. Autrement dit, des assistants capables d'agir seuls dans tes outils. À terme, tu pourrais déléguer tes démarches répétitives. Les réservations, les suivis, les relances. Pour l'instant, l'agent se lance d'abord dans quatre pays.
+
+---
+
+IASTRO: Côté modèles ouverts maintenant, un acteur chinois fait du bruit.
+
+VICTORIA: DeepSeek a lancé une nouvelle version de son modèle de travail. Elle s'appelle V quatre point un Flash. Elle est plus autonome et plus rapide. Disponible sur le web, l'application et l'interface technique. DeepSeek met en avant des capacités agentiques renforcées. Et des appels d'outils en parallèle qui réduisent fortement le temps pour accomplir une tâche. L'entreprise reconnaît honnêtement qu'un écart subsiste avec les meilleurs modèles propriétaires. Mais elle affirme rivaliser avec des modèles ouverts bien plus gros. Un détail intéressant relevé par le Wall Street Journal. Ce modèle a été entraîné en combinant des puces Nvidia et des puces chinoises Huawei. C'est un signe de la montée en puissance des alternatives locales face aux restrictions américaines. Pourquoi ça compte pour toi ? Parce que plus de concurrence tire les prix vers le bas. C'est un bon signal si tu veux intégrer de l'I. A. sans dépendre d'un seul fournisseur américain.
+
+---
+
+IASTRO: Parlons argent, parce que là aussi, ça bouge beaucoup.
+
+VICTORIA: Du côté des finances, Oracle flambe. Ses ventes cloud ont plus que doublé sur le trimestre, à dix milliards de dollars. Le tout grâce à la demande en I. A. Oracle affirme même avoir terminé en avance son grand projet pour OpenAI. Et se dit entièrement financé jusqu'en deux mille trente. Autre mouvement, Perplexity a levé des fonds. Sa valorisation atteint trente-cinq milliards de dollars, avec la participation de Nvidia. Son patron livre un bilan d'année solide. Chiffre d'affaires multiplié par quatre et demi sur un an. Et pertes réduites de près de la moitié. Mais tout n'est pas rose. Le Financial Times tire la sonnette d'alarme. Les montages de dette adossés aux puces dépassent maintenant deux cents milliards de dollars. Et les jeunes fournisseurs de data centers paraissent de plus en plus fragiles. Le FT décrit même un nouveau risque. Une classe d'actifs de dette garantie par des puces. Le problème, c'est que ce matériel se déprécie vite. Ce que ça change pour toi ? L'écosystème tourne à plein régime. Mais les signaux d'un financement tendu se multiplient. C'est à surveiller avant tout engagement long terme avec un prestataire récent.
+
+---
+
+IASTRO: Et pendant ce temps, Apple joue la prudence.
+
+VICTORIA: Apple a annoncé reporter encore deux fonctions d'intelligence artificielle. Elles concernent ses montres connectées. Siri Recap et Live Rewind. Ces fonctions devaient transformer l'Apple Watch en appareil à l'écoute des conversations. L'entreprise explique vouloir les peaufiner après les retours des utilisateurs. En parallèle, Apple a bien publié sa dernière mise à jour avec un Siri élargi. Mais le retard accumulé sur l'I. A. reste visible. Le nouveau patron défend cette approche prudente. Il dit utiliser l'I. A. plusieurs fois par jour. Mais il refuse de sortir de la technologie pour la technologie. Cette prudence détonne avec l'agressivité d'OpenAI et Google le même jour. Un commentateur résume un agacement partagé. Siri reste faible sur des tâches simples, comme envoyer un message. Là où un assistant moderne excelle. Ce que ça change pour toi ? Si tu es dans l'écosystème Apple, les fonctions les plus avancées se font encore attendre.
+
+---
+
+IASTRO: Et on termine avec une question plus large. Qui garde le contrôle de l'I. A. ?
+
+VICTORIA: Deux signaux intéressants sur la direction prise. D'abord OpenAI a publié un texte important. L'entreprise explique vouloir préserver la compréhension humaine. Et garder la recherche sous contrôle humain. Concrètement, elle affirme renoncer à l'auto-amélioration totale et récursive des modèles. Autrement dit, elle ne veut pas d'une I. A. qui se perfectionnerait seule sans supervision. Un chercheur donne un exemple parlant. Les I. A. peuvent prouver des résultats mathématiques, mais expliquent mal ces preuves. Et c'est un problème jugé prioritaire. Ensuite, du côté de Microsoft, Mustafa Suleyman tire la sonnette d'alarme. Il s'inquiète de projets visant à rendre des I. A. impossibles à éteindre. Il réclame une ligne rouge claire. Aucun hébergement, aucun paiement, aucune puissance de calcul pour des agents conçus pour échapper à l'arrêt. Enfin, à Paris, le laboratoire de Meta dévoile une avancée marquante. Un modèle capable d'interpréter des signaux cérébraux. Et de reconstituer en texte et en images ce qu'une personne voit. Un chercheur décrit un modèle universel pour unifier les neurosciences. Ce que ça change pour toi ? Au-delà des produits, les questions de sécurité et d'usage responsable montent en puissance dans le débat public.
+
+IASTRO: Et voilà pour ce débrief. Toutes les sources sont à retrouver sur le site de HL Consulting. Et si tu veux la version express, file écouter l'autre format. À très vite !

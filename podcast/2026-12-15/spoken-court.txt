@@ -1,0 +1,31 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du quinze décembre. Restez avec nous, ça bouge beaucoup aujourd'hui.
+
+IASTRO: On commence fort avec OpenAI.
+
+VICTORIA: OpenAI lance Skydive, une mise à jour de l'app ChatGPT pour Mac. L'idée, c'est que l'I. A. regarde votre écran en direct et exécute vos demandes à la voix, en s'appuyant sur un nouveau modèle, GPT six point un Terra. OpenAI parle d'un système dix à vingt-six fois plus rapide qu'avant, réservé pour l'instant aux abonnés payants et absent d'Europe.
+
+---
+
+IASTRO: Google réplique le même jour.
+
+VICTORIA: Google lance une expérience d'agent dans l'app Gemini. C'est une conversation unique et continue, capable de gérer des tâches en arrière-plan dans vos applications et de vous faire le point chaque matin. Gemini Live se déploie dans plus de soixante-dix langues. En gros, la bataille se déplace des modèles vers les agents qui agissent seuls dans vos outils.
+
+---
+
+IASTRO: On parle de DeepSeek.
+
+VICTORIA: DeepSeek met à jour son modèle ouvert et à bas coût, plus rapide et plus autonome. Fait notable, il a été entraîné en combinant des puces Nvidia et des puces chinoises Huawei. Concrètement, plus de concurrence, ça tire les prix vers le bas.
+
+---
+
+IASTRO: Parlons argent, maintenant.
+
+VICTORIA: Oracle a vu ses ventes cloud plus que doubler, avec dix milliards de dollars sur le trimestre. Perplexity, de son côté, a levé des fonds à une valorisation de trente-cinq milliards. Mais le Financial Times alerte: la dette adossée aux puces dépasse désormais deux cents milliards de dollars, et certains jeunes acteurs semblent fragiles.
+
+---
+
+IASTRO: On termine avec Apple et la question du contrôle.
+
+VICTORIA: Apple repousse encore deux fonctions I. A. pour ses montres, préférant les peaufiner. Une prudence qui détonne. En parallèle, OpenAI publie un texte expliquant vouloir garder la recherche sous contrôle humain, et renoncer à l'auto-amélioration totale des modèles. Autrement dit, les questions de sécurité montent en puissance.
+
+IASTRO: Voilà pour aujourd'hui. Toutes les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
