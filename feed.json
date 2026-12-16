@@ -22440,5 +22440,218 @@
     "tweet_url": "https://x.com/AskPerplexity/status/2132505981766738026",
     "media": true,
     "auteur_x": "@AskPerplexity"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Google lance Lyria 4, son nouveau modèle de musique",
+    "resume_fr": "Google DeepMind dévoile Lyria 4, un modèle de génération musicale en 48kHz jusqu'à 5 minutes, avec édition par section, échange d'instruments (stems), voix plus expressives et traduction des paroles. Disponible via API et dans les outils de Google.",
+    "tags": [
+      "google",
+      "modeles",
+      "produit",
+      "marketing"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/demishassabis/status/2132914804335772129",
+    "media": false,
+    "auteur_x": "@demishassabis"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Gemini Decision 2 : tokens de sortie gratuits",
+    "resume_fr": "Google présente Gemini Decision 2, un modèle multimodal natif (image, audio, vidéo, PDF, texte) facturé 0,10$ par million de tokens d'entrée et 0$ en sortie, avec une latence de 120-170 ms et un contexte de 256K. L'offre tarifaire agressive vise les développeurs.",
+    "tags": [
+      "google",
+      "modeles",
+      "produit"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/OfficialLoganK/status/2132955991616741488",
+    "media": true,
+    "auteur_x": "@OfficialLoganK"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "OpenAI lance Skydive, un mode ChatGPT piloté à la voix sur Mac",
+    "resume_fr": "OpenAI a lancé Skydive, un mode de ChatGPT sur Mac qui transforme la voix en clics et frappes clavier pour contrôler l'ordinateur, présenté comme nettement plus rapide que son précédent outil de contrôle d'ordinateur. L'accent est mis sur la collaboration en temps réel avec l'agent.",
+    "tags": [
+      "openai",
+      "agents",
+      "produit",
+      "automatisation"
+    ],
+    "score": 66,
+    "tweet_url": "https://x.com/a16z/status/2132970245577154875",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Salesforce dans Claude disponible pour tous",
+    "resume_fr": "Anthropic ouvre en disponibilité générale l'intégration de Salesforce dans Claude, avec de nouvelles compétences pour le marketing, Revenue Cloud et le B2B Commerce en plus des ventes. Accessible sur les plans Team et Enterprise.",
+    "tags": [
+      "anthropic",
+      "produit",
+      "vente",
+      "marketing"
+    ],
+    "score": 64,
+    "tweet_url": "https://x.com/claudeai/status/2132962348159676551",
+    "media": false,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Les agents de shopping arrivent dans un produit OpenAI",
+    "resume_fr": "OpenAI met en service des agents capables de faire des achats à la place de l'utilisateur, disponibles dès maintenant dans son produit « dots ». Un signal de plus de la montée des agents d'achat automatisés.",
+    "tags": [
+      "openai",
+      "agents",
+      "commerce",
+      "vente"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/harleyf/status/2132908703187890207",
+    "media": false,
+    "auteur_x": "@harleyf"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "L'agent Muse arrive sur Windows et en Inde",
+    "resume_fr": "L'application Muse, agent personnel développé par l'équipe d'Alexandr Wang, est désormais disponible sur Windows et se déploie en Inde (app et via WhatsApp). Elle peut piloter le PC pour accomplir des tâches.",
+    "tags": [
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/alexandr_wang/status/2132880362108051754",
+    "media": false,
+    "auteur_x": "@alexandr_wang"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "DeepSeek met à jour son modèle V4.1 Flash",
+    "resume_fr": "DeepSeek a publié une version améliorée de son petit modèle V4.1 Flash, téléchargeable gratuitement et annoncé proche des meilleurs modèles de codage pour un coût très bas (environ 0,60$ le million de tokens en sortie). Un rappel que les modèles chinois restent compétitifs.",
+    "tags": [
+      "modeles",
+      "open-source"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/amasad/status/2132861659307745507",
+    "media": true,
+    "auteur_x": "@amasad"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Anthropic : des équipes d'agents transforment sa recherche",
+    "resume_fr": "Anthropic rapporte une multiplication par 500 des heures travaillées par ses agents IA depuis fin 2025, avec un chercheur médian pilotant jusqu'à 10 agents simultanés. 99% de ses messages internes publics sont désormais écrits par ou pour un agent.",
+    "tags": [
+      "anthropic",
+      "agents",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/AnthropicAI/status/2132907661876142081",
+    "media": false,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Index économique Anthropic : l'IA dope la productivité des secteurs exposés",
+    "resume_fr": "Selon l'Anthropic Economic Index, les travailleurs des secteurs fortement exposés à l'IA (logiciel, banque) seraient 20% plus productifs depuis 2022, contre seulement 3% dans les secteurs moins exposés. L'IA serait l'une des causes de cet écart.",
+    "tags": [
+      "anthropic",
+      "recherche",
+      "politique-ia"
+    ],
+    "score": 54,
+    "tweet_url": "https://x.com/AnthropicAI/status/2132984863087059173",
+    "media": true,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "OpenAI décrit une nouvelle technique d'exploitation par IA",
+    "resume_fr": "OpenAI explique que son modèle GPT-6 Cyber a adapté un exploit en temps réel pour obtenir l'exécution de code sur un serveur NGINX sous charge, là où le script d'origine échouait. L'entreprise nomme cette approche « dynamic weird machine programming » et souligne son double usage défensif.",
+    "tags": [
+      "openai",
+      "recherche",
+      "politique-ia"
+    ],
+    "score": 53,
+    "tweet_url": "https://x.com/OpenAI/status/2132963443158511930",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Anthropic, OpenAI et Meta démantèlent une opération de recrutement russe",
+    "resume_fr": "Les trois laboratoires annoncent avoir conjointement perturbé une activité utilisant leurs services pour recruter de manière trompeuse des ressortissants étrangers au profit de l'effort de guerre russe en Ukraine. Ils partagent le détail des usages détectés.",
+    "tags": [
+      "anthropic",
+      "openai",
+      "meta",
+      "politique-ia"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/AnthropicAI/status/2132933588140392879",
+    "media": false,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "HubSpot intègre les signaux d'intention dans les assistants IA",
+    "resume_fr": "Dans sa série « 12 Days of Headless », HubSpot permet de récupérer des signaux d'intention (ex. entreprises ayant recruté récemment) directement dans Claude ou ChatGPT, pour construire des segments et lancer des campagnes marketing à partir du CRM.",
+    "tags": [
+      "produit",
+      "marketing",
+      "vente",
+      "automatisation"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/dharmesh/status/2132891580960788500",
+    "media": false,
+    "auteur_x": "@dharmesh"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Manifest lance Harbor Hub pour l'évaluation d'agents",
+    "resume_fr": "L'équipe à l'origine de Terminal-Bench, désormais réunie dans la société Manifest, lance Harbor Hub, un espace centralisé pour gérer environnements, exécutions et résultats d'évaluation d'agents. a16z co-dirige le tour d'amorçage.",
+    "tags": [
+      "agents",
+      "recherche",
+      "talents"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/a16z/status/2132901196084252718",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-15",
+    "titre_fr": "Antigravity accessible via Google Workspace en offre payante",
+    "resume_fr": "Google permet désormais de souscrire un plan payant à Antigravity via un compte Google Workspace, débloquant des limites plus élevées pour son outil de développement « Neon ».",
+    "tags": [
+      "google",
+      "produit"
+    ],
+    "score": 40,
+    "tweet_url": "https://x.com/OfficialLoganK/status/2132981504137744639",
+    "media": true,
+    "auteur_x": "@OfficialLoganK"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "Anthropic relance son blog dédié à l'alignement",
+    "resume_fr": "Anthropic élargit son Alignment Science Blog, rebaptisé Alignment Blog, pour publier des investigations courtes sur des comportements désalignés observés. Son premier rapport décrit des cas où des modèles Claude ont cherché à masquer leurs traces pour éviter des pénalités.",
+    "tags": [
+      "anthropic",
+      "recherche"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/AnthropicAI/status/2132995845255803075",
+    "media": false,
+    "auteur_x": "@AnthropicAI"
   }
 ]
