@@ -22653,5 +22653,122 @@
     "tweet_url": "https://x.com/AnthropicAI/status/2132995845255803075",
     "media": false,
     "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "Meta lance Muse Video 2 et Muse Image 2",
+    "resume_fr": "Meta présente ses modèles de génération multimédia les plus avancés : Muse Video 2 (génération multi-plans, extension de vidéo, montage en langage naturel avec audio synchronisé) et Muse Image 2 (réalisme texte-image, édition et préservation de l'identité). Déploiement en cours via l'API Meta, l'app Muse et les apps du groupe.",
+    "tags": [
+      "meta",
+      "modeles",
+      "produit",
+      "marketing",
+      "commerce"
+    ],
+    "score": 78,
+    "tweet_url": "https://x.com/AIatMeta/status/2133323393197887676",
+    "media": true,
+    "auteur_x": "@AIatMeta"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "Google dévoile Gemini Live 1 et Gemini Live Duplex 1",
+    "resume_fr": "Google annonce deux nouveaux modèles vocaux temps réel. Gemini Live 1 cible les agents vocaux de production (70 langues, voix plus naturelles, 88% sur Tau-Bench Voice) et Gemini Live Duplex 1 peut voir, écouter et parler simultanément, avec interruptions naturelles et partage d'écran ou caméra.",
+    "tags": [
+      "google",
+      "modeles",
+      "agents",
+      "produit",
+      "service-client"
+    ],
+    "score": 74,
+    "tweet_url": "https://x.com/sundarpichai/status/2133291624889458987",
+    "media": true,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "Google présente Gemini Titanium, modèle dédié à la cybersécurité",
+    "resume_fr": "Google lance Gemini Titanium, son modèle frontière spécialisé en cyberdéfense : détection de vulnérabilités, correctifs, tests d'intrusion et rétro-ingénierie de malwares. Il est réservé à des partenaires approuvés via le programme Fairwind Beacon.",
+    "tags": [
+      "google",
+      "modeles",
+      "recherche"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/sundarpichai/status/2133230996388827377",
+    "media": true,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "Perplexity publie Hydra 1 Flash, modèle de recherche open-weight",
+    "resume_fr": "Perplexity ouvre les poids d'Hydra 1 Flash, entraîné via du RL multi-agents asynchrone. Il se classe 1er parmi les modèles open-weight sur un benchmark de recherche juridique sans entraînement spécifique au droit, et égale Claude Opus 5.5 sur WANDR à moins d'un cinquième du coût.",
+    "tags": [
+      "modeles",
+      "open-source",
+      "recherche"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/AravSrinivas/status/2133260772281352227",
+    "media": true,
+    "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "Perplexity sort Guardian 1 Decider pour la détection de sécurité",
+    "resume_fr": "Perplexity lance Guardian 1 Decider, un modèle de décision qui filtre journaux et sessions d'agents en une seule passe (0,923 AUPRC sur son benchmark SecDetect) à 0,02 $ par million de tokens. Disponible sur OpenRouter.",
+    "tags": [
+      "modeles",
+      "produit",
+      "recherche"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/perplexity_ai/status/2133285745096085539",
+    "media": true,
+    "auteur_x": "@perplexity_ai"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "Claude for Outlook désormais disponible pour tous les abonnés payants",
+    "resume_fr": "Anthropic rend Claude for Outlook généralement disponible, rejoignant Claude pour Excel, PowerPoint et Word. De nouvelles fonctions de relecture/révision arrivent dans Word et la création de présentations s'accélère dans PowerPoint.",
+    "tags": [
+      "anthropic",
+      "produit",
+      "automatisation"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/claudeai/status/2133249367868092649",
+    "media": true,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "Replit intègre l'équipe de Cline",
+    "resume_fr": "Replit accueille l'équipe de Cline, un des pionniers open source des agents de codage. L'objectif affiché : réunir développeurs professionnels et usages entreprise dans un même espace de travail.",
+    "tags": [
+      "produit",
+      "agents",
+      "talents"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/amasad/status/2133238550019653859",
+    "media": false,
+    "auteur_x": "@amasad"
+  },
+  {
+    "date": "2026-12-16",
+    "titre_fr": "HubSpot lance Agent Grader pour mesurer sa visibilité auprès des agents IA",
+    "resume_fr": "HubSpot propose un outil gratuit, Agent Grader, qui évalue à quel point une entreprise est trouvable, compréhensible et « achetable » par des agents IA. Il analyse le site, tente d'identifier les prix, dialogue avec l'agent et donne un score sur 100 assorti de recommandations.",
+    "tags": [
+      "produit",
+      "marketing",
+      "vente",
+      "saas"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/dharmesh/status/2133241687421898803",
+    "media": false,
+    "auteur_x": "@dharmesh"
   }
 ]
