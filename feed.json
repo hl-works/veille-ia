@@ -22770,5 +22770,160 @@
     "tweet_url": "https://x.com/dharmesh/status/2133241687421898803",
     "media": false,
     "auteur_x": "@dharmesh"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Mistral lance ses modèles ouverts Mistral 5 Nano et Flash",
+    "resume_fr": "Mistral publie deux nouveaux modèles open-weights, baptisés NemoChonk Nano (95B/7B actifs) et Flash (422B/24B actifs), développés avec NVIDIA. Mistral les présente comme les meilleurs modèles ouverts dans leur catégorie de taille, avec un très bon rapport intelligence/coût.",
+    "tags": [
+      "mistral",
+      "open-source",
+      "modeles"
+    ],
+    "score": 74,
+    "tweet_url": "https://x.com/MistralAI/status/2133629913743663493",
+    "media": true,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Thinky Machines dévoile Inkling Interaction",
+    "resume_fr": "La start-up de Mira Murati et Soumith Chintala lance Inkling Interaction, un modèle d'interaction qui perçoit son environnement en continu, communique avec parcimonie et agit quand c'est nécessaire. Disponible aux États-Unis.",
+    "tags": [
+      "modeles",
+      "produit",
+      "agents"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/thinkymachines/status/2133649998873292857",
+    "media": true,
+    "auteur_x": "@thinkymachines"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Meta sort Muse Video 2 pour la vidéo générative",
+    "resume_fr": "Meta lance Muse Video 2, un modèle texte-vers-vidéo réputé très réaliste, notamment pour les formats publicitaires de type UGC. Plusieurs observateurs soulignent son intégration prévue dans les outils publicitaires de Meta, utile pour produire des pubs à faible coût.",
+    "tags": [
+      "meta",
+      "modeles",
+      "produit",
+      "marketing",
+      "pub"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/venturetwins/status/2133637348395266115",
+    "media": true,
+    "auteur_x": "@venturetwins"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Meta ouvre Muse Realtime Voice aux développeurs",
+    "resume_fr": "Meta rend disponible via son API son système voix-à-voix Muse Realtime Voice, qui combine une voix conversationnelle et un backend de raisonnement capable de déléguer des tâches à des agents. Meta met en avant de bonnes performances sur les tâches vocales agentiques à coût réduit.",
+    "tags": [
+      "meta",
+      "produit",
+      "agents",
+      "service-client"
+    ],
+    "score": 60,
+    "tweet_url": "https://x.com/AIatMeta/status/2133626130967965841",
+    "media": true,
+    "auteur_x": "@AIatMeta"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Perplexity devient un agent de codage",
+    "resume_fr": "Perplexity lance Perplexity for Engineering, un agent de codage fonctionnant sur les environnements locaux, les machines distantes et le cloud, orchestrant plusieurs modèles depuis un même espace de travail. L'entreprise affirme que 80% de ses PR internes passent désormais par cet outil.",
+    "tags": [
+      "produit",
+      "agents"
+    ],
+    "score": 57,
+    "tweet_url": "https://x.com/perplexity_ai/status/2133618005741645871",
+    "media": true,
+    "auteur_x": "@perplexity_ai"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Anthropic lance Claude Conjectures et 100 M$ de bourses",
+    "resume_fr": "Anthropic publie les premières centaines de « Claude Conjectures », des hypothèses de recherche en biologie moléculaire générées avec l'aide de Claude, parmi des dizaines de milliers de pistes. L'entreprise propose jusqu'à 100 millions de dollars en bourses et crédits pour que des scientifiques les testent.",
+    "tags": [
+      "anthropic",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/AnthropicAI/status/2133613460378243115",
+    "media": true,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "LlamaIndex présente OCRia-1.7 pour l'extraction de documents",
+    "resume_fr": "LlamaIndex lance OCRia-1.7, une famille de modèles d'OCR plus performants sur le multilingue, les tableaux complexes, les graphiques et l'écriture manuscrite. Le plus petit modèle égale ou dépasse des solutions concurrentes à moins de 30% du coût.",
+    "tags": [
+      "modeles",
+      "produit",
+      "automatisation"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/jerryjliu0/status/2133608518594990235",
+    "media": true,
+    "auteur_x": "@jerryjliu0"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "HubSpot permet de créer des pubs ChatGPT directement dans ChatGPT",
+    "resume_fr": "Dans le cadre de sa série « 12 Days of Headless », HubSpot annonce la possibilité de créer des publicités ChatGPT et des ressources associées (landing page, ebook) depuis ChatGPT, avec un suivi des performances des comptes publicitaires via le connecteur MCP.",
+    "tags": [
+      "produit",
+      "marketing",
+      "pub"
+    ],
+    "score": 54,
+    "tweet_url": "https://x.com/dharmesh/status/2133614477136351719",
+    "media": false,
+    "auteur_x": "@dharmesh"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Claude ajoute la dictée vocale « quick write »",
+    "resume_fr": "Anthropic déploie une fonction de dictée dans l'application de bureau Claude : on maintient un raccourci pour parler dans presque n'importe quelle application, ou demander à Claude de rédiger une réponse. En bêta sur les offres gratuite et payantes.",
+    "tags": [
+      "anthropic",
+      "produit"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/claudeai/status/2133624240683589660",
+    "media": true,
+    "auteur_x": "@claudeai"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Google publie EmbeddingGemma for Biomedicine",
+    "resume_fr": "Google DeepMind sort un modèle d'embedding ouvert et léger, basé sur Gemma 4, qui unifie images médicales, texte clinique et données cellulaires pour la recherche et la classification. Des versions compactes tournent hors ligne, les données sensibles restant dans le réseau sécurisé.",
+    "tags": [
+      "google",
+      "open-source",
+      "modeles",
+      "recherche"
+    ],
+    "score": 44,
+    "tweet_url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+    "media": true,
+    "auteur_x": "@GoogleDeepMind"
+  },
+  {
+    "date": "2026-12-17",
+    "titre_fr": "Replit propose un balayage de sécurité automatisé",
+    "resume_fr": "Replit met en avant un flux « scan de sécurité + vérification + correction » qui s'exécute sur votre base de code, propulsé par le modèle cyber Daybreak d'OpenAI. Présenté comme un moyen de sécuriser son code avant les congés.",
+    "tags": [
+      "produit",
+      "automatisation",
+      "openai"
+    ],
+    "score": 42,
+    "tweet_url": "https://x.com/amasad/status/2133615533434294637",
+    "media": false,
+    "auteur_x": "@amasad"
   }
 ]
