@@ -22925,5 +22925,198 @@
     "tweet_url": "https://x.com/amasad/status/2133615533434294637",
     "media": false,
     "auteur_x": "@amasad"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Google lance Gemini Helium",
+    "resume_fr": "Google déploie Gemini Helium, un modèle axé rapidité et efficacité pour les tâches à fort volume, les sous-agents parallèles et le codage. Au même prix que Gemini Hydrogen, il offrirait plus d'intelligence, une latence réduite et des réponses jusqu'à 2x plus rapides en codage. Disponible via l'API, AI Studio, l'app Gemini et Antigravity.",
+    "tags": [
+      "google",
+      "modeles",
+      "produit",
+      "agents"
+    ],
+    "score": 82,
+    "tweet_url": "https://x.com/sundarpichai/status/2133963942745776573",
+    "media": true,
+    "auteur_x": "@sundarpichai"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Meta publie Muse Glimmer 1.5 en open-weights",
+    "resume_fr": "Meta sort Muse Glimmer 1.5, un modèle 30B à poids ouverts sous licence Apache 2.0, orienté codage et agents. Il peut tourner localement sur un Mac compatible ou un PC avec un seul GPU grand public, avec des performances jusque-là réservées à des modèles bien plus gros.",
+    "tags": [
+      "meta",
+      "modeles",
+      "open-source"
+    ],
+    "score": 74,
+    "tweet_url": "https://x.com/AIatMeta/status/2134035004175028414",
+    "media": true,
+    "auteur_x": "@AIatMeta"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "OpenAI dévoile GPT-Live-1.2",
+    "resume_fr": "OpenAI présente un modèle vocal capable d'écouter, parler et voir en même temps : vidéo en direct, partage d'écran, meilleur raisonnement et 15 nouvelles voix dans ChatGPT, avec des accents plus naturels.",
+    "tags": [
+      "openai",
+      "modeles",
+      "produit"
+    ],
+    "score": 68,
+    "tweet_url": "https://x.com/OpenAI/status/2133960979360985268",
+    "media": true,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Perplexity lance 12 agents d'ingénierie",
+    "resume_fr": "Perplexity propose 12 \"Teammates\" d'ingénierie, des agents spécialisés tournant dans un sandbox cloud connecté à GitHub, Linear, Datadog ou Sentry. Ils peuvent relire des PR, corriger des builds, trier les alertes de production ou surveiller les coûts cloud en tâche de fond.",
+    "tags": [
+      "produit",
+      "agents",
+      "automatisation"
+    ],
+    "score": 62,
+    "tweet_url": "https://x.com/AravSrinivas/status/2134056646284366129",
+    "media": false,
+    "auteur_x": "@AravSrinivas"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Mistral présente Mistral 5",
+    "resume_fr": "Mistral a introduit sa nouvelle génération de modèles baptisée Mistral 5, surnommée en interne \"NemoChonks\", et met en avant les premiers retours de sa communauté.",
+    "tags": [
+      "mistral",
+      "modeles"
+    ],
+    "score": 58,
+    "tweet_url": "https://x.com/MistralAI/status/2134000429050495338",
+    "media": false,
+    "auteur_x": "@MistralAI"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "OpenAI optimise un kernel sur puce Etched",
+    "resume_fr": "OpenAI indique que ses modèles ont écrit depuis zéro un kernel MLA pour Kimi-K3 et l'ont optimisé à 97% de son plafond de performance en 28 heures, sur l'architecture de puce custom d'Etched, hors de leurs données d'entraînement. Un signal du rôle de l'IA pour accélérer le développement hardware.",
+    "tags": [
+      "openai",
+      "hardware",
+      "recherche"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/OpenAI/status/2134053666172940345",
+    "media": false,
+    "auteur_x": "@OpenAI"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Thinking Machines publie TinkerBench",
+    "resume_fr": "Thinking Machines sort TinkerBench, un benchmark mesurant la capacité des agents à fine-tuner des modèles. Les meilleurs agents amélioreraient un modèle de 28%, le modèle affiné tournant à environ 1% du coût d'inférence d'un modèle de pointe.",
+    "tags": [
+      "recherche",
+      "agents"
+    ],
+    "score": 50,
+    "tweet_url": "https://x.com/thinkymachines/status/2134054258844795086",
+    "media": false,
+    "auteur_x": "@thinkymachines"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Google dévoile Gemini Titanium pour la cybersécurité",
+    "resume_fr": "Google présente plusieurs modèles, dont Gemini Titanium, son modèle dédié aux tâches de cybersécurité défensive et aux usages à double tranchant, distribué uniquement à des groupes validés comme des gouvernements alliés. Au programme aussi : Gemini Decision 2, Gemini Live/Live Duplex 1 et le modèle musical Lyria 4.",
+    "tags": [
+      "google",
+      "modeles",
+      "politique-ia"
+    ],
+    "score": 52,
+    "tweet_url": "https://x.com/GoogleAI/status/2134004771342168358",
+    "media": false,
+    "auteur_x": "@GoogleAI"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Anthropic met à jour FlashProve",
+    "resume_fr": "Anthropic améliore FlashProve, son prototype d'inférence prouvable qui permet de vérifier qu'un fournisseur fait bien tourner le modèle annoncé. La nouvelle version serait jusqu'à 30x plus efficace, peut prouver l'application de garde-fous et garder l'architecture du modèle privée.",
+    "tags": [
+      "anthropic",
+      "recherche"
+    ],
+    "score": 45,
+    "tweet_url": "https://x.com/AnthropicAI/status/2133985631860846733",
+    "media": false,
+    "auteur_x": "@AnthropicAI"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "SuperSonic, un modèle de fondation humanoïde open-source",
+    "resume_fr": "Jim Fan présente SuperSonic, un modèle de fondation unique pour robots humanoïdes censé fonctionner en zero-shot \"out of the box\". L'équipe promet d'ouvrir l'ensemble du projet, avec des recettes pour relier raisonnement de haut niveau et contrôle corporel haute fréquence.",
+    "tags": [
+      "recherche",
+      "open-source",
+      "hardware"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/DrJimFan/status/2134010475092566277",
+    "media": false,
+    "auteur_x": "@DrJimFan"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Dépense IA des ménages US en forte hausse",
+    "resume_fr": "Selon a16z, seulement 6% des foyers américains paient pour de l'IA, mais la dépense moyenne grimpe à 178 $ par mois pour 100 foyers, contre 67 $ en janvier. Un indicateur de l'adoption progressive mais réelle de l'IA grand public.",
+    "tags": [
+      "recherche"
+    ],
+    "score": 47,
+    "tweet_url": "https://x.com/a16z/status/2133993223169380440",
+    "media": true,
+    "auteur_x": "@a16z"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "HubSpot : séquences de vente pilotées depuis Claude",
+    "resume_fr": "HubSpot clôt ses \"12 jours du headless\" avec une intégration permettant de gérer des séquences de vente directement depuis Claude via le connecteur MCP : vérifier ou créer une séquence, inscrire des contacts et faire rédiger les emails par l'IA.",
+    "tags": [
+      "produit",
+      "automatisation",
+      "vente",
+      "service-client"
+    ],
+    "score": 48,
+    "tweet_url": "https://x.com/dharmesh/status/2133998693686853711",
+    "media": false,
+    "auteur_x": "@dharmesh"
+  },
+  {
+    "date": "2026-12-18",
+    "titre_fr": "Pression réglementaire sur les labos et les puces IA",
+    "resume_fr": "Plusieurs mouvements de politique IA : quatre États américains poursuivent OpenAI, Anthropic, Google, Meta, SpaceX et des labos chinois pour geler les travaux jugés \"à haut risque\". Par ailleurs, le secrétaire au Commerce évoque une règle obligeant Nvidia à désactiver à distance toute puce restreinte retrouvée en Chine.",
+    "tags": [
+      "politique-ia",
+      "hardware"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/rowancheung/status/2133963505602855414",
+    "media": false,
+    "auteur_x": "@rowancheung"
+  },
+  {
+    "date": "2026-12-19",
+    "titre_fr": "Concurrence sur la vidéo IA : Seedance 2.6 vs Muse Video 2",
+    "resume_fr": "La génération vidéo par IA s'intensifie : Seedance 2.6 et Muse Video 2 de Meta sont comparés en reference-to-video. Muse se montre nettement plus rapide (moins d'une minute contre 3,5) et bien moins cher (0,60 $ contre 7,34 $) sur un même test.",
+    "tags": [
+      "meta",
+      "modeles",
+      "produit",
+      "marketing"
+    ],
+    "score": 55,
+    "tweet_url": "https://x.com/venturetwins/status/2134086498085712363",
+    "media": true,
+    "auteur_x": "@venturetwins"
   }
 ]
