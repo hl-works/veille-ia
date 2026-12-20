@@ -1,0 +1,15 @@
+{
+  "id": "semaine-2026-W51",
+  "date": "2026-12-20",
+  "period": "du 14 au 20 décembre",
+  "days": 7,
+  "seconds": 841,
+  "public": false,
+  "telegram_sent": true,
+  "telegram_receipt": {
+    "message_id": 19,
+    "thumbnail_width": 320,
+    "thumbnail_height": 320,
+    "podcast_links_confirmed": false
+  }
+}
