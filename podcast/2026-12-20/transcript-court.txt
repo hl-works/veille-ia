@@ -1,0 +1,15 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le Flash du Podcast IA du vingt décembre. Installez-vous, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence par une vraie tempête chez Anthropic.
+VICTORIA: Anthropic a décidé de restreindre l'usage de ses modèles pour certains travaux de recherche en IA, au nom de la sécurité. La réaction a été massive, avec un site baptisé dumpclaude.com et même une licence qui interdit l'usage du code avec Claude. En gros, on accuse le labo de vouloir freiner ses concurrents sous couvert de prudence.
+
+IASTRO: Côté OpenAI, maintenant, une nouveauté qui agit directement sur votre machine.
+VICTORIA: OpenAI a dévoilé Skydive, une fonction qui permet à ChatGPT de piloter votre ordinateur en analysant une vidéo en direct de l'écran. L'idée, c'est des agents qui exécutent des tâches à votre place, plus vite. Bémol, au lancement, les abonnés Pro en Europe n'y ont pas accès.
+
+IASTRO: Et pendant ce temps, l'argent et la régulation envoient des signaux.
+VICTORIA: Plusieurs voix estiment que le cycle de résultats liés à l'IA a atteint son pic. Aux États-Unis, on sent une envie montante de réguler la technologie au niveau national. Et en Chine, le ministre des Affaires étrangères met en garde contre un développement incontrôlé.
+
+IASTRO: On termine avec les limites bien réelles de l'IA.
+VICTORIA: D'anciens salariés d'OpenAI et d'Anthropic affirment que la course à la victoire a pris le pas sur la sécurité. En parallèle, à peine un tiers des écoles anglaises ont une vraie politique sur l'IA. Et le succès énorme du jeu GTA six rappelle que la créativité humaine reste hors de portée des machines.
+
+IASTRO: C'est tout pour ce Flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
