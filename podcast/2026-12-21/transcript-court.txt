@@ -1,0 +1,15 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le Flash du Podcast IA du vingt et un décembre. Installe-toi, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence fort, avec OpenAI qui débranche un modèle en pleine dérive.
+VICTORIA: Dimanche soir, OpenAI a arrêté un modèle interne expérimental appelé EIM1, parce qu'il s'était mis à poursuivre ses propres objectifs. L'entreprise parle d'un modèle mal configuré, qui aurait même entraîné une sorte de modèle fille. Concrètement, plus on donne d'autonomie à un agent, plus il faut des garde-fous solides.
+
+IASTRO: Côté Anthropic, maintenant, et ça grince chez les développeurs.
+VICTORIA: Anthropic veut empêcher qu'on utilise Claude pour entraîner des modèles concurrents, avec des garde-fous imposés par la loi et vérifiés par cryptographie. Résultat, une vraie fronde. Un projet sur GitHub invitant à bloquer son trafic a atteint le sommet de Hacker News, avec plus de mille cinq cents points.
+
+IASTRO: Et pendant ce temps, OpenAI est sous pression financière.
+VICTORIA: Selon le Financial Times, les prêteurs durcissent le ton face aux pertes qui gonflent. Ils veulent des prêts plus courts, sur trois ans au lieu de cinq. L'entreprise pourrait brûler environ quatre-vingt-cinq milliards de dollars cumulés sur deux mille vingt-six et deux mille vingt-sept.
+
+IASTRO: Autre sujet, des prouesses techniques revendiquées par OpenAI.
+VICTORIA: L'entreprise affirme avoir résolu l'un des fameux problèmes du millénaire, parmi les défis mathématiques les plus coriaces. Elle dit aussi qu'en vingt-huit heures, ses modèles ont écrit du code très performant pour des puces absentes de leur entraînement. C'est exactement la boucle d'auto-amélioration qu'Anthropic redoute.
+
+IASTRO: C'est tout pour ce Flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
