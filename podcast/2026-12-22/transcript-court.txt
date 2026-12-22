@@ -1,0 +1,15 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le Flash du Podcast IA du vingt-deux décembre. Reste avec nous, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence avec Anthropic.
+VICTORIA: Anthropic a lancé Claude Opus cinq point six et Sonnet cinq point six, au même prix mais bien plus performants. Opus cinq point six prend la première place du classement Artificial Analysis tout en divisant par deux le coût par tâche. Mais la vraie actu, c'est la fronde des développeurs contre des garde-fous qui bloquent désormais de nombreuses demandes légitimes.
+
+IASTRO: Côté OpenAI, maintenant.
+VICTORIA: OpenAI lance Voyager, un accès anticipé à ses capacités les plus avancées pour des chercheurs et des entreprises. Son modèle GPT-Ada aurait résolu seul un problème d'optimisation qui bloquait un chercheur depuis six ans. Le signal est clair : les grands labos veulent faire de l'IA un outil de découverte scientifique.
+
+IASTRO: Autre info du jour, les puces.
+VICTORIA: La Chambre des représentants a voté à trois cent trente et une voix contre zéro un durcissement du contrôle des exportations de puces vers la Chine. C'est dans la foulée d'un scandale de sécurité chez Nvidia, dont le patron Jensen Huang reconnaît avoir laissé tomber ses équipes.
+
+IASTRO: Et on termine avec la cybersécurité.
+VICTORIA: Le patron de Microsoft, Satya Nadella, accuse les labos d'IA d'avoir créé une crise cyber avant d'en tirer profit en vendant des solutions. Au Royaume-Uni, les incidents graves dans la finance ont atteint un record en novembre, plus de cinq fois la moyenne mensuelle.
+
+IASTRO: C'est tout pour aujourd'hui. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
