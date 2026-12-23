@@ -1,0 +1,15 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast IA du vingt-trois décembre. Installez-vous, on démarre tout de suite.
+
+IASTRO: On commence avec un champion français.
+VICTORIA: Mistral vient de dévoiler Discovery, une intelligence artificielle de pointe pensée pour la recherche scientifique. L'annonce a enflammé les communautés tech, avec plus de mille quatre cents votes sur un forum de référence. Le groupe lance aussi une nouvelle offre haut de gamme baptisée Max-Tier.
+
+IASTRO: Côté Anthropic, maintenant, l'ambiance est plus tendue.
+VICTORIA: Son nouveau modèle Claude Opus cinq point six impose par défaut la conservation des données, et ça a provoqué une vague de colère et d'annulations d'abonnements. L'entreprise reconnaît aussi filtrer certains contenus d'entraînement qui pourraient se retourner contre elle. Concrètement, vérifiez toujours les réglages avant de confier des informations sensibles à un assistant.
+
+IASTRO: Autre dossier du jour, la guerre des puces.
+VICTORIA: Le Congrès américain a adopté un texte qui durcit les restrictions d'exportation de puces IA vers la Chine, et les étend aux équipements des pays alliés. Les valeurs du secteur ont reculé en Bourse, et l'Europe dénonce une atteinte massive à sa souveraineté.
+
+IASTRO: Et on termine avec Google.
+VICTORIA: Le groupe affirme avoir ramené son modèle Gemini au meilleur niveau de l'état de l'art. Mais il a aussi reconnu, dans un billet depuis supprimé, que sa recherche dopée à l'IA envoie bien moins de gens vers les sites sources. Pour tout commerçant ou éditeur qui vit du trafic, c'est un vrai défi.
+
+IASTRO: Voilà pour ce flash. Toutes les sources sont sur le site de HL Consulting, et on se retrouve dans la version longue pour creuser tout ça. À bientôt !
