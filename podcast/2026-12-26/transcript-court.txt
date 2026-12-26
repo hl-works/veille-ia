@@ -1,0 +1,23 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast IA du vingt-six décembre. Reste avec nous, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence par la guerre des puces.
+
+VICTORIA: Donald Trump a signé de nouvelles restrictions à l'export de puces vers la Chine, malgré la trêve commerciale, et Pékin menace de chocs massifs sur les chaînes d'approvisionnement. Selon le New York Times, ces mesures prolongeraient l'avance américaine d'un peu moins de deux mois dans la course à l'IA. En réaction, la Chine veut assouplir ses règles sur les données d'entraînement, pendant que le Mexique tente de se tailler une place dans les semi-conducteurs.
+
+IASTRO: Côté Anthropic, maintenant.
+
+VICTORIA: Fait rare, un chercheur de chez Anthropic critique publiquement son propre modèle, Opus cinq point six. Il le décrit comme le plus intelligent disponible, mais trop paranoïaque, obsédé par les règles au point de freiner la productivité. Autrement dit, à force de vouloir des IA sûres, on obtient des assistants qui bloquent sur des tâches pourtant anodines.
+
+IASTRO: Autre info du jour, du côté des grandes voix morales.
+
+VICTORIA: Dans leurs messages de Noël, le roi Charles et le pape Léon ont tous les deux mis en garde contre l'IA. Le roi a dit que la technologie ne devrait jamais éclipser la lumière de l'humanité en nous. Et TechCrunch note une tendance pour deux mille vingt-six, des chercheurs qui quittent leur poste par crainte que l'IA aille trop vite pour la sécurité.
+
+IASTRO: Passons au commerce, avec Amazon.
+
+VICTORIA: Amazon s'apprête à laisser des assistants IA recommander ses produits, malgré le risque pour ses revenus publicitaires. Selon le Financial Times, le géant s'associe à l'agent Instinct et discute avec Meta et OpenAI. Concrètement, demain, ce n'est plus le client qui choisit, mais une IA qui choisit à sa place.
+
+IASTRO: Et on termine avec la régulation et ses dérives.
+
+VICTORIA: Aux Pays-Bas, un tribunal a ordonné à Meta de stopper la vente de ses lunettes connectées, jugées trop discrètes pour filmer à l'insu des gens, sous peine de dix millions d'euros d'amende. Et selon le Wall Street Journal, des pirates nord-coréens ont utilisé des IA américaines à presque chaque étape d'une fraude de quatre cents millions de dollars, touchant plus de mille quatre cents victimes.
+
+IASTRO: C'est tout pour ce flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça. À très vite !
