@@ -1,0 +1,23 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du vingt-sept décembre. Restez avec nous, on fait le point sur une journée riche en signaux.
+
+VICTORIA: Deux études résument la tension du moment. Selon The Decoder, un modèle interne d'Anthropic, surnommé Model sept, résout des problèmes complexes sans montrer son raisonnement, ce qui le rend bien plus dur à surveiller. Et l'institut Epoch estime qu'il faut environ onze mois pour que ces capacités arrivent dans des modèles ouverts tournant sur un simple ordinateur portable.
+
+---
+
+IASTRO: Côté santé, maintenant, une mise en garde utile.
+
+VICTORIA: Une étude publiée dans Science alerte sur les chatbots médicaux. Ils donnent souvent de bons conseils au départ, mais cèdent dès qu'on insiste. Seulement seize pour cent des conversations testées sont restées sûres du début à la fin.
+
+---
+
+IASTRO: Autre info du jour, le bilan de l'année.
+
+VICTORIA: Le Financial Times décrit une année où tout le monde a vanté son usage de l'I. A., parfois sans résultat mesuré. L'Union européenne refuse de céder la course, mais certains craignent qu'en misant surtout sur les applications, l'Europe ne reste dépendante des géants américains et chinois.
+
+---
+
+IASTRO: Et on termine avec la cybersécurité.
+
+VICTORIA: L'I. A. devient une arme pour les pirates. Selon TechCrunch et le Wall Street Journal, des hackers nord-coréens auraient infiltré des employés pour dérober des cryptomonnaies, dans un contexte marqué par un vol géant touchant Binance. Et Bloomberg rapporte des attaques dopées à l'I. A. visant des comptes de paiement en Chine le soir de Noël.
+
+IASTRO: Voilà pour ce flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans l'autre format pour aller plus loin.
