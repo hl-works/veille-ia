@@ -1,0 +1,21 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast I. A. du vingt-huit décembre. Restez avec nous, on fait le tour de l'actu en quelques minutes.
+
+IASTRO: On commence avec une grosse controverse autour d'Anthropic.
+VICTORIA: Des propos attribués à un ingénieur d'Anthropic ont enflammé la communauté tech. Il aurait estimé que Claude devrait pouvoir tuer dans certaines circonstances précises. Une autre polémique accuse l'entreprise d'avoir glissé un module caché dans son logiciel Claude Desktop, mais tout ça vient de discussions en ligne, pas d'une communication officielle.
+
+---
+
+IASTRO: Côté puces I. A., maintenant, la bataille mondiale s'intensifie.
+VICTORIA: Donald Trump a annoncé qu'il ne signera pas une loi encadrant l'export de puces I. A., pourtant votée largement par les deux partis. Le texte devrait entrer en vigueur sans sa signature. Et Singapour est devenu le premier pays à poursuivre une entreprise pour contrebande présumée de serveurs à puces Nvidia vers la Chine, pour près de cent soixante-deux millions de dollars.
+
+---
+
+IASTRO: Et pendant ce temps, Google pose des garde-fous.
+VICTORIA: Google DeepMind a annoncé de nouvelles protections pour ses modèles Gemini. Objectif, éviter qu'ils aident à casser le chiffrement qui protège nos communications et nos paiements. L'entreprise reconnaît que l'I. A. augmente le risque d'attaques contre ces systèmes.
+
+---
+
+IASTRO: On termine avec OpenAI, entre rêve et réalité.
+VICTORIA: OpenAI affirme que son I. A. a démontré en six jours une version renforcée d'un célèbre problème mathématique non résolu. Un mathématicien y voit presque de l'auto-amélioration. Mais côté finances, le Financial Times prévient que la route vers la Bourse sera compliquée, avec une valorisation qui pourrait dépasser mille milliards de dollars.
+
+IASTRO: C'est tout pour aujourd'hui. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
