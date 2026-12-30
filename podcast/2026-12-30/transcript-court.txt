@@ -1,0 +1,15 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le Flash du Podcast IA du trente décembre. Reste avec nous, ça va vite et c'est costaud aujourd'hui.
+
+IASTRO: On commence avec un gros couac chez Meta.
+VICTORIA: Alexandr Wang, le directeur de l'intelligence artificielle de Meta, a dû s'excuser après la fuite d'un enregistrement révélé par le New York Times. En réunion privée, il aurait traité les humains de stupides et prédit une société où ils ne travailleraient plus. Problème, en public, Meta tient un discours bien plus rassurant.
+
+IASTRO: Côté Google maintenant, et c'est du sérieux.
+VICTORIA: Google a confirmé qu'un pirate a volé le code source de deux de ses modèles Gemini. L'attaquant aurait utilisé l'identifiant d'un employé pour entrer dans un espace de test les vingt-quatre et vingt-cinq décembre. C'est la première fois qu'un grand acteur de l'IA reconnaît publiquement ce genre de vol, et il travaille avec le FBI.
+
+IASTRO: Autre sujet sensible, la confidentialité.
+VICTORIA: Anthropic s'est excusé et promet de supprimer des données récoltées par un module caché de Claude Desktop, qui scannait discrètement certains appareils. En parallèle, Sony est accusé d'entraîner son IA sur les données des comptes PlayStation, sans possibilité de refuser. De quoi rappeler qu'il faut vérifier ses paramètres de confidentialité.
+
+IASTRO: Et on termine avec les chiffres qui donnent le vertige.
+VICTORIA: Selon le Financial Times, cinq géants de la tech devraient investir mille deux cents milliards de dollars dans l'IA en deux mille vingt-sept. Dans le même temps, OpenAI demande à ses équipes de donner la priorité aux revenus, en vue d'une entrée en Bourse prévue au premier semestre.
+
+IASTRO: C'est tout pour ce Flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans le format long pour creuser tout ça.
