@@ -1,0 +1,37 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le débrief du Podcast I. A. du trente et un décembre. Installez-vous, on prend le temps de décortiquer l'actu du jour ensemble.
+
+IASTRO: On commence avec une histoire qui fait beaucoup parler, entre Elon Musk et Anthropic.
+
+VICTORIA: Selon le New York Times, des ingénieurs de SpaceX auraient secrètement utilisé les modèles d'Anthropic pour entraîner Grok. Grok, c'est le chatbot de xAI, la société d'I. A. de Musk. Anthropic s'en serait aperçu, et aurait coupé l'accès. Musk, lui, conteste cette version. Il affirme que le différend est désormais réglé, et que l'accès a été rétabli. D'après Bloomberg, il estime qu'il n'y a pas eu de coupure définitive. Et pourquoi ça fait autant de bruit ? Parce que ça touche à une pratique sensible. Utiliser l'I. A. d'un concurrent pour bâtir la sienne. En gros, les conditions d'utilisation des grands labos interdisent généralement ce genre d'usage. L'affaire a enflammé Hacker News, avec plus de cinq cents votes. Pour une entreprise cliente, c'est un rappel. L'usage de ces outils est encadré par des contrats stricts.
+
+---
+
+IASTRO: Côté sécurité, maintenant, et là ce sont deux alertes qui marquent la fin d'année.
+
+VICTORIA: D'abord le chiffrement. La NSA et des agences américaines confirment que l'I. A. a identifié des failles potentielles dans les mathématiques d'un type de chiffrement très répandu. Concrètement, c'est le chiffrement qui sécurise la navigation web et certaines transactions bitcoin. Les autorités pressent donc de migrer plus vite vers des systèmes plus robustes. Autrement dit, abandonner ces méthodes anciennes pour une cryptographie plus résistante. Et puis il y a Google. Selon le Financial Times, relayé par The Verge, le FBI enquêterait sur un vol de code. Ça touche deux modèles récents de Google, les Gemini quatre. La chercheuse Helen Toner a critiqué la communication de Google, jugée trop vague. Si le cœur des modèles n'a pas été dérobé, Google devrait le dire clairement. Car sinon, ce serait le premier vol connu de ce type chez un grand labo. The Verge le rappelle, deux mille vingt-six aura été une année noire pour la sécurité liée à l'I. A. Pour les PME, le message est simple. Surveiller les mises à jour de sécurité de vos logiciels et de vos prestataires dans les mois à venir.
+
+---
+
+IASTRO: Autre info du jour, du côté d'Alibaba, avec de nouveaux modèles et un virage qui interroge.
+
+VICTORIA: Le chinois Alibaba a publié deux modèles de pointe. Le premier, c'est Qwen Image trois point cinq, pour la génération d'images. Il est classé troisième au niveau mondial. Le second, Qwen Audio quatre, pour la synthèse vocale. Lui, il est classé numéro un. La synthèse vocale, c'est transformer du texte en voix. Mais le vrai point marquant est stratégique. Ces modèles ne sont plus en open source. Autrement dit, leur code n'est plus librement accessible. Et c'est un vrai virage pour Qwen, qui s'était bâti une réputation sur l'ouverture. Ça illustre une tension dans le secteur. D'un côté l'ouverture, qui favorise l'adoption et la confiance. De l'autre, la volonté de protéger des modèles devenus très compétitifs. Pour les entreprises, la génération d'images et la voix de synthèse de qualité professionnelle deviennent accessibles. Mais de plus en plus via des services payants, plutôt que des outils gratuits à installer soi-même.
+
+---
+
+IASTRO: Et puis il y a cette polémique du côté de Meta, avec des propos qui passent mal.
+
+VICTORIA: Alexandr Wang, le directeur de l'I. A. de Meta, a présenté ses excuses. En cause, des propos tenus l'été dernier devant des fondateurs de start-up. Il y qualifiait les humains de stupides, et même d'attardés. Il assurait que l'I. A. serait, je cite, à coup sûr meilleure qu'eux pour monter des entreprises. Face aux critiques, il reconnaît un langage totalement idiot et faux. Le contraste détonne. Parce que le discours officiel de Meta promet au contraire une I. A. qui donne du pouvoir aux individus et aux entreprises. Et ça alimente un débat de fond. Le regard que portent certains dirigeants de l'I. A. sur le rôle de l'humain.
+
+---
+
+IASTRO: Côté Bourse, maintenant, l'ambiance a nettement changé.
+
+VICTORIA: Le Financial Times décrit une année difficile pour les fonds spéculatifs. Les hedge funds seraient meurtris et épuisés. Ils se dirigent vers leur pire exercice depuis la chute des valeurs tech de deux mille vingt-deux. Et pourquoi ? Parce que le pari sur l'I. A. se dégonfle. Les vendeurs à découvert reviennent en force. Ce sont ceux qui parient sur la baisse des cours. The Verge pointe aussi le cas des neoclouds. Ce sont des entreprises qui achètent des puces Nvidia, pour louer de la puissance de calcul aux développeurs d'I. A. Elles avaient été largement soutenues par Nvidia à leurs débuts. Mais elles pourraient se retrouver dans l'embarras en deux mille vingt-sept, si le fabricant réduit son appui. Le Monde décrit en parallèle une ruée chinoise sur les centres de données. Et une start-up italienne qui veut bâtir une gigafactory d'I. A. en Italie. Ce que ça change pour vous ? Le secteur reste en forte croissance d'usage. Mais les marchés commencent à distinguer les promesses de la rentabilité réelle. Donc prudence face aux discours trop euphoriques.
+
+---
+
+IASTRO: Et on termine avec les pronostics pour l'année qui arrive.
+
+VICTORIA: À la veille de la nouvelle année, les médias font leurs prévisions. Le Financial Times annonce deux mille vingt-sept comme l'année du gadget I. A. Des appareils signés OpenAI, Apple et diverses start-up. L'idée, c'est de faire sortir les assistants I. A. de l'écran. De les intégrer dans des objets du quotidien. Le Wall Street Journal, lui, mise sur plusieurs tendances. Le vibe coding, d'abord. C'est créer des logiciels en décrivant simplement ce qu'on veut, en langage naturel. Ensuite la généralisation des agents I. A. Ce sont des programmes qui exécutent des tâches de façon autonome. Et puis les robots humanoïdes, et de nouvelles technologies militaires. Côté débats, le New York Times s'interroge sur une possible explosion d'intelligence. Et le journaliste Nate Silver, relayé sur Hacker News, signe un texte provocateur. Son titre ? Personne n'a demandé ce futur I. A. Ça traduit un malaise d'une partie du public. Pour un commerçant ou une PME, le concret à surveiller. Des assistants plus intégrés aux appareils. Et des agents capables d'automatiser certaines tâches administratives. Et une phrase à retenir, du Financial Times, à propos de l'analyse de crédit accélérée par l'I. A. Même le meilleur outil ne remplace pas la compréhension qu'un lecteur a de ses propres documents. La machine va plus vite, mais le jugement humain reste indispensable.
+
+IASTRO: Voilà pour ce débrief. Vous retrouvez toutes les sources sur le site de HL Consulting, et n'hésitez pas à écouter l'autre format pour aller plus loin. À très vite !
