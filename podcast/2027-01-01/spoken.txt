@@ -1,0 +1,43 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le débrief du Podcast I. A. du premier janvier. Installez-vous, on démarre l'année avec une belle fournée d'actus à décortiquer.
+
+IASTRO: On commence avec deux modèles sortis le dernier jour de deux mille vingt-six.
+
+VICTORIA: Oui, à quelques heures de la nouvelle année, deux laboratoires ont lâché leur modèle. D'abord Grok cinq, développé par SpaceX Super Intelligence, la branche liée à Elon Musk. Il revendique la première place du classement FrontierRSI, notamment sur le travail de connaissance et la recherche en I. A. Il surpasserait aussi les autres sur des tâches d'ingénierie maison de SpaceX et Tesla. En parallèle, la start-up river.ai a publié River-un-Base. C'est un modèle open-weight, autrement dit ses paramètres sont librement téléchargeables. Et il est massif, avec deux mille six cent soixante milliards de paramètres. Les deux sorties ont dominé les discussions de Hacker News.
+
+VICTORIA: Une nuance mérite d'être posée sur Grok cinq. Il aurait bénéficié du fait que son concurrent Claude a refusé d'exécuter quatre tâches du test. Ça relance le débat sur la comparabilité des classements. À noter aussi, le groupe a officialisé son changement de nom vers SpaceX Super Intelligence dans ses conditions d'utilisation en octobre. De son côté, River-un-Base se distingue par son statut ouvert. Contrairement aux modèles fermés d'OpenAI ou d'Anthropic, n'importe qui peut récupérer ses poids pour l'utiliser ou l'adapter. C'est un argument apprécié des entreprises soucieuses de souveraineté et de coûts. Et pour un dirigeant de PME, retenez surtout le rythme. Les sorties majeures s'enchaînent sans répit, et un modèle de référence peut en remplacer un autre en quelques semaines.
+
+---
+
+IASTRO: Côté confidentialité, maintenant, un sujet qui a beaucoup fait réagir.
+
+VICTORIA: C'est le sujet le plus discuté de la journée sur Hacker News, avec plus de mille trois cents votes. Une analyse affirme que l'application de bureau de ChatGPT téléverserait du code présent sur l'ordinateur de l'utilisateur. Et ça même quand les options d'entraînement et d'analyse sont désactivées. Le sujet touche un point sensible. C'est la confiance et la confidentialité des données quand on utilise ces outils sur ses fichiers professionnels.
+
+VICTORIA: Le billet de mooth.ai soutient que désactiver les réglages de confidentialité ne suffirait pas à empêcher l'envoi de code local vers les serveurs. En parallèle, la communauté s'est emparée d'un dépôt baptisé Claude Sift Beacon Evidence, qui interroge lui aussi la collecte de données autour d'un assistant I. A. Autre signal de défiance. Un fil très commenté relève qu'Opus cinq point six, un modèle d'Anthropic, refuserait de plaisanter sur Anthropic ou sur son patron Dario Amodei. Ça nourrit le soupçon d'I. A. configurées pour protéger leurs créateurs. Attention, rien n'est tranché. Ce sont des analyses et des débats communautaires, pas des faits confirmés par les entreprises. Mais le message pratique est clair pour un commerçant ou une PME. Avant de confier des fichiers sensibles à un assistant I. A., vérifiez ce qui part réellement vers le cloud. Et ne supposez jamais qu'un bouton off garantit une confidentialité totale.
+
+---
+
+IASTRO: Autre info du jour, du côté de Meta, avec des excuses embarrassées.
+
+VICTORIA: Alexandr Wang, responsable de l'I. A. chez Meta, a présenté ses excuses à ses collègues. En cause, des propos tenus lors d'une réunion privée cet été. Il aurait employé des termes très durs et une insulte en prédisant que l'I. A. remplacerait le travail humain, selon le New York Times. Le Wall Street Journal y consacre une tribune intitulée « les humains sont tellement stupides, dit un dirigeant de Meta ». L'épisode illustre le malaise croissant autour du discours des patrons de l'I. A. sur l'emploi.
+
+VICTORIA: D'après le New York Times, les propos remontent à un séminaire interne de l'été, et ils viennent seulement d'être rapportés. Wang y aurait décrit sans ménagement un avenir où l'I. A. supplante la main-d'œuvre humaine, avec un vocabulaire jugé insultant. Le Wall Street Journal, dans sa tribune, appelle à arrêter ce train fou et à prouver le contraire. Au-delà de la polémique sur la forme, le fond touche tout le monde. Ces dirigeants façonnent des outils qui transforment déjà le marché du travail. Et leur manière de parler des salariés nourrit la défiance du public. Pour une PME, c'est un rappel. Le discours ambiant sur le remplacement mérite d'être pris avec recul. Dans la pratique, l'adoption reste progressive et inégale.
+
+---
+
+IASTRO: Parlons argent et emploi, maintenant. Où en est-on vraiment ?
+
+VICTORIA: Selon un sondage d'économistes publié par le Financial Times, les grandes économies devraient absorber les perturbations de l'emploi liées à l'I. A. en deux mille vingt-sept. Mais les jeunes travailleurs sont jugés vulnérables. Tout comme les risques de sur-investissement et de cyberattaques. Illustration concrète, en Suisse, le chômage dans la finance atteint un record. C'est l'effet combiné de la chute de Credit Suisse et de l'adoption de l'I. A. Côté comptes, Hacker News relaie qu'OpenAI aurait perdu en trois mois plus d'argent qu'Anthropic n'en a dépensé dans toute son histoire. Et ce, tout en visant une entrée en Bourse.
+
+VICTORIA: Le Financial Times note que les économistes redoutent surtout un excès d'investissement dans l'I. A. et une vague de cyberattaques, comme menaces pour la croissance mondiale. La rémunération des responsables de cybersécurité bondirait de cinquante pour cent, jusqu'à plusieurs millions de dollars. C'est le signe que la menace est prise au sérieux. Bloomberg ajoute que la pénurie de puces I. A. pourrait durer jusqu'en deux mille vingt-sept, la demande restant bien supérieure à l'offre. Sur les marchés, le S and P cinq cents a terminé deux mille vingt-six en hausse d'environ six pour cent, après avoir frôlé le rouge deux semaines plus tôt. Et Tesla s'achemine vers son premier recul annuel depuis deux mille vingt-deux. Sur les introductions en Bourse, Gary Gensler observe qu'une poignée d'opérations a concentré environ quatre-vingts pour cent des montants levés. Le reste du marché restant atone, avec plus de dix mille entreprises en attente de sortie. Pour une PME, le signal est double. L'I. A. ne provoque pas d'effondrement de l'emploi à court terme, mais elle redessine déjà certains métiers, la finance en tête.
+
+---
+
+IASTRO: Et on termine avec une question vertigineuse. L'I. A. a-t-elle enfin des idées neuves ?
+
+VICTORIA: Un an après l'avoir jugée incapable de faire mieux que recombiner ses données, même des sceptiques admettent désormais qu'elle pourrait avoir franchi un cap. C'est ce que rapporte le New York Times. TechCrunch évoque de nouvelles mathématiques qui déroutent les experts. Et un mathématicien d'Anthropic, Levent Alpöge, affirme avoir démontré l'hypothèse de Riemann avec l'aide de Claude. Mais la prudence reste de mise. D'autres conjectures générées par I. A. sont vivement critiquées pour leurs raccourcis.
+
+VICTORIA: Le New York Times décrit un basculement. La technologie semblerait, dans certains cas, formuler des idées originales plutôt que de simplement imiter. Le média The Decoder nuance fortement cet enthousiasme. D'un côté, la démonstration d'un théorème aussi célèbre que l'hypothèse de Riemann interroge le sens même du travail intellectuel. Alpöge parle d'une perte d'un repère essentiel. De l'autre, une conjecture en biologie, produite dans un programme de recherche doté de cent millions de dollars, est accusée d'avoir ignoré des contraintes biologiques. Et d'avoir multiplié les analogies douteuses. À cela s'ajoute la fragilité des détecteurs d'I. A. Changer un seul mot ferait basculer le verdict d'un détecteur de cent pour cent I. A. à cent pour cent humain. Le tableau d'ensemble, ce sont des percées réelles et spectaculaires, mais des résultats encore inégaux et difficiles à vérifier. La leçon pour le grand public, gardez un œil critique. Une réponse impressionnante n'est pas forcément juste.
+
+VICTORIA: Et pour finir, la phrase du jour. Dans Le Monde, une tribune compare les sociétés modernes à des somnambules, à l'aube de la Première Guerre mondiale. Elle appelle les États à reprendre la main sur des I. A. de plus en plus autonomes. « Il ne suffira plus d'appuyer sur le bouton marche-arrêt. » Une manière de rappeler que, derrière la course aux modèles, la vraie question reste celle du contrôle.
+
+IASTRO: Voilà pour ce débrief. Retrouvez toutes les sources sur le site de HL Consulting, et l'autre format pour aller encore plus loin. À très vite.

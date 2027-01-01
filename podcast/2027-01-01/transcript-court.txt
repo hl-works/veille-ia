@@ -1,0 +1,19 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le flash du Podcast IA du premier janvier. Restez avec nous, on démarre l'année en vitesse.
+
+IASTRO: On commence avec deux modèles lâchés le dernier jour de l'année.
+
+VICTORIA: Grok cinq, développé par SpaceX Super Intelligence, revendique la première place du classement FrontierRSI, notamment en travail de connaissance. Une nuance circule quand même, son concurrent Claude a refusé quatre tâches du test, ce qui relance le débat sur la comparabilité. En parallèle, la start-up river point ai a publié un modèle ouvert massif, dont les paramètres sont librement téléchargeables.
+
+IASTRO: Côté confidentialité, maintenant, un sujet qui a enflammé la journée.
+
+VICTORIA: Une analyse affirme que l'application de bureau de ChatGPT téléverserait du code présent sur l'ordinateur, même quand les options d'entraînement sont désactivées. Rien n'est confirmé par l'entreprise, ce sont des débats de communauté. Mais le message est clair, avant de confier des fichiers sensibles à un assistant, vérifiez ce qui part vraiment vers le cloud.
+
+IASTRO: Autre info du jour, du côté de Meta.
+
+VICTORIA: Alexandr Wang, responsable de l'IA chez Meta, a présenté ses excuses après des propos très durs tenus lors d'une réunion privée cet été. Il y aurait prédit que l'IA remplacerait le travail humain, avec un vocabulaire jugé insultant. Pour une PME, c'est un rappel de prendre le discours sur le remplacement avec du recul.
+
+IASTRO: Et on termine avec une vraie question de fond.
+
+VICTORIA: Un an après l'avoir jugée incapable de produire du neuf, même des sceptiques admettent que l'IA pourrait avoir franchi un cap. Un mathématicien d'Anthropic affirme avoir démontré l'hypothèse de Riemann avec l'aide de Claude. Mais la prudence reste de mise, d'autres résultats générés par IA sont vivement critiqués pour leurs raccourcis.
+
+IASTRO: C'est tout pour aujourd'hui. Les sources sont sur le site de HL Consulting, et on se retrouve dans la version longue. À bientôt !
