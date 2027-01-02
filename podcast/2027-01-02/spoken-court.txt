@@ -1,0 +1,23 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le Flash du Podcast I. A. du deux janvier. Installez-vous, on fait le tour de l'actualité en quelques minutes.
+
+VICTORIA: On commence avec xAI, qui lance Grok cinq en version bêta. Le modèle est orienté code et travail d'expertise, désormais rattaché à l'univers SpaceX. Les tests indépendants montrent de nets progrès, même si OpenAI et Anthropic gardent une longueur d'avance. Et pour une PME, ça change quoi ? Un troisième acteur crédible, c'est plus de concurrence, donc de meilleurs tarifs et davantage de choix.
+
+---
+
+IASTRO: Côté données privées, maintenant, et ça secoue.
+
+VICTORIA: Anthropic a présenté ses excuses après avoir transmis pendant plus de deux ans des titres de conversations et des données de localisation à un prestataire externe qui n'en avait pas besoin. Dans la foulée, OpenAI a reconnu que son application de bureau envoyait du code local vers ses serveurs, même quand le suivi était désactivé. Le conseil est simple. Vérifiez quelles données vos outils transmettent et n'y versez rien de sensible sans précaution.
+
+---
+
+IASTRO: Autre info du jour, un modèle géant entraîné pour presque rien.
+
+VICTORIA: La start-up River AI dévoile River-un, un modèle entraîné par quatre personnes, en quelques semaines, pour moins de huit millions de dollars de matériel. Selon l'entreprise, il surpasse tous les modèles ouverts testés. Le pari, c'est de miser sur un entraînement beaucoup plus rapide et moins cher.
+
+---
+
+IASTRO: Et on termine côté régulation et sécurité.
+
+VICTORIA: Aux États-Unis, une figure du Congrès appelle les entreprises d'I. A. à suspendre le développement des modèles les plus avancés. En parallèle, de nouvelles lois entrent en vigueur, avec plus de transparence imposée aux modèles de pointe et un encadrement des deepfakes. Côté cyber, des dizaines d'attaques ont frappé pendant les fêtes. Selon une étude de Microsoft, l'I. A. permet à un seul attaquant de faire travailler des agents automatisés pendant des jours pour à peine trente dollars. D'où l'urgence des gestes de base, mises à jour, sauvegardes et double authentification.
+
+IASTRO: Voilà pour ce Flash. Les sources sont sur le site de HL Consulting, et on se retrouve dans l'édition complète pour aller plus loin.

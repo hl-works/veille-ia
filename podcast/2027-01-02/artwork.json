@@ -1,0 +1,13 @@
+{
+  "date": "2027-01-02",
+  "full": {
+    "seconds": 383,
+    "image": "/assets/podcast/archive/2027-01-02/full-cover-v2.jpg",
+    "image_sha256": "3b2659a4a9d89102a5f712eac879e025f2cb61bcb18421bc06d9c0c1d8ba7bd5"
+  },
+  "short": {
+    "seconds": 126,
+    "image": "/assets/podcast/archive/2027-01-02/short-cover-v2.jpg",
+    "image_sha256": "1520cd8dc4b61961252fae7f41cb4618a4426d6f2b37c9dadde04d11a66ade1f"
+  }
+}

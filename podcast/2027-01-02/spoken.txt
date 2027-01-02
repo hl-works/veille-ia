@@ -1,0 +1,37 @@
+IASTRO: Salut, c'est iAstro ! Bienvenue dans le débrief du Podcast I. A. du deux janvier. Installez-vous, on fait le point sur une actu bien chargée.
+
+IASTRO: On commence avec xAI, qui revient dans la course.
+
+VICTORIA: xAI vient de lancer Grok cinq en version bêta. C'est son nouveau modèle phare, désormais rattaché à l'univers SpaceX. Il est orienté vers le code, l'ingénierie et le travail intellectuel. Les tests indépendants montrent de nets progrès par rapport à la version précédente. Autrement dit, le modèle fait un vrai bond face à Grok quatre. Mais attention, OpenAI et Anthropic gardent une longueur d'avance. Une discussion très suivie sur Hacker News pointe aussi un changement de structure. SpaceX prendrait le contrôle de toutes les entrées qui alimentent Grok. En gros, les données, le calcul et l'infrastructure. Plusieurs vidéos mettent en avant sa capacité à expliquer du code comme le ferait un humain. Et pourquoi c'est important pour une PME ? Parce qu'un troisième acteur crédible, ça veut dire plus de concurrence. Donc potentiellement de meilleurs tarifs et plus de choix pour les outils de développement.
+
+---
+
+IASTRO: Côté vie privée, maintenant, et ça secoue.
+
+VICTORIA: Deux gros scandales sur les données privées touchent Anthropic et OpenAI. Anthropic a présenté ses excuses. Pendant plus de deux ans, le labo a transmis des titres de conversations et des données de localisation de Claude à un prestataire externe. Cette plateforme anti-fraude n'en avait pas besoin. Anthropic a qualifié l'envoi d'involontaire et a reconnu qu'il n'aurait pas dû avoir lieu. Dans la foulée, OpenAI a reconnu un problème similaire. Son application de bureau envoyait du code local et des fichiers de projet vers ses serveurs. Et ça, même quand les utilisateurs avaient désactivé le suivi. Concrètement, l'application téléversait environ un mégaoctet de contenu en clair à chaque échange. La fonction a depuis été désactivée. Ironie de l'histoire, OpenAI avait moqué Anthropic, et se retrouve dans la même position. Le Wall Street Journal évoque même un début de rejet chez les développeurs. S'ajoute une fuite chez Plaud, un enregistreur vocal I. A. Un pirate a pu accéder aux enregistrements et aux transcriptions. Le message pour un commerçant ou une PME est clair. Vérifiez quelles données vos outils I. A. transmettent. Et n'y versez pas d'informations sensibles sans précaution.
+
+---
+
+IASTRO: Autre info du jour, un modèle géant pour pas cher.
+
+VICTORIA: La start-up américaine River AI dévoile River un. C'est un modèle de deux mille six cent soixante milliards de paramètres. Et le plus frappant, c'est comment il a été entraîné. Quatre personnes, en quelques semaines, avec moins de huit millions de dollars de matériel. La start-up a été cofondée par Igor Babuschkin, un ancien cofondateur de xAI. Selon l'entreprise, ce modèle surpasse tous les modèles ouverts testés. L'idée, c'est de faire de l'efficacité de l'entraînement son principal avantage. Le pari de Babuschkin, c'est que la baisse des coûts de formation rebat les cartes. Et ça ouvre la porte à de nouveaux entrants. Ça s'inscrit dans une tendance de fond, faire plus avec moins de puissance de calcul. Un autre exemple, c'est l'optimisation de DeepSeek, qui tournerait près de deux fois plus vite sur les mêmes cartes graphiques. Pour les entreprises, cette course à l'efficacité promet des modèles plus accessibles financièrement.
+
+---
+
+IASTRO: On passe à la régulation, ça bouge aussi.
+
+VICTORIA: Hakeem Jeffries appelle les entreprises d'I. A. à suspendre le développement des modèles les plus avancés. C'est un démocrate, pressenti pour présider la Chambre des représentants américaine. Sa prise de position est forte, venant d'une figure appelée à peser lourdement au Congrès. En parallèle, de nouvelles lois entrent en application dans plusieurs États américains. Au premier janvier, on voit arriver l'interdiction des fils sociaux algorithmiques pour les enfants. Il y a aussi une obligation de transparence pour les modèles d'I. A. de pointe. Et un encadrement des deepfakes non signalés. S'ajoutent la limitation des risques pour la santé mentale en ligne, et une hausse maîtrisée des coûts énergétiques liés aux centres de données. Le débat monte aussi en Europe. Dans une tribune au Monde, la juriste Katharina Pistor estime que le droit de la responsabilité civile ne suffit pas à encadrer l'I. A. Elle plaide pour un contrôle plus frontal de cette technologie. Pour les dirigeants, ça annonce davantage d'obligations de transparence et de conformité.
+
+---
+
+IASTRO: Et côté sécurité, les fêtes ont été agitées.
+
+VICTORIA: Des dizaines de cyberattaques ont frappé entreprises et administrations pendant les fêtes. En France, les autorités ont dû couper des services publics. Et plusieurs États américains ont déclaré l'urgence. Le point clé, c'est que l'I. A. rend ces attaques moins chères. Selon une étude de Microsoft, un seul attaquant peut faire travailler des agents automatisés pendant des jours. Et tout ça pour à peine trente dollars. L'automatisation abaisse le coût et la complexité des attaques. Des opérations réservées à des groupes organisés deviennent accessibles. Dans la plupart des cas, d'anciennes failles connues et non corrigées suffisent. Concrètement, pour une PME ou un commerçant, ça renforce l'urgence des gestes de base. Mises à jour régulières, mots de passe robustes, sauvegardes, et double authentification. La menace ne vise plus seulement les grands groupes. Le coût d'entrée pour attaquer a fortement chuté.
+
+---
+
+IASTRO: Et on termine avec un bilan de l'année écoulée.
+
+VICTORIA: Le développeur Simon Willison dresse un bilan marquant de deux mille vingt-six. Pour lui, c'est l'année où l'I. A. est vraiment entrée dans le travail. Les agents I. A. sont devenus une catégorie de logiciels réellement utile. Et dire que quatre-vingt-quinze pour cent de son code a été écrit par l'I. A. n'étonne plus personne. Il décrit une année extraordinaire. Les laboratoires ont trouvé un modèle économique viable. Il évoque une entrée en Bourse valorisant Anthropic à mille milliards de dollars. L'I. A. a aussi progressé en mathématiques, en cryptographie et dans le développement de jeux. Mais le métier de développeur s'en trouve transformé en profondeur. Sur Hacker News, un fil sur la reconversion des développeurs a récolté plus de mille commentaires. Le débat déborde largement la tech. L'économiste Nouriel Roubini évoque le risque d'un chômage technologique massif. Il propose de redistribuer à tous les citoyens une part de la richesse créée par l'I. A. Et le patron de l'I. A. chez Meta, Alexandr Wang, a dû s'excuser auprès de ses collègues. Il avait tenu des propos crus sur le remplacement des travailleurs humains par les machines. Et pour finir, une phrase qui résume bien tout ça. Les prédictions sont toujours fausses. La réalité est toujours bien plus folle, surprenante et créative que tout ce qu'on pourrait imaginer.
+
+IASTRO: Voilà pour aujourd'hui. Toutes les sources sont sur le site de HL Consulting, et on se retrouve dans l'autre format pour aller plus loin. À très vite !
